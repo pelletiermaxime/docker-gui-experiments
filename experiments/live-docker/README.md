@@ -7,6 +7,7 @@ Docker Engine directly through a Docker client library at startup and on Refresh
 | --- | --- | --- |
 | [Zig](nanoui-containers/README.md) | NanoUI 0.12.0 | Zig Docker SDK 1.0.0, zig-0.17 revision d65b714977eeadb5b38c1b577f4ef53e3f88083a |
 | [Go](mygo-containers/README.md) | MyGo 0.8.1 (1dfa5a1f912b) | official Moby client v0.6.2 |
+| [Go, beta variant](mygo-beta-containers/README.md) | MyGo 1.0.0-beta.6 (5762a626949a) | official Moby client v0.6.2 |
 | [Rust](gpui-containers/README.md) | gpui-pre 0.3.11, no Kit | Bollard 0.21.1 |
 | [Rust + software renderer](slint-containers/README.md) | Slint 1.18.1, Winit + software | Bollard 0.21.1 |
 | [Rust + Rune](rune-containers/README.md) | Rune / rune-kit f73f72c, wgpu + Vulkan | Bollard 0.21.1 |

@@ -4800,6 +4800,1021 @@
         "scope": "Separate renderer observation; MYGO_FRAME_STATS=all; no resource sampling"
       }
     },
+    "mygo_beta": {
+      "label": "Go + MyGo 1.0 beta \u00b7 2026-12-07",
+      "client": "MyGo 1.0.0-beta.6 \u00b7 Moby client v0.6.2",
+      "pin": "MyGo v1.0.0-beta.6 (5762a626949a)",
+      "url": "https://github.com/egoist/mygo/releases/tag/v1.0.0-beta.6",
+      "color": "#4acdd9",
+      "source": [
+        "mygo-beta-containers/main.go"
+      ],
+      "manifest": "mygo-beta-containers/go.mod",
+      "measurement_date": "2026-12-07",
+      "rendering": {
+        "mode": "GPU",
+        "backend": "MyGo \u00b7 GTK 4 / Vulkan",
+        "evidence": "The same binary reported GPU drawing and DMA-BUF presentation; libvulkan was mapped in each measured process."
+      },
+      "renderer_observation": {
+        "renderer": "drawn on the GPU: 143 instances in 15 batches (2 opaque; by class general 5, plain 2, fill 5, shadow 0, glyph 3, subpixel 0, image 0), 0 ops culled, 2 opaque cores, 15 batches awaiting specialized pipelines, DMA-BUFs AR24 modifier 0x10000000000000f, 1), other 0.0; 0 bindings ran since the frame before; meanwhile the process made 4876 allocations, 8022.7 KB, 12 text layouts; GC: 2 cycles ended",
+        "binary_sha256": "67ed2681714003058a453bc502fe9b21d7598f3a6ceaee1d26a9c36a1d48a326",
+        "scope": "Separate renderer observation; MYGO_FRAME_STATS=1; no resource sampling"
+      },
+      "screenshot_inventory": "Separate window capture with example names, images and status text; measured runs used the unmodified live inventory.",
+      "runs": [
+        {
+          "name": "mygo-beta",
+          "run": 1,
+          "backend": "native Wayland / KDE Plasma",
+          "container_count": 30,
+          "initial_load_ms": 4,
+          "ready_with_data_seconds": 0.20102217805106193,
+          "warmup_seconds": 4,
+          "idle_seconds": 20.089718124014325,
+          "idle_cpu_percent_one_core": 0.0,
+          "idle_rss_median_bytes": 122368000.0,
+          "idle_pss_median_bytes": 111148032.0,
+          "binary_bytes": 13746439,
+          "binary_sha256": "67ed2681714003058a453bc502fe9b21d7598f3a6ceaee1d26a9c36a1d48a326",
+          "capture_pixels": [
+            1000,
+            680
+          ],
+          "graphics_libraries": [
+            "/usr/lib/libEGL.so.1.1.0",
+            "/usr/lib/libEGL_mesa.so.0.0.0",
+            "/usr/lib/libGLX.so.0.0.0",
+            "/usr/lib/libGLdispatch.so.0.0.0",
+            "/usr/lib/libgtk-4.so.1.2400.2",
+            "/usr/lib/libvulkan.so.1.4.363",
+            "/usr/lib/libvulkan_intel.so"
+          ],
+          "samples": [
+            {
+              "rss_bytes": 122368000,
+              "pss_bytes": 111180800,
+              "cpu_seconds": 0.3,
+              "processes": 1
+            },
+            {
+              "rss_bytes": 122368000,
+              "pss_bytes": 111180800,
+              "cpu_seconds": 0.3,
+              "processes": 1
+            },
+            {
+              "rss_bytes": 122368000,
+              "pss_bytes": 111148032,
+              "cpu_seconds": 0.3,
+              "processes": 1
+            },
+            {
+              "rss_bytes": 122368000,
+              "pss_bytes": 111148032,
+              "cpu_seconds": 0.3,
+              "processes": 1
+            },
+            {
+              "rss_bytes": 122368000,
+              "pss_bytes": 111148032,
+              "cpu_seconds": 0.3,
+              "processes": 1
+            },
+            {
+              "rss_bytes": 122368000,
+              "pss_bytes": 111148032,
+              "cpu_seconds": 0.3,
+              "processes": 1
+            },
+            {
+              "rss_bytes": 122368000,
+              "pss_bytes": 111148032,
+              "cpu_seconds": 0.3,
+              "processes": 1
+            },
+            {
+              "rss_bytes": 122368000,
+              "pss_bytes": 111148032,
+              "cpu_seconds": 0.3,
+              "processes": 1
+            },
+            {
+              "rss_bytes": 122368000,
+              "pss_bytes": 111148032,
+              "cpu_seconds": 0.3,
+              "processes": 1
+            },
+            {
+              "rss_bytes": 122368000,
+              "pss_bytes": 111148032,
+              "cpu_seconds": 0.3,
+              "processes": 1
+            },
+            {
+              "rss_bytes": 122368000,
+              "pss_bytes": 111148032,
+              "cpu_seconds": 0.3,
+              "processes": 1
+            },
+            {
+              "rss_bytes": 122368000,
+              "pss_bytes": 111148032,
+              "cpu_seconds": 0.3,
+              "processes": 1
+            },
+            {
+              "rss_bytes": 122368000,
+              "pss_bytes": 111148032,
+              "cpu_seconds": 0.3,
+              "processes": 1
+            },
+            {
+              "rss_bytes": 122368000,
+              "pss_bytes": 111148032,
+              "cpu_seconds": 0.3,
+              "processes": 1
+            },
+            {
+              "rss_bytes": 122368000,
+              "pss_bytes": 111148032,
+              "cpu_seconds": 0.3,
+              "processes": 1
+            },
+            {
+              "rss_bytes": 122368000,
+              "pss_bytes": 111148032,
+              "cpu_seconds": 0.3,
+              "processes": 1
+            },
+            {
+              "rss_bytes": 122368000,
+              "pss_bytes": 111148032,
+              "cpu_seconds": 0.3,
+              "processes": 1
+            },
+            {
+              "rss_bytes": 122368000,
+              "pss_bytes": 111148032,
+              "cpu_seconds": 0.3,
+              "processes": 1
+            },
+            {
+              "rss_bytes": 122368000,
+              "pss_bytes": 111148032,
+              "cpu_seconds": 0.3,
+              "processes": 1
+            },
+            {
+              "rss_bytes": 122368000,
+              "pss_bytes": 111148032,
+              "cpu_seconds": 0.3,
+              "processes": 1
+            },
+            {
+              "rss_bytes": 122368000,
+              "pss_bytes": 111148032,
+              "cpu_seconds": 0.3,
+              "processes": 1
+            },
+            {
+              "rss_bytes": 122368000,
+              "pss_bytes": 111148032,
+              "cpu_seconds": 0.3,
+              "processes": 1
+            },
+            {
+              "rss_bytes": 122368000,
+              "pss_bytes": 111148032,
+              "cpu_seconds": 0.3,
+              "processes": 1
+            },
+            {
+              "rss_bytes": 122433536,
+              "pss_bytes": 111149056,
+              "cpu_seconds": 0.3,
+              "processes": 1
+            },
+            {
+              "rss_bytes": 122433536,
+              "pss_bytes": 111149056,
+              "cpu_seconds": 0.3,
+              "processes": 1
+            },
+            {
+              "rss_bytes": 122433536,
+              "pss_bytes": 111149056,
+              "cpu_seconds": 0.3,
+              "processes": 1
+            },
+            {
+              "rss_bytes": 122433536,
+              "pss_bytes": 111149056,
+              "cpu_seconds": 0.3,
+              "processes": 1
+            },
+            {
+              "rss_bytes": 122433536,
+              "pss_bytes": 111149056,
+              "cpu_seconds": 0.3,
+              "processes": 1
+            },
+            {
+              "rss_bytes": 122433536,
+              "pss_bytes": 111149056,
+              "cpu_seconds": 0.3,
+              "processes": 1
+            },
+            {
+              "rss_bytes": 122433536,
+              "pss_bytes": 111149056,
+              "cpu_seconds": 0.3,
+              "processes": 1
+            },
+            {
+              "rss_bytes": 122433536,
+              "pss_bytes": 111149056,
+              "cpu_seconds": 0.3,
+              "processes": 1
+            },
+            {
+              "rss_bytes": 122433536,
+              "pss_bytes": 111149056,
+              "cpu_seconds": 0.3,
+              "processes": 1
+            },
+            {
+              "rss_bytes": 122433536,
+              "pss_bytes": 111149056,
+              "cpu_seconds": 0.3,
+              "processes": 1
+            },
+            {
+              "rss_bytes": 122433536,
+              "pss_bytes": 111132672,
+              "cpu_seconds": 0.3,
+              "processes": 1
+            },
+            {
+              "rss_bytes": 122433536,
+              "pss_bytes": 111132672,
+              "cpu_seconds": 0.3,
+              "processes": 1
+            },
+            {
+              "rss_bytes": 122433536,
+              "pss_bytes": 111132672,
+              "cpu_seconds": 0.3,
+              "processes": 1
+            },
+            {
+              "rss_bytes": 122433536,
+              "pss_bytes": 111132672,
+              "cpu_seconds": 0.3,
+              "processes": 1
+            },
+            {
+              "rss_bytes": 122433536,
+              "pss_bytes": 111132672,
+              "cpu_seconds": 0.3,
+              "processes": 1
+            },
+            {
+              "rss_bytes": 122433536,
+              "pss_bytes": 111132672,
+              "cpu_seconds": 0.3,
+              "processes": 1
+            },
+            {
+              "rss_bytes": 122433536,
+              "pss_bytes": 111132672,
+              "cpu_seconds": 0.3,
+              "processes": 1
+            }
+          ],
+          "matches_initial_inventory": true,
+          "ids_sha256": "bd0c7cbf3dc9a49b36485624e3220fa947505095c25c1992edb6346a3f6c5c7f"
+        },
+        {
+          "name": "mygo-beta",
+          "run": 2,
+          "backend": "native Wayland / KDE Plasma",
+          "container_count": 30,
+          "initial_load_ms": 4,
+          "ready_with_data_seconds": 0.20141648198477924,
+          "warmup_seconds": 4,
+          "idle_seconds": 20.0895191290183,
+          "idle_cpu_percent_one_core": 0.0,
+          "idle_rss_median_bytes": 125980672.0,
+          "idle_pss_median_bytes": 113999872.0,
+          "binary_bytes": 13746439,
+          "binary_sha256": "67ed2681714003058a453bc502fe9b21d7598f3a6ceaee1d26a9c36a1d48a326",
+          "capture_pixels": [
+            1000,
+            680
+          ],
+          "graphics_libraries": [
+            "/usr/lib/libEGL.so.1.1.0",
+            "/usr/lib/libEGL_mesa.so.0.0.0",
+            "/usr/lib/libGLX.so.0.0.0",
+            "/usr/lib/libGLdispatch.so.0.0.0",
+            "/usr/lib/libgtk-4.so.1.2400.2",
+            "/usr/lib/libvulkan.so.1.4.363",
+            "/usr/lib/libvulkan_intel.so"
+          ],
+          "samples": [
+            {
+              "rss_bytes": 125980672,
+              "pss_bytes": 114699264,
+              "cpu_seconds": 0.27,
+              "processes": 1
+            },
+            {
+              "rss_bytes": 125980672,
+              "pss_bytes": 114699264,
+              "cpu_seconds": 0.27,
+              "processes": 1
+            },
+            {
+              "rss_bytes": 125980672,
+              "pss_bytes": 114001920,
+              "cpu_seconds": 0.27,
+              "processes": 1
+            },
+            {
+              "rss_bytes": 125980672,
+              "pss_bytes": 114001920,
+              "cpu_seconds": 0.27,
+              "processes": 1
+            },
+            {
+              "rss_bytes": 125980672,
+              "pss_bytes": 114001920,
+              "cpu_seconds": 0.27,
+              "processes": 1
+            },
+            {
+              "rss_bytes": 125980672,
+              "pss_bytes": 114001920,
+              "cpu_seconds": 0.27,
+              "processes": 1
+            },
+            {
+              "rss_bytes": 125980672,
+              "pss_bytes": 114001920,
+              "cpu_seconds": 0.27,
+              "processes": 1
+            },
+            {
+              "rss_bytes": 125980672,
+              "pss_bytes": 114001920,
+              "cpu_seconds": 0.27,
+              "processes": 1
+            },
+            {
+              "rss_bytes": 125980672,
+              "pss_bytes": 114001920,
+              "cpu_seconds": 0.27,
+              "processes": 1
+            },
+            {
+              "rss_bytes": 125980672,
+              "pss_bytes": 113997824,
+              "cpu_seconds": 0.27,
+              "processes": 1
+            },
+            {
+              "rss_bytes": 125980672,
+              "pss_bytes": 114001920,
+              "cpu_seconds": 0.27,
+              "processes": 1
+            },
+            {
+              "rss_bytes": 125980672,
+              "pss_bytes": 114001920,
+              "cpu_seconds": 0.27,
+              "processes": 1
+            },
+            {
+              "rss_bytes": 125980672,
+              "pss_bytes": 114001920,
+              "cpu_seconds": 0.27,
+              "processes": 1
+            },
+            {
+              "rss_bytes": 125980672,
+              "pss_bytes": 114001920,
+              "cpu_seconds": 0.27,
+              "processes": 1
+            },
+            {
+              "rss_bytes": 125980672,
+              "pss_bytes": 114001920,
+              "cpu_seconds": 0.27,
+              "processes": 1
+            },
+            {
+              "rss_bytes": 125980672,
+              "pss_bytes": 114001920,
+              "cpu_seconds": 0.27,
+              "processes": 1
+            },
+            {
+              "rss_bytes": 125980672,
+              "pss_bytes": 114001920,
+              "cpu_seconds": 0.27,
+              "processes": 1
+            },
+            {
+              "rss_bytes": 125980672,
+              "pss_bytes": 114001920,
+              "cpu_seconds": 0.27,
+              "processes": 1
+            },
+            {
+              "rss_bytes": 125980672,
+              "pss_bytes": 114001920,
+              "cpu_seconds": 0.27,
+              "processes": 1
+            },
+            {
+              "rss_bytes": 125980672,
+              "pss_bytes": 114001920,
+              "cpu_seconds": 0.27,
+              "processes": 1
+            },
+            {
+              "rss_bytes": 125980672,
+              "pss_bytes": 114001920,
+              "cpu_seconds": 0.27,
+              "processes": 1
+            },
+            {
+              "rss_bytes": 125980672,
+              "pss_bytes": 113789952,
+              "cpu_seconds": 0.27,
+              "processes": 1
+            },
+            {
+              "rss_bytes": 125980672,
+              "pss_bytes": 113789952,
+              "cpu_seconds": 0.27,
+              "processes": 1
+            },
+            {
+              "rss_bytes": 126046208,
+              "pss_bytes": 113790976,
+              "cpu_seconds": 0.27,
+              "processes": 1
+            },
+            {
+              "rss_bytes": 126046208,
+              "pss_bytes": 113790976,
+              "cpu_seconds": 0.27,
+              "processes": 1
+            },
+            {
+              "rss_bytes": 126046208,
+              "pss_bytes": 113790976,
+              "cpu_seconds": 0.27,
+              "processes": 1
+            },
+            {
+              "rss_bytes": 126046208,
+              "pss_bytes": 113790976,
+              "cpu_seconds": 0.27,
+              "processes": 1
+            },
+            {
+              "rss_bytes": 126046208,
+              "pss_bytes": 113790976,
+              "cpu_seconds": 0.27,
+              "processes": 1
+            },
+            {
+              "rss_bytes": 126046208,
+              "pss_bytes": 113790976,
+              "cpu_seconds": 0.27,
+              "processes": 1
+            },
+            {
+              "rss_bytes": 126046208,
+              "pss_bytes": 113785856,
+              "cpu_seconds": 0.27,
+              "processes": 1
+            },
+            {
+              "rss_bytes": 126046208,
+              "pss_bytes": 113790976,
+              "cpu_seconds": 0.27,
+              "processes": 1
+            },
+            {
+              "rss_bytes": 126046208,
+              "pss_bytes": 113790976,
+              "cpu_seconds": 0.27,
+              "processes": 1
+            },
+            {
+              "rss_bytes": 126046208,
+              "pss_bytes": 113790976,
+              "cpu_seconds": 0.27,
+              "processes": 1
+            },
+            {
+              "rss_bytes": 126046208,
+              "pss_bytes": 113790976,
+              "cpu_seconds": 0.27,
+              "processes": 1
+            },
+            {
+              "rss_bytes": 126046208,
+              "pss_bytes": 113790976,
+              "cpu_seconds": 0.27,
+              "processes": 1
+            },
+            {
+              "rss_bytes": 126046208,
+              "pss_bytes": 113789952,
+              "cpu_seconds": 0.27,
+              "processes": 1
+            },
+            {
+              "rss_bytes": 126046208,
+              "pss_bytes": 113790976,
+              "cpu_seconds": 0.27,
+              "processes": 1
+            },
+            {
+              "rss_bytes": 126046208,
+              "pss_bytes": 113789952,
+              "cpu_seconds": 0.27,
+              "processes": 1
+            },
+            {
+              "rss_bytes": 126046208,
+              "pss_bytes": 113790976,
+              "cpu_seconds": 0.27,
+              "processes": 1
+            },
+            {
+              "rss_bytes": 126046208,
+              "pss_bytes": 113790976,
+              "cpu_seconds": 0.27,
+              "processes": 1
+            }
+          ],
+          "matches_initial_inventory": true,
+          "ids_sha256": "bd0c7cbf3dc9a49b36485624e3220fa947505095c25c1992edb6346a3f6c5c7f"
+        },
+        {
+          "name": "mygo-beta",
+          "run": 3,
+          "backend": "native Wayland / KDE Plasma",
+          "container_count": 30,
+          "initial_load_ms": 4,
+          "ready_with_data_seconds": 0.2013639439828694,
+          "warmup_seconds": 4,
+          "idle_seconds": 20.094182525994256,
+          "idle_cpu_percent_one_core": 0.0,
+          "idle_rss_median_bytes": 122245120.0,
+          "idle_pss_median_bytes": 74571776.0,
+          "binary_bytes": 13746439,
+          "binary_sha256": "67ed2681714003058a453bc502fe9b21d7598f3a6ceaee1d26a9c36a1d48a326",
+          "capture_pixels": [
+            1000,
+            680
+          ],
+          "graphics_libraries": [
+            "/usr/lib/libEGL.so.1.1.0",
+            "/usr/lib/libEGL_mesa.so.0.0.0",
+            "/usr/lib/libGLX.so.0.0.0",
+            "/usr/lib/libGLdispatch.so.0.0.0",
+            "/usr/lib/libgtk-4.so.1.2400.2",
+            "/usr/lib/libvulkan.so.1.4.363",
+            "/usr/lib/libvulkan_intel.so"
+          ],
+          "samples": [
+            {
+              "rss_bytes": 122245120,
+              "pss_bytes": 74571776,
+              "cpu_seconds": 0.27,
+              "processes": 1
+            },
+            {
+              "rss_bytes": 122245120,
+              "pss_bytes": 74571776,
+              "cpu_seconds": 0.27,
+              "processes": 1
+            },
+            {
+              "rss_bytes": 122245120,
+              "pss_bytes": 74571776,
+              "cpu_seconds": 0.27,
+              "processes": 1
+            },
+            {
+              "rss_bytes": 122245120,
+              "pss_bytes": 74571776,
+              "cpu_seconds": 0.27,
+              "processes": 1
+            },
+            {
+              "rss_bytes": 122245120,
+              "pss_bytes": 74571776,
+              "cpu_seconds": 0.27,
+              "processes": 1
+            },
+            {
+              "rss_bytes": 122245120,
+              "pss_bytes": 74571776,
+              "cpu_seconds": 0.27,
+              "processes": 1
+            },
+            {
+              "rss_bytes": 122245120,
+              "pss_bytes": 74571776,
+              "cpu_seconds": 0.27,
+              "processes": 1
+            },
+            {
+              "rss_bytes": 122245120,
+              "pss_bytes": 74565632,
+              "cpu_seconds": 0.27,
+              "processes": 1
+            },
+            {
+              "rss_bytes": 122245120,
+              "pss_bytes": 74571776,
+              "cpu_seconds": 0.27,
+              "processes": 1
+            },
+            {
+              "rss_bytes": 122245120,
+              "pss_bytes": 74571776,
+              "cpu_seconds": 0.27,
+              "processes": 1
+            },
+            {
+              "rss_bytes": 122245120,
+              "pss_bytes": 74571776,
+              "cpu_seconds": 0.27,
+              "processes": 1
+            },
+            {
+              "rss_bytes": 122245120,
+              "pss_bytes": 74571776,
+              "cpu_seconds": 0.27,
+              "processes": 1
+            },
+            {
+              "rss_bytes": 122245120,
+              "pss_bytes": 74571776,
+              "cpu_seconds": 0.27,
+              "processes": 1
+            },
+            {
+              "rss_bytes": 122245120,
+              "pss_bytes": 74571776,
+              "cpu_seconds": 0.27,
+              "processes": 1
+            },
+            {
+              "rss_bytes": 122245120,
+              "pss_bytes": 74571776,
+              "cpu_seconds": 0.27,
+              "processes": 1
+            },
+            {
+              "rss_bytes": 122245120,
+              "pss_bytes": 74571776,
+              "cpu_seconds": 0.27,
+              "processes": 1
+            },
+            {
+              "rss_bytes": 122245120,
+              "pss_bytes": 74571776,
+              "cpu_seconds": 0.27,
+              "processes": 1
+            },
+            {
+              "rss_bytes": 122245120,
+              "pss_bytes": 74571776,
+              "cpu_seconds": 0.27,
+              "processes": 1
+            },
+            {
+              "rss_bytes": 122245120,
+              "pss_bytes": 74571776,
+              "cpu_seconds": 0.27,
+              "processes": 1
+            },
+            {
+              "rss_bytes": 122245120,
+              "pss_bytes": 74571776,
+              "cpu_seconds": 0.27,
+              "processes": 1
+            },
+            {
+              "rss_bytes": 122245120,
+              "pss_bytes": 74571776,
+              "cpu_seconds": 0.27,
+              "processes": 1
+            },
+            {
+              "rss_bytes": 122245120,
+              "pss_bytes": 74571776,
+              "cpu_seconds": 0.27,
+              "processes": 1
+            },
+            {
+              "rss_bytes": 122245120,
+              "pss_bytes": 74571776,
+              "cpu_seconds": 0.27,
+              "processes": 1
+            },
+            {
+              "rss_bytes": 122310656,
+              "pss_bytes": 74572800,
+              "cpu_seconds": 0.27,
+              "processes": 1
+            },
+            {
+              "rss_bytes": 122310656,
+              "pss_bytes": 74572800,
+              "cpu_seconds": 0.27,
+              "processes": 1
+            },
+            {
+              "rss_bytes": 122310656,
+              "pss_bytes": 74572800,
+              "cpu_seconds": 0.27,
+              "processes": 1
+            },
+            {
+              "rss_bytes": 122310656,
+              "pss_bytes": 74572800,
+              "cpu_seconds": 0.27,
+              "processes": 1
+            },
+            {
+              "rss_bytes": 122310656,
+              "pss_bytes": 74572800,
+              "cpu_seconds": 0.27,
+              "processes": 1
+            },
+            {
+              "rss_bytes": 122310656,
+              "pss_bytes": 74572800,
+              "cpu_seconds": 0.27,
+              "processes": 1
+            },
+            {
+              "rss_bytes": 122310656,
+              "pss_bytes": 74572800,
+              "cpu_seconds": 0.27,
+              "processes": 1
+            },
+            {
+              "rss_bytes": 122310656,
+              "pss_bytes": 74572800,
+              "cpu_seconds": 0.27,
+              "processes": 1
+            },
+            {
+              "rss_bytes": 122310656,
+              "pss_bytes": 74572800,
+              "cpu_seconds": 0.27,
+              "processes": 1
+            },
+            {
+              "rss_bytes": 122310656,
+              "pss_bytes": 74572800,
+              "cpu_seconds": 0.27,
+              "processes": 1
+            },
+            {
+              "rss_bytes": 122310656,
+              "pss_bytes": 74572800,
+              "cpu_seconds": 0.27,
+              "processes": 1
+            },
+            {
+              "rss_bytes": 122310656,
+              "pss_bytes": 74572800,
+              "cpu_seconds": 0.27,
+              "processes": 1
+            },
+            {
+              "rss_bytes": 122310656,
+              "pss_bytes": 74572800,
+              "cpu_seconds": 0.27,
+              "processes": 1
+            },
+            {
+              "rss_bytes": 122310656,
+              "pss_bytes": 74572800,
+              "cpu_seconds": 0.27,
+              "processes": 1
+            },
+            {
+              "rss_bytes": 122310656,
+              "pss_bytes": 74572800,
+              "cpu_seconds": 0.27,
+              "processes": 1
+            },
+            {
+              "rss_bytes": 122310656,
+              "pss_bytes": 74572800,
+              "cpu_seconds": 0.27,
+              "processes": 1
+            },
+            {
+              "rss_bytes": 122310656,
+              "pss_bytes": 74572800,
+              "cpu_seconds": 0.27,
+              "processes": 1
+            }
+          ],
+          "matches_initial_inventory": true,
+          "ids_sha256": "bd0c7cbf3dc9a49b36485624e3220fa947505095c25c1992edb6346a3f6c5c7f"
+        }
+      ],
+      "lines": {
+        "code": 138,
+        "physical": 149
+      },
+      "build_lines": {
+        "code": 32,
+        "physical": 35
+      },
+      "binary_bytes": 13746439,
+      "binary_sha256": "67ed2681714003058a453bc502fe9b21d7598f3a6ceaee1d26a9c36a1d48a326",
+      "size_label": "ELF executable",
+      "historical_snapshot_baseline": null,
+      "all_runs_match_reference_ids": true,
+      "screenshot": ".verification/mygo-beta-20261207/mygo-beta-gallery-window.png",
+      "measurement_label": "2026-12-07 \u00b7 Wayland \u00b7 3 \u00d7 20 s",
+      "native_input_observation": {
+        "name": "mygo-beta",
+        "backend": "native Wayland",
+        "container_count": 30,
+        "ids_sha256": "bd0c7cbf3dc9a49b36485624e3220fa947505095c25c1992edb6346a3f6c5c7f",
+        "binary_sha256": "67ed2681714003058a453bc502fe9b21d7598f3a6ceaee1d26a9c36a1d48a326",
+        "search_case_insensitive": true,
+        "search_clear": true,
+        "no_matches": true,
+        "refresh_observed": true,
+        "successful_loads": 3,
+        "failed_refresh_retains_data": true,
+        "responsive_during_timeout": true,
+        "timeout_seconds": 10.299393265973777,
+        "recovery": true,
+        "input": "KDE Wayland keyboard; AT-SPI focus and text checks; Tab and Space on Refresh"
+      },
+      "clean_build": {
+        "name": "mygo-beta",
+        "runs": [
+          {
+            "name": "mygo-beta",
+            "run": 1,
+            "revision": "5762a626949accfbaa42a811c9313c00acd76139",
+            "compiler": "go version go1.27.4-X:nodwarf5 linux/amd64",
+            "profile": "Default optimized Go compiler, CGO_ENABLED=0, trimpath, inspector disabled, production=1, stripped, VCS stamping disabled",
+            "cache": "Empty Go build cache including standard library; module sources pre-downloaded",
+            "jobs": 4,
+            "downloads_in_timing": false,
+            "filesystem_cache": "Not flushed; no OS-wide cache or service changes",
+            "kernel": "7.3.6-1-cachyos",
+            "command": [
+              "go",
+              "build",
+              "-buildvcs=false",
+              "-p",
+              "4",
+              "-trimpath",
+              "-tags",
+              "mygo_noinspector",
+              "-ldflags",
+              "-s -w -X github.com/egoist/mygo.production=1",
+              "-o",
+              "/home/maximep/projects/ferrydock-experiments/.verification/mygo-beta-20261207/builds/mygo-beta-1/mygo-beta-containers",
+              "."
+            ],
+            "elapsed_seconds": 10.457419126993045,
+            "wall_seconds": 10.45,
+            "user_seconds": 49.53,
+            "system_seconds": 5.23,
+            "max_process_rss_kib": 758868,
+            "exit_code": 0,
+            "binary_bytes": 13746439,
+            "binary_sha256": "67ed2681714003058a453bc502fe9b21d7598f3a6ceaee1d26a9c36a1d48a326"
+          },
+          {
+            "name": "mygo-beta",
+            "run": 2,
+            "revision": "5762a626949accfbaa42a811c9313c00acd76139",
+            "compiler": "go version go1.27.4-X:nodwarf5 linux/amd64",
+            "profile": "Default optimized Go compiler, CGO_ENABLED=0, trimpath, inspector disabled, production=1, stripped, VCS stamping disabled",
+            "cache": "Empty Go build cache including standard library; module sources pre-downloaded",
+            "jobs": 4,
+            "downloads_in_timing": false,
+            "filesystem_cache": "Not flushed; no OS-wide cache or service changes",
+            "kernel": "7.3.6-1-cachyos",
+            "command": [
+              "go",
+              "build",
+              "-buildvcs=false",
+              "-p",
+              "4",
+              "-trimpath",
+              "-tags",
+              "mygo_noinspector",
+              "-ldflags",
+              "-s -w -X github.com/egoist/mygo.production=1",
+              "-o",
+              "/home/maximep/projects/ferrydock-experiments/.verification/mygo-beta-20261207/builds/mygo-beta-2/mygo-beta-containers",
+              "."
+            ],
+            "elapsed_seconds": 11.816740912036039,
+            "wall_seconds": 11.81,
+            "user_seconds": 56.84,
+            "system_seconds": 4.7,
+            "max_process_rss_kib": 769636,
+            "exit_code": 0,
+            "binary_bytes": 13746439,
+            "binary_sha256": "67ed2681714003058a453bc502fe9b21d7598f3a6ceaee1d26a9c36a1d48a326"
+          },
+          {
+            "name": "mygo-beta",
+            "run": 3,
+            "revision": "5762a626949accfbaa42a811c9313c00acd76139",
+            "compiler": "go version go1.27.4-X:nodwarf5 linux/amd64",
+            "profile": "Default optimized Go compiler, CGO_ENABLED=0, trimpath, inspector disabled, production=1, stripped, VCS stamping disabled",
+            "cache": "Empty Go build cache including standard library; module sources pre-downloaded",
+            "jobs": 4,
+            "downloads_in_timing": false,
+            "filesystem_cache": "Not flushed; no OS-wide cache or service changes",
+            "kernel": "7.3.6-1-cachyos",
+            "command": [
+              "go",
+              "build",
+              "-buildvcs=false",
+              "-p",
+              "4",
+              "-trimpath",
+              "-tags",
+              "mygo_noinspector",
+              "-ldflags",
+              "-s -w -X github.com/egoist/mygo.production=1",
+              "-o",
+              "/home/maximep/projects/ferrydock-experiments/.verification/mygo-beta-20261207/builds/mygo-beta-3/mygo-beta-containers",
+              "."
+            ],
+            "elapsed_seconds": 12.133291580947116,
+            "wall_seconds": 12.13,
+            "user_seconds": 61.04,
+            "system_seconds": 4.67,
+            "max_process_rss_kib": 751880,
+            "exit_code": 0,
+            "binary_bytes": 13746439,
+            "binary_sha256": "67ed2681714003058a453bc502fe9b21d7598f3a6ceaee1d26a9c36a1d48a326"
+          }
+        ],
+        "median_seconds": 11.816740912036039,
+        "min_seconds": 10.457419126993045,
+        "max_seconds": 12.133291580947116
+      },
+      "profile": "go version go1.27.4-X:nodwarf5 linux/amd64; Default optimized Go compiler, CGO_ENABLED=0, trimpath, inspector disabled, production=1, stripped, VCS stamping disabled",
+      "build_observation": {
+        "elapsed_s": 11.816740912036039,
+        "cache": "Median of 3 clean production builds; sources pre-fetched; 4 jobs"
+      },
+      "source_sha256": {
+        "mygo-beta-containers/main.go": "7352222ce19d52a2088a435a4e1670ead6083f8659edce86f7828c8378d16842",
+        "mygo-beta-containers/go.mod": "fcf7cce0107721819636e12e8fcf0b8336beb8e63164239ad60101d2678432c8"
+      },
+      "idle_rss_median_bytes": {
+        "median": 122368000.0,
+        "min": 122245120.0,
+        "max": 125980672.0
+      },
+      "idle_pss_median_bytes": {
+        "median": 111148032.0,
+        "min": 74571776.0,
+        "max": 113999872.0
+      },
+      "idle_cpu_percent_one_core": {
+        "median": 0.0,
+        "min": 0.0,
+        "max": 0.0
+      },
+      "initial_load_ms": {
+        "median": 4,
+        "min": 4,
+        "max": 4
+      }
+    },
     "gpui": {
       "label": "Rust + gpui-pre",
       "client": "Bollard 0.21.1",
@@ -17027,5 +18042,1033 @@
       "window_system": "Wayland"
     }
   },
-  "limits": "Linux only; clean production builds for four updated rows; no interactive throughput benchmark; native interaction coverage differs by integration, with automated Rune smoke checks; all clients buffer/decode their finite response before checking the 20k retained-row limit."
+  "limits": "Linux only; clean production builds for four updated rows; no interactive throughput benchmark; native interaction coverage differs by integration, with automated Rune smoke checks; all clients buffer/decode their finite response before checking the 20k retained-row limit.",
+  "mygo_beta_wayland": {
+    "apps": {
+      "mygo-beta": {
+        "label": "Go + MyGo 1.0 beta \u00b7 2026-12-07",
+        "client": "MyGo 1.0.0-beta.6 \u00b7 Moby client v0.6.2",
+        "pin": "MyGo v1.0.0-beta.6 (5762a626949a)",
+        "url": "https://github.com/egoist/mygo/releases/tag/v1.0.0-beta.6",
+        "color": "#4acdd9",
+        "source": [
+          "mygo-beta-containers/main.go"
+        ],
+        "manifest": "mygo-beta-containers/go.mod",
+        "measurement_date": "2026-12-07",
+        "rendering": {
+          "mode": "GPU",
+          "backend": "MyGo \u00b7 GTK 4 / Vulkan",
+          "evidence": "The same binary reported GPU drawing and DMA-BUF presentation; libvulkan was mapped in each measured process."
+        },
+        "renderer_observation": {
+          "renderer": "drawn on the GPU: 143 instances in 15 batches (2 opaque; by class general 5, plain 2, fill 5, shadow 0, glyph 3, subpixel 0, image 0), 0 ops culled, 2 opaque cores, 15 batches awaiting specialized pipelines, DMA-BUFs AR24 modifier 0x10000000000000f, 1), other 0.0; 0 bindings ran since the frame before; meanwhile the process made 4876 allocations, 8022.7 KB, 12 text layouts; GC: 2 cycles ended",
+          "binary_sha256": "67ed2681714003058a453bc502fe9b21d7598f3a6ceaee1d26a9c36a1d48a326",
+          "scope": "Separate renderer observation; MYGO_FRAME_STATS=1; no resource sampling"
+        },
+        "screenshot_inventory": "Separate window capture with example names, images and status text; measured runs used the unmodified live inventory.",
+        "runs": [
+          {
+            "name": "mygo-beta",
+            "run": 1,
+            "backend": "native Wayland / KDE Plasma",
+            "container_count": 30,
+            "initial_load_ms": 4,
+            "ready_with_data_seconds": 0.20102217805106193,
+            "warmup_seconds": 4,
+            "idle_seconds": 20.089718124014325,
+            "idle_cpu_percent_one_core": 0.0,
+            "idle_rss_median_bytes": 122368000.0,
+            "idle_pss_median_bytes": 111148032.0,
+            "binary_bytes": 13746439,
+            "binary_sha256": "67ed2681714003058a453bc502fe9b21d7598f3a6ceaee1d26a9c36a1d48a326",
+            "capture_pixels": [
+              1000,
+              680
+            ],
+            "graphics_libraries": [
+              "/usr/lib/libEGL.so.1.1.0",
+              "/usr/lib/libEGL_mesa.so.0.0.0",
+              "/usr/lib/libGLX.so.0.0.0",
+              "/usr/lib/libGLdispatch.so.0.0.0",
+              "/usr/lib/libgtk-4.so.1.2400.2",
+              "/usr/lib/libvulkan.so.1.4.363",
+              "/usr/lib/libvulkan_intel.so"
+            ],
+            "samples": [
+              {
+                "rss_bytes": 122368000,
+                "pss_bytes": 111180800,
+                "cpu_seconds": 0.3,
+                "processes": 1
+              },
+              {
+                "rss_bytes": 122368000,
+                "pss_bytes": 111180800,
+                "cpu_seconds": 0.3,
+                "processes": 1
+              },
+              {
+                "rss_bytes": 122368000,
+                "pss_bytes": 111148032,
+                "cpu_seconds": 0.3,
+                "processes": 1
+              },
+              {
+                "rss_bytes": 122368000,
+                "pss_bytes": 111148032,
+                "cpu_seconds": 0.3,
+                "processes": 1
+              },
+              {
+                "rss_bytes": 122368000,
+                "pss_bytes": 111148032,
+                "cpu_seconds": 0.3,
+                "processes": 1
+              },
+              {
+                "rss_bytes": 122368000,
+                "pss_bytes": 111148032,
+                "cpu_seconds": 0.3,
+                "processes": 1
+              },
+              {
+                "rss_bytes": 122368000,
+                "pss_bytes": 111148032,
+                "cpu_seconds": 0.3,
+                "processes": 1
+              },
+              {
+                "rss_bytes": 122368000,
+                "pss_bytes": 111148032,
+                "cpu_seconds": 0.3,
+                "processes": 1
+              },
+              {
+                "rss_bytes": 122368000,
+                "pss_bytes": 111148032,
+                "cpu_seconds": 0.3,
+                "processes": 1
+              },
+              {
+                "rss_bytes": 122368000,
+                "pss_bytes": 111148032,
+                "cpu_seconds": 0.3,
+                "processes": 1
+              },
+              {
+                "rss_bytes": 122368000,
+                "pss_bytes": 111148032,
+                "cpu_seconds": 0.3,
+                "processes": 1
+              },
+              {
+                "rss_bytes": 122368000,
+                "pss_bytes": 111148032,
+                "cpu_seconds": 0.3,
+                "processes": 1
+              },
+              {
+                "rss_bytes": 122368000,
+                "pss_bytes": 111148032,
+                "cpu_seconds": 0.3,
+                "processes": 1
+              },
+              {
+                "rss_bytes": 122368000,
+                "pss_bytes": 111148032,
+                "cpu_seconds": 0.3,
+                "processes": 1
+              },
+              {
+                "rss_bytes": 122368000,
+                "pss_bytes": 111148032,
+                "cpu_seconds": 0.3,
+                "processes": 1
+              },
+              {
+                "rss_bytes": 122368000,
+                "pss_bytes": 111148032,
+                "cpu_seconds": 0.3,
+                "processes": 1
+              },
+              {
+                "rss_bytes": 122368000,
+                "pss_bytes": 111148032,
+                "cpu_seconds": 0.3,
+                "processes": 1
+              },
+              {
+                "rss_bytes": 122368000,
+                "pss_bytes": 111148032,
+                "cpu_seconds": 0.3,
+                "processes": 1
+              },
+              {
+                "rss_bytes": 122368000,
+                "pss_bytes": 111148032,
+                "cpu_seconds": 0.3,
+                "processes": 1
+              },
+              {
+                "rss_bytes": 122368000,
+                "pss_bytes": 111148032,
+                "cpu_seconds": 0.3,
+                "processes": 1
+              },
+              {
+                "rss_bytes": 122368000,
+                "pss_bytes": 111148032,
+                "cpu_seconds": 0.3,
+                "processes": 1
+              },
+              {
+                "rss_bytes": 122368000,
+                "pss_bytes": 111148032,
+                "cpu_seconds": 0.3,
+                "processes": 1
+              },
+              {
+                "rss_bytes": 122368000,
+                "pss_bytes": 111148032,
+                "cpu_seconds": 0.3,
+                "processes": 1
+              },
+              {
+                "rss_bytes": 122433536,
+                "pss_bytes": 111149056,
+                "cpu_seconds": 0.3,
+                "processes": 1
+              },
+              {
+                "rss_bytes": 122433536,
+                "pss_bytes": 111149056,
+                "cpu_seconds": 0.3,
+                "processes": 1
+              },
+              {
+                "rss_bytes": 122433536,
+                "pss_bytes": 111149056,
+                "cpu_seconds": 0.3,
+                "processes": 1
+              },
+              {
+                "rss_bytes": 122433536,
+                "pss_bytes": 111149056,
+                "cpu_seconds": 0.3,
+                "processes": 1
+              },
+              {
+                "rss_bytes": 122433536,
+                "pss_bytes": 111149056,
+                "cpu_seconds": 0.3,
+                "processes": 1
+              },
+              {
+                "rss_bytes": 122433536,
+                "pss_bytes": 111149056,
+                "cpu_seconds": 0.3,
+                "processes": 1
+              },
+              {
+                "rss_bytes": 122433536,
+                "pss_bytes": 111149056,
+                "cpu_seconds": 0.3,
+                "processes": 1
+              },
+              {
+                "rss_bytes": 122433536,
+                "pss_bytes": 111149056,
+                "cpu_seconds": 0.3,
+                "processes": 1
+              },
+              {
+                "rss_bytes": 122433536,
+                "pss_bytes": 111149056,
+                "cpu_seconds": 0.3,
+                "processes": 1
+              },
+              {
+                "rss_bytes": 122433536,
+                "pss_bytes": 111149056,
+                "cpu_seconds": 0.3,
+                "processes": 1
+              },
+              {
+                "rss_bytes": 122433536,
+                "pss_bytes": 111132672,
+                "cpu_seconds": 0.3,
+                "processes": 1
+              },
+              {
+                "rss_bytes": 122433536,
+                "pss_bytes": 111132672,
+                "cpu_seconds": 0.3,
+                "processes": 1
+              },
+              {
+                "rss_bytes": 122433536,
+                "pss_bytes": 111132672,
+                "cpu_seconds": 0.3,
+                "processes": 1
+              },
+              {
+                "rss_bytes": 122433536,
+                "pss_bytes": 111132672,
+                "cpu_seconds": 0.3,
+                "processes": 1
+              },
+              {
+                "rss_bytes": 122433536,
+                "pss_bytes": 111132672,
+                "cpu_seconds": 0.3,
+                "processes": 1
+              },
+              {
+                "rss_bytes": 122433536,
+                "pss_bytes": 111132672,
+                "cpu_seconds": 0.3,
+                "processes": 1
+              },
+              {
+                "rss_bytes": 122433536,
+                "pss_bytes": 111132672,
+                "cpu_seconds": 0.3,
+                "processes": 1
+              }
+            ],
+            "matches_initial_inventory": true,
+            "ids_sha256": "bd0c7cbf3dc9a49b36485624e3220fa947505095c25c1992edb6346a3f6c5c7f"
+          },
+          {
+            "name": "mygo-beta",
+            "run": 2,
+            "backend": "native Wayland / KDE Plasma",
+            "container_count": 30,
+            "initial_load_ms": 4,
+            "ready_with_data_seconds": 0.20141648198477924,
+            "warmup_seconds": 4,
+            "idle_seconds": 20.0895191290183,
+            "idle_cpu_percent_one_core": 0.0,
+            "idle_rss_median_bytes": 125980672.0,
+            "idle_pss_median_bytes": 113999872.0,
+            "binary_bytes": 13746439,
+            "binary_sha256": "67ed2681714003058a453bc502fe9b21d7598f3a6ceaee1d26a9c36a1d48a326",
+            "capture_pixels": [
+              1000,
+              680
+            ],
+            "graphics_libraries": [
+              "/usr/lib/libEGL.so.1.1.0",
+              "/usr/lib/libEGL_mesa.so.0.0.0",
+              "/usr/lib/libGLX.so.0.0.0",
+              "/usr/lib/libGLdispatch.so.0.0.0",
+              "/usr/lib/libgtk-4.so.1.2400.2",
+              "/usr/lib/libvulkan.so.1.4.363",
+              "/usr/lib/libvulkan_intel.so"
+            ],
+            "samples": [
+              {
+                "rss_bytes": 125980672,
+                "pss_bytes": 114699264,
+                "cpu_seconds": 0.27,
+                "processes": 1
+              },
+              {
+                "rss_bytes": 125980672,
+                "pss_bytes": 114699264,
+                "cpu_seconds": 0.27,
+                "processes": 1
+              },
+              {
+                "rss_bytes": 125980672,
+                "pss_bytes": 114001920,
+                "cpu_seconds": 0.27,
+                "processes": 1
+              },
+              {
+                "rss_bytes": 125980672,
+                "pss_bytes": 114001920,
+                "cpu_seconds": 0.27,
+                "processes": 1
+              },
+              {
+                "rss_bytes": 125980672,
+                "pss_bytes": 114001920,
+                "cpu_seconds": 0.27,
+                "processes": 1
+              },
+              {
+                "rss_bytes": 125980672,
+                "pss_bytes": 114001920,
+                "cpu_seconds": 0.27,
+                "processes": 1
+              },
+              {
+                "rss_bytes": 125980672,
+                "pss_bytes": 114001920,
+                "cpu_seconds": 0.27,
+                "processes": 1
+              },
+              {
+                "rss_bytes": 125980672,
+                "pss_bytes": 114001920,
+                "cpu_seconds": 0.27,
+                "processes": 1
+              },
+              {
+                "rss_bytes": 125980672,
+                "pss_bytes": 114001920,
+                "cpu_seconds": 0.27,
+                "processes": 1
+              },
+              {
+                "rss_bytes": 125980672,
+                "pss_bytes": 113997824,
+                "cpu_seconds": 0.27,
+                "processes": 1
+              },
+              {
+                "rss_bytes": 125980672,
+                "pss_bytes": 114001920,
+                "cpu_seconds": 0.27,
+                "processes": 1
+              },
+              {
+                "rss_bytes": 125980672,
+                "pss_bytes": 114001920,
+                "cpu_seconds": 0.27,
+                "processes": 1
+              },
+              {
+                "rss_bytes": 125980672,
+                "pss_bytes": 114001920,
+                "cpu_seconds": 0.27,
+                "processes": 1
+              },
+              {
+                "rss_bytes": 125980672,
+                "pss_bytes": 114001920,
+                "cpu_seconds": 0.27,
+                "processes": 1
+              },
+              {
+                "rss_bytes": 125980672,
+                "pss_bytes": 114001920,
+                "cpu_seconds": 0.27,
+                "processes": 1
+              },
+              {
+                "rss_bytes": 125980672,
+                "pss_bytes": 114001920,
+                "cpu_seconds": 0.27,
+                "processes": 1
+              },
+              {
+                "rss_bytes": 125980672,
+                "pss_bytes": 114001920,
+                "cpu_seconds": 0.27,
+                "processes": 1
+              },
+              {
+                "rss_bytes": 125980672,
+                "pss_bytes": 114001920,
+                "cpu_seconds": 0.27,
+                "processes": 1
+              },
+              {
+                "rss_bytes": 125980672,
+                "pss_bytes": 114001920,
+                "cpu_seconds": 0.27,
+                "processes": 1
+              },
+              {
+                "rss_bytes": 125980672,
+                "pss_bytes": 114001920,
+                "cpu_seconds": 0.27,
+                "processes": 1
+              },
+              {
+                "rss_bytes": 125980672,
+                "pss_bytes": 114001920,
+                "cpu_seconds": 0.27,
+                "processes": 1
+              },
+              {
+                "rss_bytes": 125980672,
+                "pss_bytes": 113789952,
+                "cpu_seconds": 0.27,
+                "processes": 1
+              },
+              {
+                "rss_bytes": 125980672,
+                "pss_bytes": 113789952,
+                "cpu_seconds": 0.27,
+                "processes": 1
+              },
+              {
+                "rss_bytes": 126046208,
+                "pss_bytes": 113790976,
+                "cpu_seconds": 0.27,
+                "processes": 1
+              },
+              {
+                "rss_bytes": 126046208,
+                "pss_bytes": 113790976,
+                "cpu_seconds": 0.27,
+                "processes": 1
+              },
+              {
+                "rss_bytes": 126046208,
+                "pss_bytes": 113790976,
+                "cpu_seconds": 0.27,
+                "processes": 1
+              },
+              {
+                "rss_bytes": 126046208,
+                "pss_bytes": 113790976,
+                "cpu_seconds": 0.27,
+                "processes": 1
+              },
+              {
+                "rss_bytes": 126046208,
+                "pss_bytes": 113790976,
+                "cpu_seconds": 0.27,
+                "processes": 1
+              },
+              {
+                "rss_bytes": 126046208,
+                "pss_bytes": 113790976,
+                "cpu_seconds": 0.27,
+                "processes": 1
+              },
+              {
+                "rss_bytes": 126046208,
+                "pss_bytes": 113785856,
+                "cpu_seconds": 0.27,
+                "processes": 1
+              },
+              {
+                "rss_bytes": 126046208,
+                "pss_bytes": 113790976,
+                "cpu_seconds": 0.27,
+                "processes": 1
+              },
+              {
+                "rss_bytes": 126046208,
+                "pss_bytes": 113790976,
+                "cpu_seconds": 0.27,
+                "processes": 1
+              },
+              {
+                "rss_bytes": 126046208,
+                "pss_bytes": 113790976,
+                "cpu_seconds": 0.27,
+                "processes": 1
+              },
+              {
+                "rss_bytes": 126046208,
+                "pss_bytes": 113790976,
+                "cpu_seconds": 0.27,
+                "processes": 1
+              },
+              {
+                "rss_bytes": 126046208,
+                "pss_bytes": 113790976,
+                "cpu_seconds": 0.27,
+                "processes": 1
+              },
+              {
+                "rss_bytes": 126046208,
+                "pss_bytes": 113789952,
+                "cpu_seconds": 0.27,
+                "processes": 1
+              },
+              {
+                "rss_bytes": 126046208,
+                "pss_bytes": 113790976,
+                "cpu_seconds": 0.27,
+                "processes": 1
+              },
+              {
+                "rss_bytes": 126046208,
+                "pss_bytes": 113789952,
+                "cpu_seconds": 0.27,
+                "processes": 1
+              },
+              {
+                "rss_bytes": 126046208,
+                "pss_bytes": 113790976,
+                "cpu_seconds": 0.27,
+                "processes": 1
+              },
+              {
+                "rss_bytes": 126046208,
+                "pss_bytes": 113790976,
+                "cpu_seconds": 0.27,
+                "processes": 1
+              }
+            ],
+            "matches_initial_inventory": true,
+            "ids_sha256": "bd0c7cbf3dc9a49b36485624e3220fa947505095c25c1992edb6346a3f6c5c7f"
+          },
+          {
+            "name": "mygo-beta",
+            "run": 3,
+            "backend": "native Wayland / KDE Plasma",
+            "container_count": 30,
+            "initial_load_ms": 4,
+            "ready_with_data_seconds": 0.2013639439828694,
+            "warmup_seconds": 4,
+            "idle_seconds": 20.094182525994256,
+            "idle_cpu_percent_one_core": 0.0,
+            "idle_rss_median_bytes": 122245120.0,
+            "idle_pss_median_bytes": 74571776.0,
+            "binary_bytes": 13746439,
+            "binary_sha256": "67ed2681714003058a453bc502fe9b21d7598f3a6ceaee1d26a9c36a1d48a326",
+            "capture_pixels": [
+              1000,
+              680
+            ],
+            "graphics_libraries": [
+              "/usr/lib/libEGL.so.1.1.0",
+              "/usr/lib/libEGL_mesa.so.0.0.0",
+              "/usr/lib/libGLX.so.0.0.0",
+              "/usr/lib/libGLdispatch.so.0.0.0",
+              "/usr/lib/libgtk-4.so.1.2400.2",
+              "/usr/lib/libvulkan.so.1.4.363",
+              "/usr/lib/libvulkan_intel.so"
+            ],
+            "samples": [
+              {
+                "rss_bytes": 122245120,
+                "pss_bytes": 74571776,
+                "cpu_seconds": 0.27,
+                "processes": 1
+              },
+              {
+                "rss_bytes": 122245120,
+                "pss_bytes": 74571776,
+                "cpu_seconds": 0.27,
+                "processes": 1
+              },
+              {
+                "rss_bytes": 122245120,
+                "pss_bytes": 74571776,
+                "cpu_seconds": 0.27,
+                "processes": 1
+              },
+              {
+                "rss_bytes": 122245120,
+                "pss_bytes": 74571776,
+                "cpu_seconds": 0.27,
+                "processes": 1
+              },
+              {
+                "rss_bytes": 122245120,
+                "pss_bytes": 74571776,
+                "cpu_seconds": 0.27,
+                "processes": 1
+              },
+              {
+                "rss_bytes": 122245120,
+                "pss_bytes": 74571776,
+                "cpu_seconds": 0.27,
+                "processes": 1
+              },
+              {
+                "rss_bytes": 122245120,
+                "pss_bytes": 74571776,
+                "cpu_seconds": 0.27,
+                "processes": 1
+              },
+              {
+                "rss_bytes": 122245120,
+                "pss_bytes": 74565632,
+                "cpu_seconds": 0.27,
+                "processes": 1
+              },
+              {
+                "rss_bytes": 122245120,
+                "pss_bytes": 74571776,
+                "cpu_seconds": 0.27,
+                "processes": 1
+              },
+              {
+                "rss_bytes": 122245120,
+                "pss_bytes": 74571776,
+                "cpu_seconds": 0.27,
+                "processes": 1
+              },
+              {
+                "rss_bytes": 122245120,
+                "pss_bytes": 74571776,
+                "cpu_seconds": 0.27,
+                "processes": 1
+              },
+              {
+                "rss_bytes": 122245120,
+                "pss_bytes": 74571776,
+                "cpu_seconds": 0.27,
+                "processes": 1
+              },
+              {
+                "rss_bytes": 122245120,
+                "pss_bytes": 74571776,
+                "cpu_seconds": 0.27,
+                "processes": 1
+              },
+              {
+                "rss_bytes": 122245120,
+                "pss_bytes": 74571776,
+                "cpu_seconds": 0.27,
+                "processes": 1
+              },
+              {
+                "rss_bytes": 122245120,
+                "pss_bytes": 74571776,
+                "cpu_seconds": 0.27,
+                "processes": 1
+              },
+              {
+                "rss_bytes": 122245120,
+                "pss_bytes": 74571776,
+                "cpu_seconds": 0.27,
+                "processes": 1
+              },
+              {
+                "rss_bytes": 122245120,
+                "pss_bytes": 74571776,
+                "cpu_seconds": 0.27,
+                "processes": 1
+              },
+              {
+                "rss_bytes": 122245120,
+                "pss_bytes": 74571776,
+                "cpu_seconds": 0.27,
+                "processes": 1
+              },
+              {
+                "rss_bytes": 122245120,
+                "pss_bytes": 74571776,
+                "cpu_seconds": 0.27,
+                "processes": 1
+              },
+              {
+                "rss_bytes": 122245120,
+                "pss_bytes": 74571776,
+                "cpu_seconds": 0.27,
+                "processes": 1
+              },
+              {
+                "rss_bytes": 122245120,
+                "pss_bytes": 74571776,
+                "cpu_seconds": 0.27,
+                "processes": 1
+              },
+              {
+                "rss_bytes": 122245120,
+                "pss_bytes": 74571776,
+                "cpu_seconds": 0.27,
+                "processes": 1
+              },
+              {
+                "rss_bytes": 122245120,
+                "pss_bytes": 74571776,
+                "cpu_seconds": 0.27,
+                "processes": 1
+              },
+              {
+                "rss_bytes": 122310656,
+                "pss_bytes": 74572800,
+                "cpu_seconds": 0.27,
+                "processes": 1
+              },
+              {
+                "rss_bytes": 122310656,
+                "pss_bytes": 74572800,
+                "cpu_seconds": 0.27,
+                "processes": 1
+              },
+              {
+                "rss_bytes": 122310656,
+                "pss_bytes": 74572800,
+                "cpu_seconds": 0.27,
+                "processes": 1
+              },
+              {
+                "rss_bytes": 122310656,
+                "pss_bytes": 74572800,
+                "cpu_seconds": 0.27,
+                "processes": 1
+              },
+              {
+                "rss_bytes": 122310656,
+                "pss_bytes": 74572800,
+                "cpu_seconds": 0.27,
+                "processes": 1
+              },
+              {
+                "rss_bytes": 122310656,
+                "pss_bytes": 74572800,
+                "cpu_seconds": 0.27,
+                "processes": 1
+              },
+              {
+                "rss_bytes": 122310656,
+                "pss_bytes": 74572800,
+                "cpu_seconds": 0.27,
+                "processes": 1
+              },
+              {
+                "rss_bytes": 122310656,
+                "pss_bytes": 74572800,
+                "cpu_seconds": 0.27,
+                "processes": 1
+              },
+              {
+                "rss_bytes": 122310656,
+                "pss_bytes": 74572800,
+                "cpu_seconds": 0.27,
+                "processes": 1
+              },
+              {
+                "rss_bytes": 122310656,
+                "pss_bytes": 74572800,
+                "cpu_seconds": 0.27,
+                "processes": 1
+              },
+              {
+                "rss_bytes": 122310656,
+                "pss_bytes": 74572800,
+                "cpu_seconds": 0.27,
+                "processes": 1
+              },
+              {
+                "rss_bytes": 122310656,
+                "pss_bytes": 74572800,
+                "cpu_seconds": 0.27,
+                "processes": 1
+              },
+              {
+                "rss_bytes": 122310656,
+                "pss_bytes": 74572800,
+                "cpu_seconds": 0.27,
+                "processes": 1
+              },
+              {
+                "rss_bytes": 122310656,
+                "pss_bytes": 74572800,
+                "cpu_seconds": 0.27,
+                "processes": 1
+              },
+              {
+                "rss_bytes": 122310656,
+                "pss_bytes": 74572800,
+                "cpu_seconds": 0.27,
+                "processes": 1
+              },
+              {
+                "rss_bytes": 122310656,
+                "pss_bytes": 74572800,
+                "cpu_seconds": 0.27,
+                "processes": 1
+              },
+              {
+                "rss_bytes": 122310656,
+                "pss_bytes": 74572800,
+                "cpu_seconds": 0.27,
+                "processes": 1
+              }
+            ],
+            "matches_initial_inventory": true,
+            "ids_sha256": "bd0c7cbf3dc9a49b36485624e3220fa947505095c25c1992edb6346a3f6c5c7f"
+          }
+        ],
+        "lines": {
+          "code": 138,
+          "physical": 149
+        },
+        "build_lines": {
+          "code": 32,
+          "physical": 35
+        },
+        "binary_bytes": 13746439,
+        "binary_sha256": "67ed2681714003058a453bc502fe9b21d7598f3a6ceaee1d26a9c36a1d48a326",
+        "size_label": "ELF executable",
+        "historical_snapshot_baseline": null,
+        "all_runs_match_reference_ids": true,
+        "screenshot": ".verification/mygo-beta-20261207/mygo-beta-gallery-window.png",
+        "measurement_label": "2026-12-07 \u00b7 Wayland \u00b7 3 \u00d7 20 s",
+        "native_input_observation": {
+          "name": "mygo-beta",
+          "backend": "native Wayland",
+          "container_count": 30,
+          "ids_sha256": "bd0c7cbf3dc9a49b36485624e3220fa947505095c25c1992edb6346a3f6c5c7f",
+          "binary_sha256": "67ed2681714003058a453bc502fe9b21d7598f3a6ceaee1d26a9c36a1d48a326",
+          "search_case_insensitive": true,
+          "search_clear": true,
+          "no_matches": true,
+          "refresh_observed": true,
+          "successful_loads": 3,
+          "failed_refresh_retains_data": true,
+          "responsive_during_timeout": true,
+          "timeout_seconds": 10.299393265973777,
+          "recovery": true,
+          "input": "KDE Wayland keyboard; AT-SPI focus and text checks; Tab and Space on Refresh"
+        },
+        "clean_build": {
+          "name": "mygo-beta",
+          "runs": [
+            {
+              "name": "mygo-beta",
+              "run": 1,
+              "revision": "5762a626949accfbaa42a811c9313c00acd76139",
+              "compiler": "go version go1.27.4-X:nodwarf5 linux/amd64",
+              "profile": "Default optimized Go compiler, CGO_ENABLED=0, trimpath, inspector disabled, production=1, stripped, VCS stamping disabled",
+              "cache": "Empty Go build cache including standard library; module sources pre-downloaded",
+              "jobs": 4,
+              "downloads_in_timing": false,
+              "filesystem_cache": "Not flushed; no OS-wide cache or service changes",
+              "kernel": "7.3.6-1-cachyos",
+              "command": [
+                "go",
+                "build",
+                "-buildvcs=false",
+                "-p",
+                "4",
+                "-trimpath",
+                "-tags",
+                "mygo_noinspector",
+                "-ldflags",
+                "-s -w -X github.com/egoist/mygo.production=1",
+                "-o",
+                "/home/maximep/projects/ferrydock-experiments/.verification/mygo-beta-20261207/builds/mygo-beta-1/mygo-beta-containers",
+                "."
+              ],
+              "elapsed_seconds": 10.457419126993045,
+              "wall_seconds": 10.45,
+              "user_seconds": 49.53,
+              "system_seconds": 5.23,
+              "max_process_rss_kib": 758868,
+              "exit_code": 0,
+              "binary_bytes": 13746439,
+              "binary_sha256": "67ed2681714003058a453bc502fe9b21d7598f3a6ceaee1d26a9c36a1d48a326"
+            },
+            {
+              "name": "mygo-beta",
+              "run": 2,
+              "revision": "5762a626949accfbaa42a811c9313c00acd76139",
+              "compiler": "go version go1.27.4-X:nodwarf5 linux/amd64",
+              "profile": "Default optimized Go compiler, CGO_ENABLED=0, trimpath, inspector disabled, production=1, stripped, VCS stamping disabled",
+              "cache": "Empty Go build cache including standard library; module sources pre-downloaded",
+              "jobs": 4,
+              "downloads_in_timing": false,
+              "filesystem_cache": "Not flushed; no OS-wide cache or service changes",
+              "kernel": "7.3.6-1-cachyos",
+              "command": [
+                "go",
+                "build",
+                "-buildvcs=false",
+                "-p",
+                "4",
+                "-trimpath",
+                "-tags",
+                "mygo_noinspector",
+                "-ldflags",
+                "-s -w -X github.com/egoist/mygo.production=1",
+                "-o",
+                "/home/maximep/projects/ferrydock-experiments/.verification/mygo-beta-20261207/builds/mygo-beta-2/mygo-beta-containers",
+                "."
+              ],
+              "elapsed_seconds": 11.816740912036039,
+              "wall_seconds": 11.81,
+              "user_seconds": 56.84,
+              "system_seconds": 4.7,
+              "max_process_rss_kib": 769636,
+              "exit_code": 0,
+              "binary_bytes": 13746439,
+              "binary_sha256": "67ed2681714003058a453bc502fe9b21d7598f3a6ceaee1d26a9c36a1d48a326"
+            },
+            {
+              "name": "mygo-beta",
+              "run": 3,
+              "revision": "5762a626949accfbaa42a811c9313c00acd76139",
+              "compiler": "go version go1.27.4-X:nodwarf5 linux/amd64",
+              "profile": "Default optimized Go compiler, CGO_ENABLED=0, trimpath, inspector disabled, production=1, stripped, VCS stamping disabled",
+              "cache": "Empty Go build cache including standard library; module sources pre-downloaded",
+              "jobs": 4,
+              "downloads_in_timing": false,
+              "filesystem_cache": "Not flushed; no OS-wide cache or service changes",
+              "kernel": "7.3.6-1-cachyos",
+              "command": [
+                "go",
+                "build",
+                "-buildvcs=false",
+                "-p",
+                "4",
+                "-trimpath",
+                "-tags",
+                "mygo_noinspector",
+                "-ldflags",
+                "-s -w -X github.com/egoist/mygo.production=1",
+                "-o",
+                "/home/maximep/projects/ferrydock-experiments/.verification/mygo-beta-20261207/builds/mygo-beta-3/mygo-beta-containers",
+                "."
+              ],
+              "elapsed_seconds": 12.133291580947116,
+              "wall_seconds": 12.13,
+              "user_seconds": 61.04,
+              "system_seconds": 4.67,
+              "max_process_rss_kib": 751880,
+              "exit_code": 0,
+              "binary_bytes": 13746439,
+              "binary_sha256": "67ed2681714003058a453bc502fe9b21d7598f3a6ceaee1d26a9c36a1d48a326"
+            }
+          ],
+          "median_seconds": 11.816740912036039,
+          "min_seconds": 10.457419126993045,
+          "max_seconds": 12.133291580947116
+        },
+        "profile": "go version go1.27.4-X:nodwarf5 linux/amd64; Default optimized Go compiler, CGO_ENABLED=0, trimpath, inspector disabled, production=1, stripped, VCS stamping disabled",
+        "build_observation": {
+          "elapsed_s": 11.816740912036039,
+          "cache": "Median of 3 clean production builds; sources pre-fetched; 4 jobs"
+        },
+        "source_sha256": {
+          "mygo-beta-containers/main.go": "7352222ce19d52a2088a435a4e1670ead6083f8659edce86f7828c8378d16842",
+          "mygo-beta-containers/go.mod": "fcf7cce0107721819636e12e8fcf0b8336beb8e63164239ad60101d2678432c8"
+        },
+        "idle_rss_median_bytes": {
+          "median": 122368000.0,
+          "min": 122245120.0,
+          "max": 125980672.0
+        },
+        "idle_pss_median_bytes": {
+          "median": 111148032.0,
+          "min": 74571776.0,
+          "max": 113999872.0
+        },
+        "idle_cpu_percent_one_core": {
+          "median": 0.0,
+          "min": 0.0,
+          "max": 0.0
+        },
+        "initial_load_ms": {
+          "median": 4,
+          "min": 4,
+          "max": 4
+        }
+      }
+    },
+    "protocol": "Native Wayland, DISPLAY removed; 1000\u00d7680 requested window, captured surface dimensions recorded; owned window activated; 4s warmup, 20s idle, 500ms samples; 3 runtime runs and 3 isolated optimized builds per app; dependency downloads excluded from build timing; no OS-wide cache flushing; native Refresh, search, failure and recovery checks on the measured production binaries",
+    "build_time_scope": "Empty language build caches. Go recompiles its packages; Cargo uses the installed Rust standard library; Zig rebuilds with empty local/global caches. Dependency sources and OS filesystem caches remain available.",
+    "host": {
+      "cpu": "Intel(R) Core(TM) Ultra 7 155H",
+      "logical_cpus": 22,
+      "kernel": "7.3.6-1-cachyos",
+      "desktop": "KDE Plasma",
+      "window_system": "Wayland"
+    }
+  }
 }

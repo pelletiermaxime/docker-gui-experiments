@@ -1,0 +1,17 @@
+{
+  "name": "mygo-beta",
+  "backend": "native Wayland",
+  "container_count": 30,
+  "ids_sha256": "bd0c7cbf3dc9a49b36485624e3220fa947505095c25c1992edb6346a3f6c5c7f",
+  "binary_sha256": "67ed2681714003058a453bc502fe9b21d7598f3a6ceaee1d26a9c36a1d48a326",
+  "search_case_insensitive": true,
+  "search_clear": true,
+  "no_matches": true,
+  "refresh_observed": true,
+  "successful_loads": 3,
+  "failed_refresh_retains_data": true,
+  "responsive_during_timeout": true,
+  "timeout_seconds": 10.299393265973777,
+  "recovery": true,
+  "input": "KDE Wayland keyboard; AT-SPI focus and text checks; Tab and Space on Refresh"
+}

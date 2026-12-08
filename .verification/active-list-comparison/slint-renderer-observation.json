@@ -1,0 +1,26 @@
+{
+  "scope": "Renderer-observation pilots only; the measured runs ran with performance logging disabled.",
+  "modes": [
+    {
+      "app": "slint-software",
+      "renderer": "software",
+      "binary_sha256": "bf3c1f63a0d2874cbb3fd7ff7281b1b2fa5ebdfdf0f79a2509b369194be9587c",
+      "renderer_diagnostic": [
+        "Slint: Build config: release; Backend: software"
+      ],
+      "vulkan_libraries": []
+    },
+    {
+      "app": "slint-wgpu",
+      "renderer": "femtovg-wgpu",
+      "binary_sha256": "bf3c1f63a0d2874cbb3fd7ff7281b1b2fa5ebdfdf0f79a2509b369194be9587c",
+      "renderer_diagnostic": [
+        "Slint: Build config: release; Backend: FemtoVG renderer with WGPU backend"
+      ],
+      "vulkan_libraries": [
+        "/usr/lib/libvulkan.so.1.4.363",
+        "/usr/lib/libvulkan_intel.so"
+      ]
+    }
+  ]
+}

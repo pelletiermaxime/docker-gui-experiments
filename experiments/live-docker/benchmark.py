@@ -13,15 +13,18 @@ import time
 
 ROOT = Path(__file__).resolve().parents[2]
 OUT = ROOT / ".verification/wayland-refresh-20261107"
+BETA_OUT = ROOT / ".verification/mygo-beta-20261207"
 APPS = {
     "nanoui": ("nanoui-containers", "nanoui-live-containers"),
     "mygo": ("mygo-containers", "mygo-containers"),
+    "mygo-beta": ("mygo-beta-containers", "mygo-beta-containers"),
     "gpui": ("gpui-containers", "gpui-live-containers"),
     "rune": ("rune-containers", "rune-live-containers"),
 }
 PINS = {
     "nanoui": "e26765e8422f0a719e3bb90d9d97067d92d495b7",
     "mygo": "1dfa5a1f912b75de41f8732ce1d38e1cd9a18421",
+    "mygo-beta": "5762a626949accfbaa42a811c9313c00acd76139",
     "gpui": "0.3.11",
     "rune": "f73f72cdc563534e4f7de9f5a79bed007ac42384",
 }
@@ -48,7 +51,7 @@ def build(name, number):
         cache = "Empty Cargo target; registry sources pre-downloaded; incremental and compiler wrappers disabled"
         compiler = subprocess.check_output(["rustc", "--version"], text=True).strip()
         profile = "opt-level=3, fat LTO, codegen-units=1, panic=abort, strip=true, force-unwind-tables=no"
-    elif name == "mygo":
+    elif name in ("mygo", "mygo-beta"):
         env.update(CGO_ENABLED="0", GOCACHE=str(directory / "go-cache"), GOMAXPROCS="4", GOPROXY="off", GOSUMDB="off", GOTOOLCHAIN="local")
         cwd = source
         binary = directory / executable
@@ -95,6 +98,8 @@ if __name__ == "__main__":
     parser.add_argument("--runs", type=int, default=3)
     parser.add_argument("--start", type=int, default=1)
     args = parser.parse_args()
+    if args.name == "mygo-beta":
+        OUT = BETA_OUT
     records = [build(args.name, number) for number in range(args.start, args.start + args.runs)]
     summary = {"name": args.name, "runs": records, "median_seconds": statistics.median(r["elapsed_seconds"] for r in records), "min_seconds": min(r["elapsed_seconds"] for r in records), "max_seconds": max(r["elapsed_seconds"] for r in records)}
     (OUT / f"{args.name}-builds.json").write_text(json.dumps(summary, indent=2) + "\n")

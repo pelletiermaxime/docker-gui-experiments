@@ -20,6 +20,319 @@
       "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
     },
     {
+      "path": ".verification/active-list-comparison/build_report.py",
+      "bytes": 13122,
+      "sha256": "6126cab5353af2d21f6e0510a48462f8d3044c9c3e2dd4c1032a64f974124676",
+      "original_sha256": "9322adc44c1c92a2c22ad38e6290490348f224136d4ef0bc1ddaff055ae92fc5"
+    },
+    {
+      "path": ".verification/active-list-comparison/filter-slint-software-1.json",
+      "bytes": 4607,
+      "sha256": "244b10f08dc0266ba06b921cdd00ca717007206a17f13aa6fcbbace66036c39d"
+    },
+    {
+      "path": ".verification/active-list-comparison/filter-slint-software-2.json",
+      "bytes": 4607,
+      "sha256": "289309b4b1ca7395d9387357061a8e1352b6ff7ae6909c74e78c9b9c9f73347f"
+    },
+    {
+      "path": ".verification/active-list-comparison/filter-slint-software-3.json",
+      "bytes": 4608,
+      "sha256": "d3f497dc76e35d56a52e7b90897c823620c075c4c0f907b729c9df53b5e8ac27"
+    },
+    {
+      "path": ".verification/active-list-comparison/filter-slint-wgpu-1.json",
+      "bytes": 4680,
+      "sha256": "e8c65129482fce8fc81bbe9271d7b6a26c3a1cb9489162772d98296c52cdc3a8"
+    },
+    {
+      "path": ".verification/active-list-comparison/filter-slint-wgpu-2.json",
+      "bytes": 4676,
+      "sha256": "b4836de064ce2f0f451ca1e8b311d976e4c7dc4058d2c727732c36962f8c8516"
+    },
+    {
+      "path": ".verification/active-list-comparison/filter-slint-wgpu-3.json",
+      "bytes": 4675,
+      "sha256": "301b72648de4a38d53304c08d638b0a6f5ca6b1000b5d42dc8db8e3fd53fb180"
+    },
+    {
+      "path": ".verification/active-list-comparison/gpui-1-initial.png",
+      "bytes": 86462,
+      "sha256": "665909f5c031071664b801884b84fa4cdf0c6dd4909abca736749dad53a46245"
+    },
+    {
+      "path": ".verification/active-list-comparison/gpui-1-scrolled.png",
+      "bytes": 88386,
+      "sha256": "01b6e4bf1bbf9845a6fbbccab8e97c684e3c73ef101aab038bbd9a4ebe09d9d5"
+    },
+    {
+      "path": ".verification/active-list-comparison/gpui-1.json",
+      "bytes": 16432,
+      "sha256": "4037f2bcfe8e7ab2abfc3c7e96f7527fd7211fca7aa307a7c3dbf01613d7e503"
+    },
+    {
+      "path": ".verification/active-list-comparison/gpui-2.json",
+      "bytes": 16439,
+      "sha256": "674630eeb8e793dfbbafc79aa6e5507ee27ac6c174f1f2799d6b69633b4c8145"
+    },
+    {
+      "path": ".verification/active-list-comparison/gpui-3.json",
+      "bytes": 16352,
+      "sha256": "6cf75d9e04be56f7a8c3fb54f29369a4d58451caa47ee38d0d1ac204c7fa9f13"
+    },
+    {
+      "path": ".verification/active-list-comparison/hover-slint-software-off-1.json",
+      "bytes": 45208,
+      "sha256": "0fd09da5691d24738b83e64d031d716aeb990b743bfa4796d62c9662df808c0b"
+    },
+    {
+      "path": ".verification/active-list-comparison/hover-slint-software-off-2.json",
+      "bytes": 43295,
+      "sha256": "78e8c53bae04d071619a619d6b01419671d828bb17d145bf1804313ef044272a"
+    },
+    {
+      "path": ".verification/active-list-comparison/hover-slint-software-off-3.json",
+      "bytes": 42174,
+      "sha256": "01130d409a364175a5fc93dcf79b0dc2db009d6ea420659de9fd93609b18e603"
+    },
+    {
+      "path": ".verification/active-list-comparison/hover-slint-software-on-1.json",
+      "bytes": 48135,
+      "sha256": "d7ae4fe815025bde8d3aab0d60cd5c2e463d532fbf3d6a73e8c8901f7538d8d4"
+    },
+    {
+      "path": ".verification/active-list-comparison/hover-slint-software-on-2.json",
+      "bytes": 44084,
+      "sha256": "9c9f35c3b2bcd37f09b1d83ef68293c068908a650a5843e2b6a61c64f73f55ea"
+    },
+    {
+      "path": ".verification/active-list-comparison/hover-slint-software-on-3.json",
+      "bytes": 44323,
+      "sha256": "78bf8e56becba4587d380427cbb2864449a5c55d8e212c79d7f3b8066822e731"
+    },
+    {
+      "path": ".verification/active-list-comparison/hover-slint-wgpu-off-1.json",
+      "bytes": 47270,
+      "sha256": "a4985e3de6762203183e5741890fc2afd3bd0c4090eb5bac1ca7383cb7fcfa34"
+    },
+    {
+      "path": ".verification/active-list-comparison/hover-slint-wgpu-off-2.json",
+      "bytes": 49468,
+      "sha256": "8b2902a64c0f7756133ffbf2f515e819c5a5c6d4d5e4ad4f249e052becfcf96f"
+    },
+    {
+      "path": ".verification/active-list-comparison/hover-slint-wgpu-off-3.json",
+      "bytes": 48343,
+      "sha256": "1ac50eb02119d6717083c23afc20fa7d4df7aafd0f2923551b838b3c5e359bd7"
+    },
+    {
+      "path": ".verification/active-list-comparison/hover-slint-wgpu-on-1.json",
+      "bytes": 49431,
+      "sha256": "ac3015cdb696af7476c69f3fe0650ab1bd8bb5a102c6c36a8a08d763d1e31887"
+    },
+    {
+      "path": ".verification/active-list-comparison/hover-slint-wgpu-on-2.json",
+      "bytes": 49609,
+      "sha256": "0b99affe0ff6c027bf303146fe5e687d796c2fc5a8edb4b18873b0eb810bcc09"
+    },
+    {
+      "path": ".verification/active-list-comparison/hover-slint-wgpu-on-3.json",
+      "bytes": 49070,
+      "sha256": "cb5937fe2488e07c712322a280e35bc13fb4ef199fada318551ab6d41e9c2400"
+    },
+    {
+      "path": ".verification/active-list-comparison/mygo-081-1-initial.png",
+      "bytes": 70994,
+      "sha256": "d185a47cdf193d4edf20a943340b7f607233d2cd869b4d453344c454b1e04ed5"
+    },
+    {
+      "path": ".verification/active-list-comparison/mygo-081-1-scrolled.png",
+      "bytes": 77482,
+      "sha256": "98a843719a6808786a98406117015fa57b0abe205cb6f79fea3b47ebde292850"
+    },
+    {
+      "path": ".verification/active-list-comparison/mygo-081-1.json",
+      "bytes": 23650,
+      "sha256": "0d9805230924c52daf6765ea664799567b95991eb5c7fe3471e2462d28458532"
+    },
+    {
+      "path": ".verification/active-list-comparison/mygo-081-2.json",
+      "bytes": 24460,
+      "sha256": "2555eae39cc751e00593b5cf099b17dec8e5151841864acefa8f7a40b4b96508"
+    },
+    {
+      "path": ".verification/active-list-comparison/mygo-081-3.json",
+      "bytes": 24426,
+      "sha256": "70d55dc1009db9a20888ae1d53ba624d3863e658dd91c820bec481247c622b95"
+    },
+    {
+      "path": ".verification/active-list-comparison/mygo-beta-1-initial.png",
+      "bytes": 71847,
+      "sha256": "f1cf9376c972e750e8089647b86b16a9004419a4d843d7840e06e6608cb092f5"
+    },
+    {
+      "path": ".verification/active-list-comparison/mygo-beta-1-scrolled.png",
+      "bytes": 75909,
+      "sha256": "b5765b67c2ff506efe04b03d8c1f2f6377729b1cab5e2c0829e6c7284cc54721"
+    },
+    {
+      "path": ".verification/active-list-comparison/mygo-beta-1.json",
+      "bytes": 28527,
+      "sha256": "b183c8cba85dd847e0108ca1edca86e43780b738ad7a1a3723de4716b8e9ef13"
+    },
+    {
+      "path": ".verification/active-list-comparison/mygo-beta-2.json",
+      "bytes": 28761,
+      "sha256": "3b99a4c8791512ed78033786a0693eb4a697b2de1bf5e9854f513440858d49e2"
+    },
+    {
+      "path": ".verification/active-list-comparison/mygo-beta-3.json",
+      "bytes": 28704,
+      "sha256": "46bef9faadf8950b32111ec428310c72e7ccedbd7e0f9e4a7065f1c00f7b8d7e"
+    },
+    {
+      "path": ".verification/active-list-comparison/pace-gpui-1-initial.png",
+      "bytes": 86462,
+      "sha256": "665909f5c031071664b801884b84fa4cdf0c6dd4909abca736749dad53a46245"
+    },
+    {
+      "path": ".verification/active-list-comparison/pace-gpui-1-scrolled.png",
+      "bytes": 86676,
+      "sha256": "d5727ecfbf58de0a38cddd121c3e3a52169ca20cfd5922271b13f7a43858949f"
+    },
+    {
+      "path": ".verification/active-list-comparison/pace-gpui-1.json",
+      "bytes": 13384,
+      "sha256": "32b90138fec1c8b29b40c19962224b627b3768b9f84e3cc31a193f0dd87b9e69"
+    },
+    {
+      "path": ".verification/active-list-comparison/pace-gpui-2.json",
+      "bytes": 13388,
+      "sha256": "5574137b16e1699c5373a92b82c50931191cf5f57a6546c5820d8337faec8c31"
+    },
+    {
+      "path": ".verification/active-list-comparison/pace-gpui-3.json",
+      "bytes": 13392,
+      "sha256": "ef08299c826a4538e19fd66851e01a2a196f7742468cd134cd225e34677aee13"
+    },
+    {
+      "path": ".verification/active-list-comparison/pace-mygo-081-1-initial.png",
+      "bytes": 70994,
+      "sha256": "d185a47cdf193d4edf20a943340b7f607233d2cd869b4d453344c454b1e04ed5"
+    },
+    {
+      "path": ".verification/active-list-comparison/pace-mygo-081-1-scrolled.png",
+      "bytes": 76105,
+      "sha256": "7b82a887a97b08d3def4c6d65180d1d01fbe0c4420cc23539ca268b272fd72f2"
+    },
+    {
+      "path": ".verification/active-list-comparison/pace-mygo-081-1.json",
+      "bytes": 14936,
+      "sha256": "dc8dd259a4aef8c77de0ab14d4cfa1097781e51be5fd2c85e60c7f2be6262f3b"
+    },
+    {
+      "path": ".verification/active-list-comparison/pace-mygo-081-2.json",
+      "bytes": 15008,
+      "sha256": "b73a53cca2c667645941ebc2d8c52abb26dd1fc6c648223a9b3f7b1cb7a476c0"
+    },
+    {
+      "path": ".verification/active-list-comparison/pace-mygo-081-3.json",
+      "bytes": 15329,
+      "sha256": "f78413fb72626646ea64eebfc31c01abe99cec5695c8407530049b4504e3dc2b"
+    },
+    {
+      "path": ".verification/active-list-comparison/pace-mygo-beta-1-initial.png",
+      "bytes": 71750,
+      "sha256": "a049a783403635f7032f6147d21415030314bf9e1a5daea248afa27ddf1231b9"
+    },
+    {
+      "path": ".verification/active-list-comparison/pace-mygo-beta-1-scrolled.png",
+      "bytes": 73680,
+      "sha256": "f71e89f12a5300a92080308c602e2941c12596408cc2f9f93bfb1fe9c745381b"
+    },
+    {
+      "path": ".verification/active-list-comparison/pace-mygo-beta-1.json",
+      "bytes": 26220,
+      "sha256": "bf190645c5003db499e0982f40f750e537ae254e2b5c4c9cf8168ef53fbae0d7"
+    },
+    {
+      "path": ".verification/active-list-comparison/pace-mygo-beta-2.json",
+      "bytes": 24955,
+      "sha256": "53b24e9f70445995bb0789b33cbff824c7de3ebc72661661e2f6f2d3c29a567e"
+    },
+    {
+      "path": ".verification/active-list-comparison/pace-mygo-beta-3.json",
+      "bytes": 25570,
+      "sha256": "d2e1d47b6dab22afa0fd13c0c514d9e99b61573f290296ed48bbbb7b83bf40fc"
+    },
+    {
+      "path": ".verification/active-list-comparison/pace-slint-software-1-initial.png",
+      "bytes": 84172,
+      "sha256": "ef1922a0d30c3c43c2218eff7b0a343721dae35449dffed2eb160242903fae67"
+    },
+    {
+      "path": ".verification/active-list-comparison/pace-slint-software-1-scrolled.png",
+      "bytes": 84297,
+      "sha256": "e66c5ec3a5023f3fbef08447b8774babd70da2286f752e3cc37b6185191d8880"
+    },
+    {
+      "path": ".verification/active-list-comparison/pace-slint-software-1.json",
+      "bytes": 25772,
+      "sha256": "7cac1aa138a25fd811022f26b0cda202ec09ee7891ed7800e6c0e4d765a19f94"
+    },
+    {
+      "path": ".verification/active-list-comparison/pace-slint-software-2.json",
+      "bytes": 24069,
+      "sha256": "545e142231875f5035a256428d0bbc57989b83af7d41212b3d04cb01607bfd1d"
+    },
+    {
+      "path": ".verification/active-list-comparison/pace-slint-software-3.json",
+      "bytes": 23944,
+      "sha256": "9e0c23372946d2bf39e07c64a230eaac865416be08cbe73c8c2d7ad6c888d16b"
+    },
+    {
+      "path": ".verification/active-list-comparison/pace-slint-wgpu-1-initial.png",
+      "bytes": 82683,
+      "sha256": "b3ddb1281919c7f864652bd12b07451543e67f83a7ac8692135e8ab3cebccee2"
+    },
+    {
+      "path": ".verification/active-list-comparison/pace-slint-wgpu-1-scrolled.png",
+      "bytes": 81554,
+      "sha256": "96dd5e0b3fb54f5d80802f41575235b3cc46939302664219dcea91aa6106a501"
+    },
+    {
+      "path": ".verification/active-list-comparison/pace-slint-wgpu-1.json",
+      "bytes": 26477,
+      "sha256": "3cedbae65e72da2a4a762a30131ee71568c577ff088b695e0795c542c1c9954b"
+    },
+    {
+      "path": ".verification/active-list-comparison/pace-slint-wgpu-2.json",
+      "bytes": 26650,
+      "sha256": "c4679923226c38dbb3a100228e145ae5612dfd1eb2cc941315916fe4dba683a7"
+    },
+    {
+      "path": ".verification/active-list-comparison/pace-slint-wgpu-3.json",
+      "bytes": 26497,
+      "sha256": "08c560915f03c867224bfc2d79822bb92efd4826607b99d9ae9acd6af0df8361"
+    },
+    {
+      "path": ".verification/active-list-comparison/rapport.html",
+      "bytes": 1315764,
+      "sha256": "78ffc398d852d15160fb3c7fb83b64f3b41d2b1bbe42abae44ee5d4c32b50a03",
+      "original_sha256": "edc7e58f4b7dadc292d7f1ce0d9774d9dbf26766614f6f446716eec0346c5bbe"
+    },
+    {
+      "path": ".verification/active-list-comparison/slint-renderer-observation.json",
+      "bytes": 821,
+      "sha256": "b95c062b488144c7764de37859ebb7f140d32f15231773d0fea9bfe1feab4453"
+    },
+    {
+      "path": ".verification/active-list-comparison/summary.json",
+      "bytes": 579623,
+      "sha256": "0cb284a728227b23c17f1a7663381b22860d83a8b2c6c0b063138daa2ba4431f",
+      "original_sha256": "8ea082d96414561b9753a13458fbe2dc86c458d404f9ec009be0b25013776cf6"
+    },
+    {
       "path": ".verification/avalonia-live-comparison/avalonia-1-launch.log",
       "bytes": 4819,
       "sha256": "eb2cd1a725c6a26763402a7b78715cfb62fd27bf91e3cd067c8990dc99e96ac7"
@@ -882,8 +1195,8 @@
     },
     {
       "path": ".verification/gui-live-comparison/build_report.py",
-      "bytes": 33312,
-      "sha256": "34abefbc76a04e03e0acd0a72b85cfac0f3b7dc50866608f7a20b8087a201a7a",
+      "bytes": 34968,
+      "sha256": "9616e25a14910e2443e0d278d5528a1ada9b374e80b94da5022a7b569e4c10a0",
       "original_sha256": "307ce4fb00f98f2ddda31f965e24499ea94febce9a5339ff0b64a793ce886c0a"
     },
     {
@@ -1283,8 +1596,8 @@
     },
     {
       "path": ".verification/gui-live-comparison/rapport.html",
-      "bytes": 10831234,
-      "sha256": "4b923054bf39ba3db7b258aa60b5089456acfbc91e8196ca5d360a5f0c9b8157",
+      "bytes": 11119403,
+      "sha256": "da74c83c8d6703d333dded6afbac3a840348aa9d6ac1eddefeddffa197ea0549",
       "original_sha256": "466edf878065c304a6736e68b1e73a5c99d09e0609c8590b637b963e979d4efc"
     },
     {
@@ -1449,8 +1762,8 @@
     },
     {
       "path": ".verification/gui-live-comparison/summary.json",
-      "bytes": 578667,
-      "sha256": "063268afa54d3fd26a47faea281dce81dac2bf7b252e039a7cda077ef0e2b2d0",
+      "bytes": 646412,
+      "sha256": "c84238829cd434e7d9c75936c98ba56a58e77c7509e7954e2ac8d01e569b41c5",
       "original_sha256": "891670aa97e0118d1f39b8703303ef050bf28d809181210fd3a60eb49c46c8a2"
     },
     {
@@ -1793,6 +2106,76 @@
       "path": ".verification/maui-live-comparison/toolchain-cleanup.json",
       "bytes": 219,
       "sha256": "dc7e5a61ef81d79b853b189e98e9b81a8511d0382d014d7d09463d863a201cfc"
+    },
+    {
+      "path": ".verification/mygo-beta-20261207/mygo-beta-1.json",
+      "bytes": 5616,
+      "sha256": "e2c5086ba3c86940ad553ae235f41dbae2834d3e6129abd8b1297b3f8d87c915"
+    },
+    {
+      "path": ".verification/mygo-beta-20261207/mygo-beta-1.log",
+      "bytes": 139,
+      "sha256": "bf3e006407bc7087f83f2f0b0707b0d4c3b06a90f6f7ddb80ca6f27cd6f90874"
+    },
+    {
+      "path": ".verification/mygo-beta-20261207/mygo-beta-2.json",
+      "bytes": 5654,
+      "sha256": "1073a5a1eccde4cc6ce4c727e55212d1cc32170b533db7898ab9a006ab78ecc0"
+    },
+    {
+      "path": ".verification/mygo-beta-20261207/mygo-beta-2.log",
+      "bytes": 139,
+      "sha256": "6a565c379cd86cd3ea80e2213add5ba5c042aa448ddcfa7a70423f7c5cd1ba04"
+    },
+    {
+      "path": ".verification/mygo-beta-20261207/mygo-beta-3.json",
+      "bytes": 5614,
+      "sha256": "ab9c23f113c0ba6b91fc9149a06e27ffb8631cb9546b483cd75e96f89dcedee0"
+    },
+    {
+      "path": ".verification/mygo-beta-20261207/mygo-beta-3.log",
+      "bytes": 139,
+      "sha256": "59455af273d462062f3fba11b3994a66efbc3b68e95a44d71dd9461f050b8eec"
+    },
+    {
+      "path": ".verification/mygo-beta-20261207/mygo-beta-builds.json",
+      "bytes": 4088,
+      "sha256": "e0bafaf828e1ffed01dfcf855f8b76e2a257fc591e06be25d9f28e7921df68a8"
+    },
+    {
+      "path": ".verification/mygo-beta-20261207/mygo-beta-functional.json",
+      "bytes": 615,
+      "sha256": "43845421948ad1fb039ff8938e90719375a9cfed1b00ce6f97f685a56fec5ba7"
+    },
+    {
+      "path": ".verification/mygo-beta-20261207/mygo-beta-functional.log",
+      "bytes": 417,
+      "sha256": "27fc953ec556bac91cb023dc5089abaf8d6dc843e44f68ec163861b12c9350f5"
+    },
+    {
+      "path": ".verification/mygo-beta-20261207/mygo-beta-gallery-window.png",
+      "bytes": 72953,
+      "sha256": "72f152ef0c8ec649cbbf9783600f0596429700df8a53520a195f60779d5e5b4d"
+    },
+    {
+      "path": ".verification/mygo-beta-20261207/mygo-beta-gallery.log",
+      "bytes": 139,
+      "sha256": "b0f4aa520b2639a9661fe66e887d57bffcd50458d6e0f793e4d7dedb492a1108"
+    },
+    {
+      "path": ".verification/mygo-beta-20261207/mygo-beta-renderer-observation.log",
+      "bytes": 706,
+      "sha256": "9051f6587ec0bf7e68b5ba5f591eb94a4bfbdb5c162a08309851a777efa74db1"
+    },
+    {
+      "path": ".verification/mygo-beta-20261207/mygo-beta-renderer.json",
+      "bytes": 589,
+      "sha256": "15210c5d8f921493e8cd1c614a00167b232bc0e4dc803611684e809389da1ae5"
+    },
+    {
+      "path": ".verification/mygo-beta-20261207/summary.json",
+      "bytes": 33251,
+      "sha256": "f3190b3c084a8e21b7cf4e35eb79130af34268ac2ecc0dc59ae23e50e346b088"
     },
     {
       "path": ".verification/native-sdk-live-comparison/build.json",
@@ -3670,8 +4053,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 10658,
-      "sha256": "fcde09153d0087b1d34211ad507b8201683f56409a8515fd53537863325dbaa3",
+      "bytes": 11390,
+      "sha256": "00423189355a2dfda0e709f99e81a13d5669ed1eea0e8516394ccdbd970e5fa0",
       "original_sha256": "249de09a42ce0b7a1adc7db2bc0f87a71f2dcab1e5615ed14d818be7d2fff171"
     },
     {
@@ -3715,10 +4098,22 @@
       "sha256": "14e7a765261b2a194df2742dc083757a4d59bd1a72f05e741faaaba073fef5ef"
     },
     {
+      "path": "experiments/live-docker/ACTIVE-LIST.md",
+      "bytes": 4393,
+      "sha256": "5ace1150247a59b7698ca4f47c41ba3e6cdba39cfc15dc33a5627ecee72440b5",
+      "original_sha256": "3b2c1a770f05566fbcc87a69df379a687516a381525fefb24029436f9dbf61f4"
+    },
+    {
       "path": "experiments/live-docker/README.md",
-      "bytes": 6641,
-      "sha256": "d910a23f01bdbf16f1707901a1ff1f2fcf863bbcde22b991e074aa0049f3e6e9",
+      "bytes": 6761,
+      "sha256": "2468dd9daa490ae72bbb597cf380828cd5be25273f516fbfcb1025cd71eb1eef",
       "original_sha256": "05b71b43fe388ebd5b1462d936aa3b2251a3f5b2d4710910a4509596ae9267ba"
+    },
+    {
+      "path": "experiments/live-docker/active_list_benchmark.py",
+      "bytes": 29151,
+      "sha256": "6bf2220fa8270d435f857145e5614286a97f6d21e6496cbdf6199da45ebcbf4d",
+      "original_sha256": "a2e2e748f2184ce974461cd4cd47d892a15c3c64459c1221a273bbfe0103cfb0"
     },
     {
       "path": "experiments/live-docker/avalonia-containers/.gitignore",
@@ -3757,8 +4152,9 @@
     },
     {
       "path": "experiments/live-docker/benchmark.py",
-      "bytes": 5450,
-      "sha256": "32913eb504cda98fa666a66811a74829604fd576306754095c6c9eb619a62034"
+      "bytes": 5702,
+      "sha256": "78b2409770f321d793564b361163a5a48074966fa73aee76deea0c50a46a9b1e",
+      "original_sha256": "32913eb504cda98fa666a66811a74829604fd576306754095c6c9eb619a62034"
     },
     {
       "path": "experiments/live-docker/gpui-containers/.gitignore",
@@ -3801,6 +4197,11 @@
       "original_sha256": "29e42a1c666019f2e28b7095f763e99c57836c21e64f29bd6919cc13b6043227"
     },
     {
+      "path": "experiments/live-docker/kde_benchmark_window.c",
+      "bytes": 4069,
+      "sha256": "f072fdd7de1fbbac88b6628cc3a521ad4bea0f90b8b2616c682d222bcbe737a6"
+    },
+    {
       "path": "experiments/live-docker/maui-containers/.gitignore",
       "bytes": 17,
       "sha256": "851d02eca831dd5f6def3d0eadbcf944ec464a7fbd71d81a350314b6c6b47395"
@@ -3839,6 +4240,26 @@
       "path": "experiments/live-docker/measure.py",
       "bytes": 7356,
       "sha256": "0f2bd9ef83bb11e5bc9426eeeaa3a9022f323e3fb502954f8b850b6c3009bd36"
+    },
+    {
+      "path": "experiments/live-docker/mygo-beta-containers/README.md",
+      "bytes": 3248,
+      "sha256": "658f212cf7adfd69596bf5112e3c092d125c23aa75e4bacc17039e9aa6920e0a"
+    },
+    {
+      "path": "experiments/live-docker/mygo-beta-containers/go.mod",
+      "bytes": 1370,
+      "sha256": "fcf7cce0107721819636e12e8fcf0b8336beb8e63164239ad60101d2678432c8"
+    },
+    {
+      "path": "experiments/live-docker/mygo-beta-containers/go.sum",
+      "bytes": 6601,
+      "sha256": "b9b4002ed4cad7785c3f4795c3e23ae1b682b4e9bb86b708a35610d136dfbb1e"
+    },
+    {
+      "path": "experiments/live-docker/mygo-beta-containers/main.go",
+      "bytes": 4356,
+      "sha256": "7352222ce19d52a2088a435a4e1670ead6083f8659edce86f7828c8378d16842"
     },
     {
       "path": "experiments/live-docker/mygo-containers/.gitignore",
@@ -3978,9 +4399,19 @@
       "sha256": "27fd74823ace9fd4d5b0bb9f67749a1aec74310c2ca5857df5c0031a70888f99"
     },
     {
+      "path": "experiments/live-docker/prepare-active-capture.sh",
+      "bytes": 1074,
+      "sha256": "9455dc96608e33f096710420d05718ea1bbed46a31544eef4450e6d1cb30b7f7"
+    },
+    {
       "path": "experiments/live-docker/prepare-latest.sh",
       "bytes": 1909,
       "sha256": "ad6bf4a2ae69b936a44476417f491fdae908c51bf0606717f5b06a263226ad94"
+    },
+    {
+      "path": "experiments/live-docker/prepare-slint-hover.sh",
+      "bytes": 1129,
+      "sha256": "9d735ce2daac077c320bcdf8e51c6ba86f88b411164c124ac6f977521c950020"
     },
     {
       "path": "experiments/live-docker/prepare-wayland-tools.sh",
@@ -4048,6 +4479,11 @@
       "sha256": "724c6bbaf38acec3d8bae464ef81ea26464e4b53f68f73ee27ad0a7a439a3a3a"
     },
     {
+      "path": "experiments/live-docker/slint-hover.patch",
+      "bytes": 2727,
+      "sha256": "1debd3997db12f1a338db5427a2fece9fd97f450868629a171a67fba986ef1b6"
+    },
+    {
       "path": "experiments/live-docker/slint-renderers/.gitignore",
       "bytes": 17,
       "sha256": "6192c78b3a190e1deae3b9235fba123041714ebbb86b43ccb858ba34b26994d5"
@@ -4074,13 +4510,15 @@
     },
     {
       "path": "experiments/live-docker/summarize_wayland.py",
-      "bytes": 6001,
-      "sha256": "eae54a431d32752d42daf7dfa143b054547edec08f8cc73410957a1c8c9bb8e8"
+      "bytes": 7587,
+      "sha256": "50d3c6c407893623de9111bc349478e7f57f187795446166c5d028f0ae997d52",
+      "original_sha256": "eae54a431d32752d42daf7dfa143b054547edec08f8cc73410957a1c8c9bb8e8"
     },
     {
       "path": "experiments/live-docker/verify_wayland.py",
-      "bytes": 15707,
-      "sha256": "695fec1c346d5f4c10073dd822a4c0bd238adf3d6626844949af1999206a2daa"
+      "bytes": 20654,
+      "sha256": "05c9456e66de75a860e628d0fbbc8c79757df8a704c86349aa0ee9abc847a314",
+      "original_sha256": "695fec1c346d5f4c10073dd822a4c0bd238adf3d6626844949af1999206a2daa"
     },
     {
       "path": "experiments/live-docker/wayland_capture.c",
@@ -4149,8 +4587,8 @@
     },
     {
       "path": "index.html",
-      "bytes": 2938,
-      "sha256": "8812bda7aa48347ac304da6adabe0efb638dff385b930ed8f31139bc6cd12732",
+      "bytes": 3266,
+      "sha256": "a99aa05dd011a2d10e64685b0b0dc6fb39f6522f5f5c4a7422f2b76af432599f",
       "original_sha256": "11c5f3ebd3e10d6c80ac017f9edff8972db5d7e8bb35cbdd30bbf02849efee06"
     },
     {

@@ -1,0 +1,820 @@
+{
+  "app": "gpui",
+  "run": 1,
+  "fixture_count": 1000,
+  "fixture_ids_sha256": "4a0fbd497af20eebac2912d414b4e8ce20d5e8693c6a14760a094ad99d98f83f",
+  "binary_sha256": "07b6231944504b1a183fae28e55dd8d23c4c59ec802b42185406e1ea132b6305",
+  "capture_pixels": [
+    1000,
+    708
+  ],
+  "capture_caps": "video/x-raw, format=(string)BGRx, interlace-mode=(string)progressive, width=(int)1000, height=(int)708, framerate=(fraction)0/1, max-framerate=(fraction)72001/500",
+  "window_geometry": "Window {28b3207a-2b88-4631-8c43-fd7c5246525d}\n  Position: 400,200\n  Geometry: 1000x708",
+  "scroll": {
+    "first_readable_row_before": 0,
+    "first_readable_row_after": 236,
+    "input_times_ms": [
+      0.0,
+      16.715263,
+      33.388405,
+      50.058589,
+      66.721989,
+      83.386752,
+      100.068419,
+      116.734257,
+      133.662618,
+      150.065684,
+      166.726209,
+      183.390605,
+      200.058429,
+      217.009392,
+      233.408656,
+      250.060375,
+      266.725367,
+      283.411209,
+      300.320108,
+      316.723445,
+      333.390938,
+      350.057896,
+      366.724809,
+      383.573995,
+      400.06226,
+      416.723921,
+      433.407993,
+      450.058054,
+      466.877271,
+      483.388561,
+      500.058902,
+      516.721372,
+      533.395793,
+      550.261606,
+      566.721443,
+      583.393209,
+      600.069651,
+      616.723514,
+      633.757554,
+      650.05593,
+      666.721208,
+      683.39186,
+      700.067357,
+      717.037321,
+      733.389756,
+      750.060991,
+      766.736846,
+      783.402702,
+      800.35204,
+      816.735916,
+      833.406957,
+      850.059779,
+      866.727491,
+      883.741366,
+      900.067706,
+      916.729596,
+      933.402946,
+      950.066716,
+      966.876054,
+      983.391491,
+      1000.053241,
+      1016.717343,
+      1033.386856,
+      1050.431252,
+      1066.727343,
+      1083.393976,
+      1100.062433,
+      1116.728853,
+      1133.614175,
+      1150.064271,
+      1166.730944,
+      1183.394911,
+      1200.0602,
+      1217.418188,
+      1233.394002,
+      1250.060394,
+      1266.722568,
+      1283.395267,
+      1300.341785,
+      1316.723594,
+      1333.388379,
+      1350.054504,
+      1366.721709,
+      1383.712573,
+      1400.063128,
+      1416.722902,
+      1433.393746,
+      1450.066989,
+      1466.913398,
+      1483.389822,
+      1500.054748,
+      1516.720227,
+      1533.391432,
+      1550.244614,
+      1566.726678,
+      1583.391646,
+      1600.059058,
+      1616.727106,
+      1633.638413,
+      1650.053971,
+      1666.727348,
+      1683.389011,
+      1700.058288,
+      1716.942557,
+      1733.393087,
+      1750.065155,
+      1766.720551,
+      1783.393949,
+      1800.309204,
+      1816.730456,
+      1833.392551,
+      1850.057722,
+      1866.719838,
+      1883.594161,
+      1900.05253,
+      1916.726483,
+      1933.398208,
+      1950.069046,
+      1967.085396,
+      1983.38662
+    ],
+    "content_frames": [
+      {
+        "arrival_ms": 8.277348,
+        "pts_ns": 454863335
+      },
+      {
+        "arrival_ms": 29.110679,
+        "pts_ns": 475696376
+      },
+      {
+        "arrival_ms": 43.003791,
+        "pts_ns": 489585070
+      },
+      {
+        "arrival_ms": 63.828165,
+        "pts_ns": 510418111
+      },
+      {
+        "arrival_ms": 77.696235,
+        "pts_ns": 524306805
+      },
+      {
+        "arrival_ms": 91.638112,
+        "pts_ns": 538195499
+      },
+      {
+        "arrival_ms": 119.376792,
+        "pts_ns": 565972887
+      },
+      {
+        "arrival_ms": 126.303246,
+        "pts_ns": 572917234
+      },
+      {
+        "arrival_ms": 140.217268,
+        "pts_ns": 586805928
+      },
+      {
+        "arrival_ms": 161.007124,
+        "pts_ns": 607638969
+      },
+      {
+        "arrival_ms": 174.891786,
+        "pts_ns": 621527663
+      },
+      {
+        "arrival_ms": 195.731291,
+        "pts_ns": 642360704
+      },
+      {
+        "arrival_ms": 209.621949,
+        "pts_ns": 656249398
+      },
+      {
+        "arrival_ms": 223.515103,
+        "pts_ns": 670138092
+      },
+      {
+        "arrival_ms": 244.355539,
+        "pts_ns": 690971133
+      },
+      {
+        "arrival_ms": 258.253625,
+        "pts_ns": 704859827
+      },
+      {
+        "arrival_ms": 279.081185,
+        "pts_ns": 725692868
+      },
+      {
+        "arrival_ms": 292.978548,
+        "pts_ns": 739581562
+      },
+      {
+        "arrival_ms": 306.851847,
+        "pts_ns": 753470256
+      },
+      {
+        "arrival_ms": 327.69011,
+        "pts_ns": 774303297
+      },
+      {
+        "arrival_ms": 341.56905,
+        "pts_ns": 788191991
+      },
+      {
+        "arrival_ms": 362.408991,
+        "pts_ns": 809025032
+      },
+      {
+        "arrival_ms": 376.297443,
+        "pts_ns": 822913726
+      },
+      {
+        "arrival_ms": 390.188894,
+        "pts_ns": 836802420
+      },
+      {
+        "arrival_ms": 411.014622,
+        "pts_ns": 857635461
+      },
+      {
+        "arrival_ms": 424.93651,
+        "pts_ns": 871524155
+      },
+      {
+        "arrival_ms": 445.723407,
+        "pts_ns": 892357196
+      },
+      {
+        "arrival_ms": 459.635835,
+        "pts_ns": 906245890
+      },
+      {
+        "arrival_ms": 473.505952,
+        "pts_ns": 920134584
+      },
+      {
+        "arrival_ms": 494.366898,
+        "pts_ns": 940967625
+      },
+      {
+        "arrival_ms": 508.231687,
+        "pts_ns": 954856319
+      },
+      {
+        "arrival_ms": 529.067909,
+        "pts_ns": 975689360
+      },
+      {
+        "arrival_ms": 542.951991,
+        "pts_ns": 989578054
+      },
+      {
+        "arrival_ms": 556.8686,
+        "pts_ns": 1003466748
+      },
+      {
+        "arrival_ms": 577.683393,
+        "pts_ns": 1024299789
+      },
+      {
+        "arrival_ms": 591.60464,
+        "pts_ns": 1038188483
+      },
+      {
+        "arrival_ms": 612.389925,
+        "pts_ns": 1059021524
+      },
+      {
+        "arrival_ms": 626.348774,
+        "pts_ns": 1072910218
+      },
+      {
+        "arrival_ms": 640.204795,
+        "pts_ns": 1086798912
+      },
+      {
+        "arrival_ms": 661.044644,
+        "pts_ns": 1107631953
+      },
+      {
+        "arrival_ms": 674.938081,
+        "pts_ns": 1121520647
+      },
+      {
+        "arrival_ms": 695.810468,
+        "pts_ns": 1142353688
+      },
+      {
+        "arrival_ms": 709.643633,
+        "pts_ns": 1156242382
+      },
+      {
+        "arrival_ms": 723.558388,
+        "pts_ns": 1170131076
+      },
+      {
+        "arrival_ms": 744.380139,
+        "pts_ns": 1190964117
+      },
+      {
+        "arrival_ms": 758.258506,
+        "pts_ns": 1204852811
+      },
+      {
+        "arrival_ms": 779.085535,
+        "pts_ns": 1225685852
+      },
+      {
+        "arrival_ms": 792.996854,
+        "pts_ns": 1239574546
+      },
+      {
+        "arrival_ms": 806.868252,
+        "pts_ns": 1253463240
+      },
+      {
+        "arrival_ms": 827.673114,
+        "pts_ns": 1274296281
+      },
+      {
+        "arrival_ms": 841.952929,
+        "pts_ns": 1288184975
+      },
+      {
+        "arrival_ms": 862.418285,
+        "pts_ns": 1309018016
+      },
+      {
+        "arrival_ms": 876.313901,
+        "pts_ns": 1322906710
+      },
+      {
+        "arrival_ms": 890.267034,
+        "pts_ns": 1336795404
+      },
+      {
+        "arrival_ms": 911.019964,
+        "pts_ns": 1357628445
+      },
+      {
+        "arrival_ms": 924.93635,
+        "pts_ns": 1371517139
+      },
+      {
+        "arrival_ms": 945.753886,
+        "pts_ns": 1392350180
+      },
+      {
+        "arrival_ms": 959.606142,
+        "pts_ns": 1406238874
+      },
+      {
+        "arrival_ms": 973.503026,
+        "pts_ns": 1420127568
+      },
+      {
+        "arrival_ms": 994.339013,
+        "pts_ns": 1440960609
+      },
+      {
+        "arrival_ms": 1008.236118,
+        "pts_ns": 1454849303
+      },
+      {
+        "arrival_ms": 1029.074023,
+        "pts_ns": 1475682344
+      },
+      {
+        "arrival_ms": 1049.912655,
+        "pts_ns": 1496515385
+      },
+      {
+        "arrival_ms": 1063.815921,
+        "pts_ns": 1510404079
+      },
+      {
+        "arrival_ms": 1084.643807,
+        "pts_ns": 1531237120
+      },
+      {
+        "arrival_ms": 1098.54568,
+        "pts_ns": 1545125814
+      },
+      {
+        "arrival_ms": 1119.379161,
+        "pts_ns": 1565958855
+      },
+      {
+        "arrival_ms": 1133.219978,
+        "pts_ns": 1579847549
+      },
+      {
+        "arrival_ms": 1147.158676,
+        "pts_ns": 1593736243
+      },
+      {
+        "arrival_ms": 1168.024215,
+        "pts_ns": 1614569284
+      },
+      {
+        "arrival_ms": 1181.882779,
+        "pts_ns": 1628457978
+      },
+      {
+        "arrival_ms": 1202.704418,
+        "pts_ns": 1649291019
+      },
+      {
+        "arrival_ms": 1209.64446,
+        "pts_ns": 1656235366
+      },
+      {
+        "arrival_ms": 1223.544549,
+        "pts_ns": 1670124060
+      },
+      {
+        "arrival_ms": 1244.378326,
+        "pts_ns": 1690957101
+      },
+      {
+        "arrival_ms": 1265.208957,
+        "pts_ns": 1711790142
+      },
+      {
+        "arrival_ms": 1279.11286,
+        "pts_ns": 1725678836
+      },
+      {
+        "arrival_ms": 1299.938964,
+        "pts_ns": 1746511877
+      },
+      {
+        "arrival_ms": 1313.813779,
+        "pts_ns": 1760400571
+      },
+      {
+        "arrival_ms": 1334.611655,
+        "pts_ns": 1781233612
+      },
+      {
+        "arrival_ms": 1341.549838,
+        "pts_ns": 1788177959
+      },
+      {
+        "arrival_ms": 1369.342612,
+        "pts_ns": 1815955347
+      },
+      {
+        "arrival_ms": 1383.259121,
+        "pts_ns": 1829844041
+      },
+      {
+        "arrival_ms": 1397.141519,
+        "pts_ns": 1843732735
+      },
+      {
+        "arrival_ms": 1418.009635,
+        "pts_ns": 1864565776
+      },
+      {
+        "arrival_ms": 1431.835983,
+        "pts_ns": 1878454470
+      },
+      {
+        "arrival_ms": 1452.666107,
+        "pts_ns": 1899287511
+      },
+      {
+        "arrival_ms": 1466.553431,
+        "pts_ns": 1913176205
+      },
+      {
+        "arrival_ms": 1480.476162,
+        "pts_ns": 1927064899
+      },
+      {
+        "arrival_ms": 1501.291833,
+        "pts_ns": 1947897940
+      },
+      {
+        "arrival_ms": 1515.18704,
+        "pts_ns": 1961786634
+      },
+      {
+        "arrival_ms": 1529.059424,
+        "pts_ns": 1975675328
+      },
+      {
+        "arrival_ms": 1542.94071,
+        "pts_ns": 1989564022
+      },
+      {
+        "arrival_ms": 1563.798857,
+        "pts_ns": 2010397063
+      },
+      {
+        "arrival_ms": 1584.635708,
+        "pts_ns": 2031230104
+      },
+      {
+        "arrival_ms": 1598.520301,
+        "pts_ns": 2045118798
+      },
+      {
+        "arrival_ms": 1619.381279,
+        "pts_ns": 2065951839
+      },
+      {
+        "arrival_ms": 1633.243273,
+        "pts_ns": 2079840533
+      },
+      {
+        "arrival_ms": 1647.109916,
+        "pts_ns": 2093729227
+      },
+      {
+        "arrival_ms": 1668.008801,
+        "pts_ns": 2114562268
+      },
+      {
+        "arrival_ms": 1681.815951,
+        "pts_ns": 2128450962
+      },
+      {
+        "arrival_ms": 1702.670311,
+        "pts_ns": 2149284003
+      },
+      {
+        "arrival_ms": 1716.54265,
+        "pts_ns": 2163172697
+      },
+      {
+        "arrival_ms": 1730.442976,
+        "pts_ns": 2177061391
+      },
+      {
+        "arrival_ms": 1751.281538,
+        "pts_ns": 2197894432
+      },
+      {
+        "arrival_ms": 1765.176754,
+        "pts_ns": 2211783126
+      },
+      {
+        "arrival_ms": 1786.027152,
+        "pts_ns": 2232616167
+      },
+      {
+        "arrival_ms": 1799.911455,
+        "pts_ns": 2246504861
+      },
+      {
+        "arrival_ms": 1813.770459,
+        "pts_ns": 2260393555
+      },
+      {
+        "arrival_ms": 1834.614383,
+        "pts_ns": 2281226596
+      },
+      {
+        "arrival_ms": 1848.526758,
+        "pts_ns": 2295115290
+      },
+      {
+        "arrival_ms": 1869.330215,
+        "pts_ns": 2315948331
+      },
+      {
+        "arrival_ms": 1883.243935,
+        "pts_ns": 2329837025
+      },
+      {
+        "arrival_ms": 1897.095438,
+        "pts_ns": 2343725719
+      },
+      {
+        "arrival_ms": 1917.983232,
+        "pts_ns": 2364558760
+      },
+      {
+        "arrival_ms": 1931.811409,
+        "pts_ns": 2378447454
+      },
+      {
+        "arrival_ms": 1952.868737,
+        "pts_ns": 2399280495
+      },
+      {
+        "arrival_ms": 1966.58062,
+        "pts_ns": 2413169189
+      },
+      {
+        "arrival_ms": 1980.44353,
+        "pts_ns": 2427057883
+      }
+    ],
+    "app_cpu_percent_one_core": 7.562755773881312
+  },
+  "filtering": [
+    {
+      "case": "broad",
+      "expected_count": 800,
+      "latency_ms": 7.545343
+    },
+    {
+      "case": "clear_broad",
+      "expected_count": 1000,
+      "latency_ms": 9.456532
+    },
+    {
+      "case": "narrow",
+      "expected_count": 25,
+      "latency_ms": 9.354947
+    },
+    {
+      "case": "clear_narrow",
+      "expected_count": 1000,
+      "latency_ms": 9.358767
+    },
+    {
+      "case": "broad",
+      "expected_count": 800,
+      "latency_ms": 10.60921
+    },
+    {
+      "case": "clear_broad",
+      "expected_count": 1000,
+      "latency_ms": 9.313854
+    },
+    {
+      "case": "narrow",
+      "expected_count": 25,
+      "latency_ms": 8.992304
+    },
+    {
+      "case": "clear_narrow",
+      "expected_count": 1000,
+      "latency_ms": 9.065461
+    },
+    {
+      "case": "broad",
+      "expected_count": 800,
+      "latency_ms": 10.606879
+    },
+    {
+      "case": "clear_broad",
+      "expected_count": 1000,
+      "latency_ms": 9.232787
+    },
+    {
+      "case": "narrow",
+      "expected_count": 25,
+      "latency_ms": 9.188808
+    },
+    {
+      "case": "clear_narrow",
+      "expected_count": 1000,
+      "latency_ms": 8.967815
+    },
+    {
+      "case": "broad",
+      "expected_count": 800,
+      "latency_ms": 11.739377
+    },
+    {
+      "case": "clear_broad",
+      "expected_count": 1000,
+      "latency_ms": 9.147624
+    },
+    {
+      "case": "narrow",
+      "expected_count": 25,
+      "latency_ms": 9.072164
+    },
+    {
+      "case": "clear_narrow",
+      "expected_count": 1000,
+      "latency_ms": 9.068113
+    },
+    {
+      "case": "broad",
+      "expected_count": 800,
+      "latency_ms": 10.804368
+    },
+    {
+      "case": "clear_broad",
+      "expected_count": 1000,
+      "latency_ms": 9.41067
+    },
+    {
+      "case": "narrow",
+      "expected_count": 25,
+      "latency_ms": 9.356981
+    },
+    {
+      "case": "clear_narrow",
+      "expected_count": 1000,
+      "latency_ms": 9.317927
+    },
+    {
+      "case": "broad",
+      "expected_count": 800,
+      "latency_ms": 12.132461
+    },
+    {
+      "case": "clear_broad",
+      "expected_count": 1000,
+      "latency_ms": 9.629543
+    },
+    {
+      "case": "narrow",
+      "expected_count": 25,
+      "latency_ms": 9.190221
+    },
+    {
+      "case": "clear_narrow",
+      "expected_count": 1000,
+      "latency_ms": 9.286965
+    },
+    {
+      "case": "broad",
+      "expected_count": 800,
+      "latency_ms": 9.558796
+    },
+    {
+      "case": "clear_broad",
+      "expected_count": 1000,
+      "latency_ms": 9.02025
+    },
+    {
+      "case": "narrow",
+      "expected_count": 25,
+      "latency_ms": 9.411803
+    },
+    {
+      "case": "clear_narrow",
+      "expected_count": 1000,
+      "latency_ms": 9.387818
+    },
+    {
+      "case": "broad",
+      "expected_count": 800,
+      "latency_ms": 11.211456
+    },
+    {
+      "case": "clear_broad",
+      "expected_count": 1000,
+      "latency_ms": 9.208486
+    },
+    {
+      "case": "narrow",
+      "expected_count": 25,
+      "latency_ms": 9.25252
+    },
+    {
+      "case": "clear_narrow",
+      "expected_count": 1000,
+      "latency_ms": 9.102198
+    },
+    {
+      "case": "broad",
+      "expected_count": 800,
+      "latency_ms": 10.31506
+    },
+    {
+      "case": "clear_broad",
+      "expected_count": 1000,
+      "latency_ms": 9.195986
+    },
+    {
+      "case": "narrow",
+      "expected_count": 25,
+      "latency_ms": 9.289373
+    },
+    {
+      "case": "clear_narrow",
+      "expected_count": 1000,
+      "latency_ms": 8.978473
+    },
+    {
+      "case": "broad",
+      "expected_count": 800,
+      "latency_ms": 9.596026
+    },
+    {
+      "case": "clear_broad",
+      "expected_count": 1000,
+      "latency_ms": 9.32303
+    },
+    {
+      "case": "narrow",
+      "expected_count": 25,
+      "latency_ms": 9.08
+    },
+    {
+      "case": "clear_narrow",
+      "expected_count": 1000,
+      "latency_ms": 8.731046
+    }
+  ]
+}

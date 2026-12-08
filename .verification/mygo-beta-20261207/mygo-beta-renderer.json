@@ -1,0 +1,5 @@
+{
+  "renderer": "drawn on the GPU: 143 instances in 15 batches (2 opaque; by class general 5, plain 2, fill 5, shadow 0, glyph 3, subpixel 0, image 0), 0 ops culled, 2 opaque cores, 15 batches awaiting specialized pipelines, DMA-BUFs AR24 modifier 0x10000000000000f, 1), other 0.0; 0 bindings ran since the frame before; meanwhile the process made 4876 allocations, 8022.7 KB, 12 text layouts; GC: 2 cycles ended",
+  "binary_sha256": "67ed2681714003058a453bc502fe9b21d7598f3a6ceaee1d26a9c36a1d48a326",
+  "scope": "Separate renderer observation; MYGO_FRAME_STATS=1; no resource sampling"
+}

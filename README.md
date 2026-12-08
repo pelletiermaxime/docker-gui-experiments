@@ -2,7 +2,7 @@
 
 Small Docker container-list applications written in **Zig, Go, Rust, C# and TypeScript**, with the
 HTML reports, screenshots and measurements collected during an exploratory session
-on October 19–November 7, 2026. These are isolated experiments inspired by FerryDock, not a
+on October 19–December 7, 2026. These are isolated experiments inspired by FerryDock, not a
 rewrite or a release of the full application.
 
 The applications show container name, image, state and status, with search and
@@ -21,8 +21,9 @@ under `.verification/` when publishing the site.
 | Experiment | HTML report | Sources |
 | --- | --- | --- |
 | JSON snapshot / Docker CLI comparison | [Four integrations](.verification/gui-comparison/rapport.html) | [Zig + NanoUI](experiments/nanoui-containers), [Go + MyGo](experiments/mygo-containers), [Rust + GPUI-pre](experiments/gpui-containers), [archived GPUI Kit](.verification/gui-comparison/gpui-kit-baseline) |
-| Live Docker client-library comparison | [Eight integrations, one table and screenshot gallery](.verification/gui-live-comparison/rapport.html) | [All live variants](experiments/live-docker) |
+| Live Docker client-library comparison | [Nine variants, one table and screenshot gallery](.verification/gui-live-comparison/rapport.html) | [All live variants](experiments/live-docker) |
 | Slint renderer comparison | [Eight configurations](.verification/slint-renderers/rapport.html) | [Same Slint application](experiments/live-docker/slint-renderers) |
+| Active list comparison | [Scroll and filter 1,000 synthetic containers](.verification/active-list-comparison/rapport.html) | [MyGo, GPUI, and Slint workload and reproduction](experiments/live-docker/ACTIVE-LIST.md) |
 
 MAUI, Avalonia and Native SDK are included in the shared live comparison above. Detailed build
 and backend notes remain available in the [MAUI appendix](.verification/maui-live-comparison/rapport.html)
@@ -35,7 +36,8 @@ three native executables; idle resources include the persistent service host.
 
 The first report includes executable size, source lines, code-quality discussion,
 memory, CPU and observed compilation timings. The live report compares Docker SDK integrations, with dated results below the
-historical NanoUI, MyGo and GPUI measurements, plus Rune's production result. The renderer report
+historical NanoUI, MyGo and GPUI measurements, plus Rune's production result and a
+[separate MyGo 1.0 beta entry](.verification/gui-live-comparison/rapport.html#mygo-beta). The renderer report
 holds the Slint application constant while changing its rendering configuration.
 
 ## Implementations
@@ -48,6 +50,7 @@ holds the Slint application constant while changing its rendering configuration.
 | Rust | GPUI Kit 0.8.0 / GPUI Fast | Archived snapshot/CLI baseline |
 | Zig | NanoUI 0.12.0 | Zig Docker SDK |
 | Go | MyGo 0.8.1 | Official Moby client |
+| Go | [MyGo 1.0.0-beta.6](experiments/live-docker/mygo-beta-containers/README.md) | Official Moby client |
 | Rust | GPUI-pre 0.3.11 | Bollard |
 | Rust | Rune f73f72c / wgpu | Bollard |
 | Rust | Slint 1.18.1 | Bollard |
@@ -89,7 +92,8 @@ The snapshot applications can instead use the included NDJSON fixture via
 
 The primary Linux stacks require their system graphics/windowing libraries.
 NanoUI uses GTK with CPU or OpenGL drawing depending on the version and renderer
-selection; MyGo uses its GTK/OpenGL backend; GPUI and Rune use wgpu/Vulkan.
+selection; MyGo 0.8.1 uses GTK/OpenGL, the 1.0 beta uses GTK 4/Vulkan,
+and GPUI and Rune use wgpu/Vulkan.
 Slint variants have renderer-specific requirements. System packages and toolchains are not
 installed by the bootstrap script.
 
@@ -117,6 +121,8 @@ idle resources. Dependencies are fetched before timing; build caches are isolate
 four build jobs are used. Rust uses opt-level=3, fat LTO and stripping.
 The dated results use COSMIC and native Wayland; earlier results retain their
 original backends and profiles. The rendering column identifies CPU/GPU and backend.
+The December 7 MyGo beta uses [KDE Plasma native Wayland](experiments/live-docker/mygo-beta-containers/README.md#reproduce-the-report-entry),
+with the same timing and sampling schedule as the November refresh.
 
 These harnesses are Linux-specific even when the application libraries support
 other platforms. Report-generation scripts may expect rebuilt binaries at their
@@ -157,6 +163,7 @@ the working session. Later experiments are added directly to this repository.
 [ARCHIVE-MANIFEST.json](ARCHIVE-MANIFEST.json) records current SHA-256 hashes;
 `original_sha256` retains initial-copy hashes for files subsequently updated.
 The November 7 evidence is under `.verification/wayland-refresh-20261107/`.
+The December 7 beta evidence is under `.verification/mygo-beta-20261207/`.
 Sources, earlier baselines, reports, raw data,
 screenshots, build logs, traces, patches and report generators are retained.
 Historical paths, inventory labels and statements such as "no commit or push"

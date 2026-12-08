@@ -1,0 +1,78 @@
+--- a/app/Cargo.toml
++++ b/app/Cargo.toml
+@@ -1,4 +1,4 @@
+ [package]
+-name = "slint-renderer-containers"
++name = "slint-hover-containers"
+ version = "0.1.0"
+ edition = "2024"
+@@ -29,2 +29,5 @@
+ panic = "abort"
+ strip = true
++
++[patch.crates-io]
++i-slint-compiler = { path = "../compiler" }
+--- a/app/Cargo.lock
++++ b/app/Cargo.lock
+@@ -1990,6 +1990,4 @@
+ name = "i-slint-compiler"
+ version = "1.18.1"
+-source = "registry+https://github.com/rust-lang/crates.io-index"
+-checksum = "f55d48ebef05e2bf09ba5a1fc67bcb11033b9e12a2a50ed3105c7d25e2b539d0"
+ dependencies = [
+  "annotate-snippets",
+@@ -4136,4 +4134,4 @@
+ [[package]]
+-name = "slint-renderer-containers"
++name = "slint-hover-containers"
+ version = "0.1.0"
+ dependencies = [
+--- a/app/src/main.rs
++++ b/app/src/main.rs
+@@ -15,4 +15,5 @@
+         in-out property <string> query;
+         in property <int> total;
++        in property <bool> row-hover-style: true;
+         in property <bool> busy;
+         in property <string> error;
+@@ -43,4 +44,5 @@
+             if root.error != "": Text { text: root.error; color: #ffa4a4; wrap: word-wrap; }
+             StandardTableView {
++                row-hover-style: root.row-hover-style;
+                 columns: [
+                     { title: "Name", width: 220px },
+@@ -170,4 +172,5 @@
+     }
+     let ui = ContainersWindow::new()?;
++    ui.set_row_hover_style(std::env::var("FERRYDOCK_ROW_HOVER").as_deref() != Ok("off"));
+     let weak = ui.as_weak();
+     ui.on_filter(move || {
+--- a/compiler/widgets/fluent/tableview.slint
++++ b/compiler/widgets/fluent/tableview.slint
+@@ -97,4 +97,5 @@
+     in property <bool> selected;
+     in property <bool> even;
++    in property <bool> row-hover-style: true;
+
+     callback clicked <=> touch-area.clicked;
+@@ -110,5 +111,5 @@
+             root.background: selected ? FluentPalette.subtle-secondary : FluentPalette.subtle-tertiary;
+         }
+-        hover when touch-area.has-hover : {
++        hover when root.row-hover-style && touch-area.has-hover : {
+             root.background: selected ? FluentPalette.subtle-tertiary : FluentPalette.subtle-secondary;
+             selector.height: root.selected ? 16px : 0;
+@@ -148,4 +149,5 @@
+     in property <[[StandardListViewItem]]> rows;
+     out property <int> current-sort-column: -1;
++    in property <bool> row-hover-style: true;
+     in-out property <[TableColumn]> columns;
+     in-out property <int> current-row: -1;
+@@ -253,6 +255,7 @@
+         scroll-view := ListView {
+             for row[idx] in root.rows : TableViewRow {
+                 selected: idx == root.current-row;
++                row-hover-style: root.row-hover-style;
+                 even: mod(idx, 2) == 0;
+
+                 pointer-event(pe, pos) => {
