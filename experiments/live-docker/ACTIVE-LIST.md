@@ -1,9 +1,9 @@
 # Active list comparison
 
 [Open the separate report](../../.verification/active-list-comparison/rapport.html).
-It compares MyGo 0.8.1, MyGo 1.0.0-beta.6, gpui-pre 0.3.11, and Slint 1.18.1
-with software rendering and FemtoVG/WGPU on a seeded 1,000-container inventory.
-It does not change the apps or the earlier idle results.
+It compares MyGo 0.8.1, MyGo 1.0.0-beta.6, gpui-pre 0.3.11, Slint 1.18.1
+with software rendering and FemtoVG/WGPU, and NSH 0.9.0 in Rust and TSX on a seeded
+1,000-container inventory. It does not change the earlier idle results.
 
 The driver supplies a private Unix socket serving Docker negotiation and list
 requests only. It verifies all IDs, calibrates the visible count for `w` (800
@@ -45,6 +45,12 @@ for round in 1 2 3; do
 done
 python .verification/active-list-comparison/build_report.py
 ```
+
+To reproduce the NSH rows, build the pinned binary from the
+[Rust instructions](nsh-containers/README.md) or [TSX instructions](nsh-tsx-containers/README.md)
+and substitute `nsh` or `nsh-tsx` for `all` in both commands.
+The NSH runs used 120 Hz on the same scale-1 output.
+Earlier runs used 144 Hz, so frame timings are not display-matched.
 
 Use `slint` instead of `all` to rerun just the two Slint modes. They run from
 the same release binary. The driver selects `software` or `femtovg-wgpu` at

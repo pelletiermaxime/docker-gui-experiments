@@ -1,6 +1,8 @@
 """Render the synthetic interaction experiment, independently of the idle report."""
 import base64
 import json
+import re
+from fractions import Fraction
 from pathlib import Path
 from statistics import median, quantiles
 
@@ -16,6 +18,11 @@ SLINT = {
 }
 if any(OUT.glob("pace-slint-*.json")):
     APPS.update(SLINT)
+NSH = {
+    "nsh": ("NSH 0.9.0", "GTK 4 / Vulkan", "Rust 1.100.0", "v0.9.0"),
+    "nsh-tsx": ("NSH 0.9.0 · TSX", "GTK 4 / Vulkan · QuickJS", "Rust 1.100.0 + NSH TSX compiler", "v0.9.0"),
+}
+APPS.update({key: app for key, app in NSH.items() if (OUT / f"pace-{key}-1.json").exists()})
 CASES = {"broad": 800, "clear_broad": 1000, "narrow": 25, "clear_narrow": 1000}
 TARGET_PIXELS = 5760  # 180 rows at 32 px in the original three implementations.
 
@@ -23,6 +30,10 @@ TARGET_PIXELS = 5760  # 180 rows at 32 px in the original three implementations.
 def stats(values):
     return {"median": median(values), "p95": quantiles(values, n=100, method="inclusive")[94],
             "min": min(values), "max": max(values), "n": len(values)}
+
+
+def capture_hz(run):
+    return float(Fraction(re.search(r"max-framerate=\(fraction\)(\d+/\d+)", run["capture_caps"])[1]))
 
 
 def matched_speed(data):
@@ -34,7 +45,7 @@ def matched_speed(data):
         pixel_rates, pixel_finishes, pixel_errors = [], [], []
         for run, original in zip(runs, base["runs"]):
             assert all(run[k] == original[k] for k in ("app", "run", "binary_sha256", "fixture_ids_sha256"))
-            assert "max-framerate=(fraction)72001/500" in run["capture_caps"]
+            assert capture_hz(run) == capture_hz(original)
             assert all(abs(a - b) <= 1 for a, b in zip(run["capture_pixels"], original["capture_pixels"]))
             scroll = run["scroll"]
             pitch = scroll["row_height_pixels"]
@@ -63,7 +74,7 @@ def matched_speed(data):
         result["apps"][key] = app
         values = (f"{median(pixel_rates):,.0f}", f"{median(updates):.1f}",
                   f'{app["scroll_frame_interval_ms"]["p95"]:.1f}', f"{median(cpu):.1f}%")
-        cells.append(f'<tr><th scope="row">{base["name"]}</th>' + "".join(f'<td>{value}</td>' for value in values) + '</tr>')
+        cells.append(f'<tr id="scroll-{key}"><th scope="row">{base["name"]}<br><small>{base["display_hz"]:.0f} Hz</small></th>' + "".join(f'<td>{value}</td>' for value in values) + '</tr>')
     data["matched_speed"] = result
     speeds = [app["mid_run_pixels_per_second"]["median"] for app in result["apps"].values()]
     old, beta = (result["apps"][key] for key in ("mygo-081", "mygo-beta"))
@@ -107,16 +118,19 @@ for app, (name, renderer, compiler, revision) in APPS.items():
     assert all(run["app"] == app and run["fixture_count"] == 1000 for run in runs)
     assert len({run["binary_sha256"] for run in runs}) == 1
     fixtures.update(run["fixture_ids_sha256"] for run in runs)
-    assert all("max-framerate=(fraction)72001/500" in run["capture_caps"] for run in runs)
+    rates = {capture_hz(run) for run in runs}
+    assert len(rates) == 1
+    hz = rates.pop()
+    assert hz > 0 and (app in NSH or round(hz) == 144)
     for run in runs:
         for case, expected in CASES.items():
             matches = [sample for sample in run["filtering"] if sample["case"] == case]
             assert len(matches) == 10 and all(s["expected_count"] == expected and s["latency_ms"] > 0 for s in matches)
     keys = {case: stats([s["latency_ms"] for run in runs for s in run["filtering"] if s["case"] == case]) for case in CASES}
     data["apps"][app] = {"name": name, "renderer": renderer, "compiler": compiler, "revision": revision,
-                         "filter_latency_ms": keys, "runs": runs}
+                         "display_hz": hz, "filter_latency_ms": keys, "runs": runs}
     filters = "".join(f'<td>{entry["median"]:.1f} / {entry["p95"]:.1f}</td>' for entry in keys.values())
-    filter_rows.append(f'<tr><th scope="row">{name}</th>{filters}</tr>')
+    filter_rows.append(f'<tr><th scope="row">{name}<br><small>{hz:.0f} Hz</small></th>{filters}</tr>')
     screenshot = base64.b64encode((OUT / f"pace-{app}-1-scrolled.png").read_bytes()).decode()
     gallery.append(f'<figure><img src="data:image/png;base64,{screenshot}" alt="{name} after the matched-speed run">'
                    f'<figcaption><strong>{name}</strong> · {renderer}<br>{compiler} · {revision}</figcaption></figure>')
@@ -135,6 +149,14 @@ if SLINT.keys() <= data["apps"].keys():
     soft, gpu = (data["apps"][key]["filter_latency_ms"] for key in SLINT)
     filter_note = (f'Slint software was quicker on the broad query ({soft["broad"]["median"]:.1f} vs. {gpu["broad"]["median"]:.1f} ms). '
                    f'FemtoVG/WGPU was quicker on the narrow query ({gpu["narrow"]["median"]:.1f} vs. {soft["narrow"]["median"]:.1f} ms).')
+nsh_note = ""
+if "nsh" in data["apps"]:
+    hz = data["apps"]["nsh"]["display_hz"]
+    display_note = " The display rate can affect measured latency and visible updates." if round(hz) != 144 else ""
+    nsh_note = f'<p><strong>NSH was added on December 10 at {hz:.0f} Hz.</strong> The archived runs used 144 Hz. NSH used the same synthetic inventory, input schedule and capture method.{display_note} See the <a href="../gui-live-comparison/rapport.html#nsh">idle measurements</a> for its size and memory.</p>'
+if "nsh-tsx" in data["apps"]:
+    hz = data["apps"]["nsh-tsx"]["display_hz"]
+    nsh_note += f'<p><strong>NSH TSX used {hz:.0f} Hz.</strong> It uses the same GTK/Vulkan renderer and Bollard loader as Rust NSH, with filtering and recycled row bindings in QuickJS. See <a href="../gui-live-comparison/rapport.html#nsh-tsx">its executable and idle measurements</a>.</p>'
 page = f'''<!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>FerryDock · Active list benchmark</title><style>
@@ -148,14 +170,15 @@ figure{{margin:0;background:#192533;border:1px solid #394b5d;border-radius:12px;
 details,footer{{margin-top:2rem}} summary{{cursor:pointer}} a{{overflow-wrap:anywhere}}
 </style></head><body><main>
 <p class="eyebrow">FerryDock experiments / December 7, 2026</p><h1>1,000 containers in motion</h1>
-<p>{"MyGo, GPUI, and two Slint renderers" if SLINT.keys() <= APPS.keys() else "MyGo 0.8.1, MyGo 1.0 beta, and GPUI"} on KDE Wayland. Each app used the same 1,000 fake containers.</p>
+<p>{"MyGo, GPUI, and two Slint renderers" if SLINT.keys() <= APPS.keys() else "MyGo 0.8.1, MyGo 1.0 beta, and GPUI"}{", plus NSH in Rust and TSX" if "nsh-tsx" in APPS else ", plus NSH" if "nsh" in APPS else ""} on KDE Wayland. Each app used the same 1,000 fake containers.</p>
+{nsh_note}
 {matched_section}
 <section><h2>Filtering latency</h2><p>Milliseconds from dispatching the key to receiving the first KWin window frame showing the expected count. Each cell is <strong>median / p95</strong>, 30 observations per action per app.</p>
 <div class="table"><table><thead><tr><th scope="col">App</th><th scope="col">Broad · 800 rows</th><th scope="col">Clear broad · 1,000</th><th scope="col">Narrow · 25 rows</th><th scope="col">Clear narrow · 1,000</th></tr></thead><tbody>{''.join(filter_rows)}</tbody></table></div>
 <p class="muted">{filter_note}</p></section>
 <details><summary>Method and window captures</summary>
 <p>Three passes per app, with rotating app order and a fresh release window for each workload. The apps read the same 1,000 IDs over a private read-only socket. Wheel input was calibrated per app. CPU and frame gaps cover active input, not the glide after it. Input and capture overhead are included, and results compare the full app stacks rather than the toolkits alone.</p>
-<p>KWin 6.8.4, PipeWire 1.6.12, Intel Core Ultra 7 155H, and a 144 Hz output at scale 1. The captures below show the matched scroll finish.</p>
+<p>Archived host: KWin 6.8.4, PipeWire 1.6.12, Intel Core Ultra 7 155H, and a 144 Hz output at scale 1. The captures below show the matched scroll finish.</p>
 {"<p>Both Slint modes use the same release binary and 36 px rows. Separate diagnostics identified the software and FemtoVG/WGPU renderers. Only the WGPU process mapped Intel’s Vulkan driver. The other apps use 32 px rows, so scrolling is matched in pixels.</p>" if SLINT.keys() <= APPS.keys() else ""}<div class="grid">{''.join(gallery)}</div></details>
 <p><a href="data:application/json;base64,{download}" download="ferrydock-active-list-results.json">Download measurement data</a> · <a href="../../experiments/live-docker/ACTIVE-LIST.md">Reproduction</a> · <a href="../gui-live-comparison/rapport.html">Live Docker / idle comparison</a></p>
 <footer>Archive report · synthetic data only</footer></main></body></html>'''

@@ -30,10 +30,12 @@ OUT = ROOT / ".verification/active-list-comparison"
 SLINT_BINARY = OUT / "builds/slint-target/release/slint-renderer-containers"
 SLINT_HOVER_BINARY = SLINT_BINARY.with_name("slint-hover-containers")
 SLINT_RENDERERS = {"slint-software": "software", "slint-wgpu": "femtovg-wgpu"}
+NSH_TITLES = {"nsh": "FerryDock · Live NSH", "nsh-tsx": "FerryDock · Live NSH TSX"}
 BINS = {
     "mygo-081": (OUT / "bin/mygo-081", "FerryDock · MyGo · live Docker"),
     "mygo-beta": (ROOT / ".verification/mygo-beta-20261207/bin/mygo-beta", "FerryDock · MyGo 1.0 beta · live Docker"),
     "gpui": (OUT / "builds/gpui-target/release/gpui-live-containers", "FerryDock · Live GPUI"),
+    **{name: (ROOT / f".verification/{name}-live-comparison/bin/{name}", title) for name, title in NSH_TITLES.items()},
     **{name: (SLINT_BINARY, "FerryDock · Live Slint") for name in SLINT_RENDERERS},
 }
 TOTAL = 1000
@@ -50,7 +52,7 @@ FIXTURE = json.dumps(ROWS).encode()
 IDS_HASH = hashlib.sha256("\n".join(sorted(row["Id"] for row in ROWS)).encode()).hexdigest()
 SCROLL_EVENTS, SCROLL_HZ = 120, 60
 MATCHED_WHEEL_UNITS = {"mygo-081": 77, "mygo-beta": 115, "gpui": 91,
-                       "slint-software": 96, "slint-wgpu": 96}
+                       "slint-software": 96, "slint-wgpu": 96, "nsh": 94, "nsh-tsx": 94}
 CHECKPOINT_MS = tuple(range(250, 2000, 250))
 FILTER_REPS = 10
 POSITION = (400, 200)  # HDMI-A-1 logical coordinates at scale 1.
@@ -396,6 +398,8 @@ def measure_scroll(stream, image, window, x, y, mouse, pid, screenshot, units=No
         difference = float(text_change(row_text_mask(neutral), row_text_mask(over_rows)))
         assert (changed > 1000 if hover == "on" else changed < 50), (hover, changed)
         assert difference < 0.035, (hover, difference)
+    # Generate motion even when the previous pass left the pointer at the target.
+    stream.send(f"M {x + 350} {y + 75}")
     stream.send(f"M {x + 350} {y + 390}")
     time.sleep(0.18)
     check_focus(window)
@@ -470,6 +474,8 @@ def scenario(name, run, phase, pilot=False, units=None, hover=None):
                     env["FERRYDOCK_ROW_HOVER"] = hover
                 if pilot and hover is None:
                     env["SLINT_DEBUG_PERFORMANCE"] = "refresh_lazy,console"
+            if name in NSH_TITLES:
+                env["GSK_RENDERER"] = "vulkan"
             app = subprocess.Popen([binary], env=env, stdout=log, stderr=log)
             try:
                 def ready():
@@ -479,6 +485,8 @@ def scenario(name, run, phase, pilot=False, units=None, hover=None):
                     if name == "gpui" or name in SLINT_RENDERERS:
                         match = re.search(r"Docker load: count=1000 .* ids=([^\n]+)", data)
                         return match and hashlib.sha256(match[1].replace(",", "\n").encode()).hexdigest() == IDS_HASH
+                    if name in NSH_TITLES:
+                        return bool(re.search(rf"^containers=1000 elapsed_ms=\d+ ids_sha256={IDS_HASH}$", data, re.M))
                     return f"containers=1000 ids_sha256={IDS_HASH}" in data
 
                 wait_for(ready)
@@ -521,7 +529,7 @@ def scenario(name, run, phase, pilot=False, units=None, hover=None):
                     else:
                         screenshot = (OUT / "builds" if pilot else OUT) / f"{stem}-scrolled.png" if pilot or (run == 1 and hover is None) else None
                         data = measure_scroll(stream, image, window, x, y, mouse, app.pid, screenshot, units,
-                                              fractional=name == "gpui" or name in SLINT_RENDERERS, hover=hover)
+                                              fractional=name == "gpui" or name in NSH_TITLES or name in SLINT_RENDERERS, hover=hover)
                         if not pilot and run == 1 and hover is None:
                             image.save(OUT / f"{stem}-initial.png")
                     assert server.listings == 1
@@ -530,6 +538,11 @@ def scenario(name, run, phase, pilot=False, units=None, hover=None):
                               "binary_sha256": hashlib.sha256(binary.read_bytes()).hexdigest(),
                               "capture_pixels": list(image.size), "capture_caps": stream.latest_sample().get_caps().to_string(),
                               "window_geometry": geometry, phase: data}
+                    if name in NSH_TITLES:
+                        library_maps = Path(f"/proc/{app.pid}/maps").read_text().splitlines()
+                        drivers = sorted({Path(line.split()[-1]).name for line in library_maps if "/libvulkan_" in line})
+                        assert "libvulkan_intel.so" in drivers, drivers
+                        record.update(gsk_renderer="vulkan", vulkan_drivers=drivers)
                     if name in SLINT_RENDERERS:
                         maps = Path(f"/proc/{app.pid}/maps").read_text().splitlines()
                         vulkan = sorted({line.split()[-1] for line in maps if "/libvulkan" in line})
@@ -568,7 +581,7 @@ if __name__ == "__main__":
     Gst.init(None)
     before = command("kdotool", "getactivewindow")
     try:
-        apps = list(BINS) if args.app == "all" else list(SLINT_RENDERERS) if args.app == "slint" else [args.app]
+        apps = [name for name in BINS if name not in NSH_TITLES or BINS[name][0].is_file()] if args.app == "all" else list(SLINT_RENDERERS) if args.app == "slint" else [args.app]
         shift = (args.round - 1) % len(apps)
         order = apps[shift:] + apps[:shift]
         for name in order:

@@ -1,0 +1,30 @@
+[package]
+name = "nsh-tsx-live-containers"
+version = "0.1.0"
+edition = "2024"
+license = "MIT"
+publish = false
+
+[workspace]
+
+[dependencies]
+anyhow = "1"
+bollard = "=0.21.1"
+env_logger = "0.11"
+nsh-base = { version = "=0.9.0", default-features = false }
+nsh-core = "=0.9.0"
+nsh-platform-linux = { version = "=0.9.0", default-features = false, features = ["js"] }
+sha2 = "0.10"
+tokio = { version = "1", features = ["rt", "time", "net"] }
+
+[build-dependencies]
+nsh-bundler = { version = "=0.9.0", default-features = false }
+nsh-base = { version = "=0.9.0", default-features = false }
+nsh-core = "=0.9.0"
+
+[profile.release]
+opt-level = 3
+lto = "fat"
+codegen-units = 1
+panic = "abort"
+strip = true

@@ -107,6 +107,42 @@ if beta:
    beta_app=beta['apps']['mygo-beta']
    paired['mygo_beta']={**beta_app,'screenshot':str(ROOT/beta_app['screenshot'])}
  apps=paired
+nsh_variants=('nsh','nsh-tsx')
+for key in nsh_variants:
+ folder=ROOT/f'.verification/{key}-live-comparison'
+ if not (folder/f'{key}-3.json').exists():continue
+ runs=[json.loads((folder/f'{key}-{i}.json').read_text()) for i in (1,2,3)]
+ assert len({r['binary_sha256'] for r in runs})==1 and all(r['matches_initial_inventory'] for r in runs)
+ assert all(r['gsk_renderer']=='vulkan' and any(path.endswith('/libvulkan_intel.so') for path in r['graphics_libraries']) for r in runs)
+ tsx=key=='nsh-tsx'
+ source_dir=f'experiments/live-docker/{key}-containers'
+ source=[f'{source_dir}/src/main.rs','experiments/live-docker/nsh-containers/src/docker.rs']
+ if tsx:source.extend([f'{source_dir}/App.tsx',f'{source_dir}/src/bridge.rs'])
+ build=json.loads((folder/f'{key}-build.json').read_text())
+ app={'label':'TSX + NSH 0.9.0' if tsx else 'Rust + NSH 0.9.0','client':'Bollard 0.21.1','pin':'NSH v0.9.0 · Bollard v0.21.1',
+  'url':'https://github.com/longbridge/nsh/releases/tag/v0.9.0','color':'#cba5ff' if tsx else '#f4a8a3','runs':runs,
+  'lines':lines(source),'binary_bytes':runs[0]['binary_bytes'],'binary_sha256':runs[0]['binary_sha256'],
+  'size_label':'Stripped ELF incl. embedded JS and QuickJS; system GTK excluded' if tsx else 'Stripped ELF executable; system GTK excluded',
+  'all_runs_match_reference_ids':True,'historical_snapshot_baseline':None,'screenshot':str(folder/f'{key}-gallery-window.png'),
+  'measurement_label':f"{build.get('measurement_date','2026-12-10')} · KDE Wayland · 3 × 20 s",
+  'profile':'Rust 1.100.0; opt-level=3, fat LTO, stripped; ' + ('NSH TSX compiled to embedded JS, QuickJS enabled' if tsx else 'Rust-only NSH with optional Linux backend features off'),
+  'rendering':{'mode':'GPU','backend':'NSH · GTK 4 / GSK Vulkan','evidence':'GSK_RENDERER=vulkan; Intel Vulkan driver mapped in every native Wayland measurement.'},
+  'build_observation':build}
+ functional_path=folder/f'{key}-functional.json'
+ if functional_path.exists():
+  app['native_input_observation']=json.loads(functional_path.read_text())
+  assert app['native_input_observation']['binary_sha256']==app['binary_sha256']
+ for field in ('idle_rss_median_bytes','idle_pss_median_bytes','idle_cpu_percent_one_core','initial_load_ms'):
+  values=[r[field] for r in runs];app[field]={'median':statistics.median(values),'min':min(values),'max':max(values)}
+ control=folder/'rust-control'
+ if tsx and (control/'nsh-3.json').exists():
+  control_runs=[json.loads((control/f'nsh-{i}.json').read_text()) for i in (1,2,3)]
+  assert all(r['binary_sha256']==apps['nsh']['binary_sha256'] and r['matches_initial_inventory'] for r in control_runs)
+  assert len({r['reference_ids_sha256'] for r in [*runs,*control_runs]})==1
+  assert all(r['gsk_renderer']=='vulkan' and any(path.endswith('/libvulkan_intel.so') for path in r['graphics_libraries']) for r in control_runs)
+  app['rust_control']={'runs':control_runs, **{field: med(control_runs,field) for field in (
+   'idle_rss_median_bytes','idle_pss_median_bytes','idle_cpu_percent_one_core')}}
+ apps[key]=app
 renderers={
  'nanoui':{'mode':'CPU','backend':'NanoUI raster · Cairo','evidence':'Historical NanoUI Linux implementation used its CPU rasterizer and Cairo pixel presentation.'},
  'nanoui_updated':{'mode':'GPU','backend':'NanoUI · OpenGL 3.3','evidence':'Measured production binary separately logged OpenGL on Mesa Intel Arc (MTL).'},
@@ -141,10 +177,13 @@ for key,app in apps.items():
  build=app['build_observation']
  rendering=app['rendering']
  renderer_cell=f'<td title="{html.escape(rendering["evidence"],quote=True)}"><strong>{html.escape(rendering["mode"])}</strong><br><small>{html.escape(rendering["backend"])}</small></td>'
- build_detail=(f"3 clean builds · {min(r['elapsed_seconds'] for r in app['clean_build']['runs']):.1f}–{max(r['elapsed_seconds'] for r in app['clean_build']['runs']):.1f} s" if 'clean_build' in app else 'Historical · mixed cache')
- table+=f'<tr><th>{app["label"]}<br><small>{app["client"]}</small></th>{renderer_cell}<td>{mib(app["binary_bytes"])} MiB<br><small>{size_detail}</small></td><td>{app["lines"]["code"]}<br><small>{app["lines"]["physical"]} physical</small></td><td>{mib(app["idle_rss_median_bytes"]["median"])} MiB</td><td>{mib(app["idle_pss_median_bytes"]["median"])} MiB</td><td>{n(app["idle_cpu_percent_one_core"]["median"])}%</td><td>{n(app["initial_load_ms"]["median"],1)} ms</td><td>{app["measurement_label"]}</td><td>{n(build["elapsed_s"],1)} s<br><small>{build_detail}</small></td></tr>'
+ build_detail=(f"3 clean builds · {min(r['elapsed_seconds'] for r in app['clean_build']['runs']):.1f}–{max(r['elapsed_seconds'] for r in app['clean_build']['runs']):.1f} s" if 'clean_build' in app else build['cache'] if key in nsh_variants else 'Historical · mixed cache')
+ pss_cell=f'{mib(app["idle_pss_median_bytes"]["median"])} MiB'
+ control=apps.get('nsh-tsx',{}).get('rust_control') if key=='nsh' else None
+ if control:pss_cell+=f'<br><small>{mib(control["idle_pss_median_bytes"])} MiB in the TSX control</small>'
+ table+=f'<tr id="metrics-{key}"><th>{app["label"]}<br><small>{app["client"]}</small></th>{renderer_cell}<td>{mib(app["binary_bytes"])} MiB<br><small>{size_detail}</small></td><td>{app["lines"]["code"]}<br><small>{app["lines"]["physical"]} physical</small></td><td>{mib(app["idle_rss_median_bytes"]["median"])} MiB</td><td>{pss_cell}</td><td>{n(app["idle_cpu_percent_one_core"]["median"])}%</td><td>{n(app["initial_load_ms"]["median"],1)} ms</td><td>{app["measurement_label"]}</td><td>{n(build["elapsed_s"],1)} s<br><small>{build_detail}</small></td></tr>'
  img=picture(ROOT/app['screenshot'])
- screenshot_note={'native':' · runtime canvas capture; separate observation build','mygo_beta':' · example names and images; measured runs used live data'}.get(key,'')
+ screenshot_note=' · example names and images; measured runs used live data' if key in ('mygo_beta',*nsh_variants) else ' · runtime canvas capture; separate observation build' if key=='native' else ''
  screens+=f'<figure><figcaption>{app["label"]} · {app["client"]}{screenshot_note}</figcaption><a href="{img}" target="_blank"><img alt="Live Docker list in {app["label"]}" src="{img}"></a></figure>'
  versions+=f'<p><strong>{app["label"]}</strong><br><a href="{app["url"]}">{app["pin"]}</a><br><code>{html.escape(app["profile"])}</code></p>'
  for r in app['runs']:
@@ -155,8 +194,21 @@ def chart(title,field,formatter,unit):
  return f'<article class="metric"><h3>{title}</h3>{bars}</article>'
 charts=chart('Executable / self-contained publish size','binary_bytes',mib,'MiB')+chart('Idle RSS memory','idle_rss_median_bytes',mib,'MiB')+chart('Idle PSS memory','idle_pss_median_bytes',mib,'MiB')+chart('Idle CPU · 100% = one core','idle_cpu_percent_one_core',n,'%')
 stamp=datetime.now(ZoneInfo('America/Toronto')).strftime('%Y-%m-%d %H:%M %Z')
-variant_count='Nine' if beta else 'Eight'
+variant_count='Eleven' if 'nsh-tsx' in apps else 'Ten' if 'nsh' in apps else 'Nine' if beta else 'Eight'
 beta_card=''
+nsh_card=''
+if 'nsh' in apps:
+ verified=apps['nsh'].get('native_input_observation')
+ input_note=''
+ if verified and all(verified[key] for key in ('search_case_insensitive','search_clear','no_matches','refresh_observed','failed_refresh_retains_data','responsive_during_timeout','recovery')):
+  input_note='<p>Native input verified search, clearing, no matches, Refresh, retained rows after an HTTP failure, and recovery after the ten-second timeout.</p>'
+ nsh_card=f'''<article class="card" id="nsh"><h3>Rust / NSH + Bollard</h3><p>NSH runs the Rust UI on GTK 4 with a recycled four-column list. A background Bollard request loads all container states. The stripped app is a single ELF, with no JavaScript runtime and no bundled GTK or drivers. Three live idle runs were matched against an independent Docker inventory. The <a href="../active-list-comparison/rapport.html#scroll-nsh">active-list report</a> covers scrolling and filtering 1,000 synthetic containers.</p>{input_note}</article>'''
+if 'nsh-tsx' in apps:
+ control=apps['nsh-tsx'].get('rust_control')
+ control_note=''
+ if control:
+  control_note=f'''<p><strong>Rust control rerun.</strong> The same Rust ELF was measured again after the TSX runs, with the same Docker inventory, Vulkan renderer and idle protocol. It used {mib(control['idle_rss_median_bytes'])} MiB RSS, {mib(control['idle_pss_median_bytes'])} MiB PSS and {n(control['idle_cpu_percent_one_core'])}% of one core. The earlier Rust row remains unchanged. PSS counts a proportional share of shared pages and can vary with other processes.</p>'''
+ nsh_card+=f'''<article class="card" id="nsh-tsx"><h3>TSX / NSH + Bollard</h3><p>The sibling app embeds the JavaScript compiled from TSX in its ELF. QuickJS runs the UI and filtering, and a native async module calls the same Rust Bollard loader. The renderer and layout are matched with the Rust app. Differences include the JS runtime, data crossing the bridge and the TSX implementation, so they do not isolate QuickJS alone. The source count includes the shared loader but excludes the build script. See <a href="../active-list-comparison/rapport.html#scroll-nsh-tsx">NSH TSX active-list measurements</a>.</p>{control_note}</article>'''
 if beta:
  pss=apps['mygo_beta']['idle_pss_median_bytes']
  beta_card=f'''<article class="card" id="mygo-beta"><h3>Go / MyGo 1.0 beta</h3><p>The beta keeps the same Moby v0.6.2 client. Signals update search, loading and errors, and the virtualized table keeps rows keyed by container ID. Search, Refresh, error retention, timeout and recovery passed on the measured binary.</p><p>Three clean builds and three 20-second idle runs on KDE Plasma Wayland with GTK 4/Vulkan. Idle PSS ranged from {mib(pss['min'])} to {mib(pss['max'])} MiB. The 0.8.1 run used COSMIC/OpenGL, a different Go version and a different inventory, so this is not a version-only comparison. Scrolling and frame times were not benchmarked.</p><p><a href="../../experiments/live-docker/mygo-beta-containers/README.md">Source and reproduction</a> · <a href="https://mygo.run/blog/introducing-mygo-1-0-beta">Announcement</a> · <a href="https://mygo.run/docs/ui/migration">Migration guide</a> · <a href="https://github.com/egoist/mygo/releases/tag/v1.0.0-beta.6">Release notes</a></p></article>'''
@@ -171,6 +223,7 @@ page=f'''<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="
 <section><h2>Implementation and code ownership</h2><div class="grid">
 <article class="card"><h3>Go / official Moby client</h3><p><code>client.New(client.FromEnv)</code> handles environment/default configuration and automatic API negotiation. A goroutine calls <code>ContainerList(All:true)</code> under a 10-second context and sends the typed results to the UI thread. The per-refresh client is closed after use.</p><p>MyGo still supplies the search field and virtualized table. The SDK replaces the previous file/scanner/subprocess plumbing; the interface is otherwise the same.</p></article>
 {beta_card}
+{nsh_card}
 <article class="card"><h3>Rust / Bollard + gpui-pre</h3><p><code>Docker::connect_with_defaults</code>, <code>negotiate_version</code>, and <code>list_containers(all=true)</code> run on a GPUI background worker with a temporary current-thread Tokio runtime. A 10-second Tokio timeout encloses connection, negotiation and listing. The UI receives mapped rows after completion.</p><p>The direct GPUI app still owns its text-input widget: {input_lines['code']} code lines in <code>search.rs</code>, plus {app_code_breakdown['code']} in <code>main.rs</code>. The GPUI comparison uses gpui-pre; GPUI Kit remains in the original report. Slint is the additional Rust software-rendering variant below.</p></article>
 <article class="card"><h3>Rust / Slint software + Bollard</h3><p>Slint 1.18.1 supplies <code>LineEdit</code>, <code>Button</code> and <code>StandardTableView</code>. Inline Slint UI definitions count alongside Rust in <code>main.rs</code>. There is no local text-editing widget. Docker I/O runs on a worker thread with the same Bollard connect/negotiate/list operations and 10-second Tokio timeout; completion returns through Slint’s event loop. Filtering retains models for matching rows, and the built-in table virtualizes rows.</p><p>Only Winit and Slint’s built-in software renderer are enabled. Skia, FemtoVG and WGPU renderers are excluded; the app explicitly selects software rendering. Both Linux window-system features are compiled; the observed window uses X11/XWayland at scale 1. Windows/macOS are supported upstream but unexecuted here. Bollard is pinned identically; the lockfiles resolve Tokio 1.54.0 here versus 1.53.3 in the earlier GPUI variant, so this is not an identical full dependency graph.</p></article>
 <article class="card"><h3>Rust / Rune + Bollard</h3><p>Rune supplies the search input, button and virtualized four-column table. Docker loading runs on a background thread with a current-thread Tokio runtime; completion updates application state through <code>AppHandle</code>. Filtering keeps indices into the loaded rows. The application owns loading/error state and retains its data after failure.</p><p>The rendering path is GPU-backed wgpu/Vulkan. Its release settings match the other Rust variants. The pinned pre-release toolkit and its component README/examples provided the implementation APIs. See the <a href="#rune">Rune observations and native checks</a>.</p></article>

@@ -1,0 +1,17 @@
+{
+  "name": "nsh-tsx",
+  "backend": "native Wayland",
+  "container_count": 35,
+  "ids_sha256": "98fede3e894fc7f2026c01c409a7819e6a9bb5f6dc7ae13d4d2148aeb2c79b3e",
+  "binary_sha256": "b63da8c91c4b2adbf82cf05c9307420304401479a9f69bd0d70e524ef67ce97b",
+  "search_case_insensitive": true,
+  "search_clear": true,
+  "no_matches": true,
+  "refresh_observed": true,
+  "successful_loads": 3,
+  "failed_refresh_retains_data": true,
+  "responsive_during_timeout": true,
+  "timeout_seconds": 10.360524769001131,
+  "recovery": true,
+  "input": "KDE Wayland keyboard; AT-SPI focus and text checks; Tab and Space on Refresh"
+}

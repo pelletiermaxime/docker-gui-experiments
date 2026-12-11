@@ -28,19 +28,23 @@ from gi.repository import Atspi, Gio, GLib
 ROOT = Path(__file__).resolve().parents[2]
 OUT = ROOT / ".verification/wayland-refresh-20261107"
 BETA_OUT = ROOT / ".verification/mygo-beta-20261207"
+NSH_OUT = {name: ROOT / f".verification/{name}-live-comparison" for name in ("nsh", "nsh-tsx")}
 TITLES = {
     "mygo": "FerryDock · MyGo · live Docker",
     "mygo-beta": "FerryDock · MyGo 1.0 beta · live Docker",
     "nanoui": "FerryDock · NanoUI Live",
     "gpui": "FerryDock · Live GPUI",
     "rune": "FerryDock · Live Rune",
+    "nsh": "FerryDock · Live NSH",
+    "nsh-tsx": "FerryDock · Live NSH TSX",
 }
 CAPTURE = OUT / "tools/capture"
 FOCUS = OUT / "tools/focus"
 WTYPE = OUT / "tools/wtype"
 LOAD = re.compile(r"(?:containers=|Docker load: count=)(\d+).*?elapsed_ms=(\d+)")
-NATIVE_CONTROLS = ("mygo", "mygo-beta", "rune")
-HASHED_LOAD = ("nanoui", "mygo", "mygo-beta")
+NATIVE_CONTROLS = ("mygo", "mygo-beta", "rune", *NSH_OUT)
+HASHED_LOAD = ("nanoui", "mygo", "mygo-beta", *NSH_OUT)
+KDE_APPS = ("mygo-beta", *NSH_OUT)
 
 
 def wait(fn, seconds=15):
@@ -170,16 +174,20 @@ class Client:
     def __init__(self, name, stem, endpoint=None, accessible=False, debug=False, keyboard_socket=None):
         self.name, self.stem = name, stem
         self.keyboard_socket = keyboard_socket
-        self.log_path = OUT / f"{stem}.log"
+        log_dir = OUT / "builds" if name in NSH_OUT else OUT
+        log_dir.mkdir(parents=True, exist_ok=True)
+        self.log_path = log_dir / f"{stem}.log"
         self.log = self.log_path.open("w")
         env = dict(os.environ, GDK_BACKEND="wayland", GDK_SCALE="1", WINIT_UNIX_BACKEND="wayland", DOCKER_HOST=endpoint or "unix:///var/run/docker.sock")
         env.pop("DISPLAY", None)
         env.pop("CONTAINER_SNAPSHOT", None)
+        if name in NSH_OUT:
+            env.update(GSK_RENDERER="vulkan", GTK_A11Y="atspi" if accessible else "none")
         if debug:
             env["MYGO_FRAME_STATS" if name == "mygo-beta" else "NANOUI_DEBUG"] = "1"
         if accessible:
             env.pop("NO_AT_BRIDGE", None)
-            if name == "mygo-beta":
+            if name in KDE_APPS:
                 env["GTK_A11Y"] = "atspi"
             else:
                 env["GTK_MODULES"] = "atk-bridge"
@@ -226,10 +234,10 @@ class Client:
         return "\n".join(subprocess.check_output(["tesseract", str(path), "stdout", "--psm", mode], stderr=subprocess.DEVNULL, text=True, timeout=10) for mode in ("6", "11"))
 
     def capture(self, suffix, public=False):
-        directory = OUT / "builds/private-captures" if self.name == "mygo-beta" and not public else OUT
+        directory = OUT / "builds/private-captures" if self.name in KDE_APPS and not public else OUT
         directory.mkdir(parents=True, exist_ok=True)
         path = directory / f"{self.stem}-{suffix}.png"
-        if self.name == "mygo-beta":
+        if self.name in KDE_APPS:
             self.activate()
             subprocess.run(["spectacle", "-abneS", "-o", str(path)], check=True, timeout=10)
         else:
@@ -237,7 +245,7 @@ class Client:
         return path
 
     def activate(self):
-        if self.name == "mygo-beta":
+        if self.name in KDE_APPS:
             pattern = f"^{re.escape(TITLES[self.name])}$"
             def owned_window():
                 ids = subprocess.check_output(["kdotool", "search", "--all", "--pid", str(self.proc.pid), "--title", pattern], text=True, timeout=5).splitlines()
@@ -267,7 +275,7 @@ class Client:
         raise AssertionError(f"Could not focus {label}")
 
     def edit(self, value):
-        if self.name == "mygo-beta":
+        if self.name in KDE_APPS:
             self.kde_focus("Container search")
             self.kde_key("key", "29:1", "30:1", "30:0", "29:0", "14:1", "14:0")  # Ctrl+A, Backspace
             if value:
@@ -291,7 +299,7 @@ class Client:
         self.search_text = value
 
     def refresh(self):
-        if self.name == "mygo-beta":
+        if self.name in KDE_APPS:
             self.kde_focus("Refresh")
             self.kde_key("key", "57:1", "57:0")  # Space
             return
@@ -316,7 +324,7 @@ def functional(name):
     expected = sum(any(query.lower() in value.lower() for value in (", ".join(n.lstrip("/") for n in row["Names"]), row["Image"], row["State"])) for row in reference)
     with tempfile.TemporaryDirectory(prefix="ferrydock-wayland-") as temporary, accessibility():
         endpoint = Path(temporary) / "docker.sock"
-        keyboard = Path(temporary) / "keyboard.sock" if name == "mygo-beta" else None
+        keyboard = Path(temporary) / "keyboard.sock" if name in KDE_APPS else None
         with Proxy(str(endpoint), Handler) as proxy, (kde_keyboard(keyboard) if keyboard else contextlib.nullcontext()):
             threading.Thread(target=proxy.serve_forever, daemon=True).start()
             client = Client(name, f"{name}-functional", f"unix://{endpoint}", accessible=True, keyboard_socket=keyboard)
@@ -390,7 +398,7 @@ def renderer(name):
 
 
 def gallery(name):
-    assert name == "mygo-beta", "The redacted gallery capture is for MyGo beta"
+    assert name in KDE_APPS, "The redacted gallery uses KDE window capture"
     with tempfile.TemporaryDirectory(prefix="ferrydock-wayland-") as temporary:
         endpoint = Path(temporary) / "docker.sock"
         with Proxy(str(endpoint), Handler) as proxy:
@@ -411,10 +419,15 @@ def measure(name, run):
     spec = importlib.util.spec_from_file_location("old_measure", ROOT / "experiments/live-docker/measure.py")
     helper = importlib.util.module_from_spec(spec)
     spec.loader.exec_module(helper)
+    if name in NSH_OUT:
+        reference = json.loads(subprocess.check_output(["curl", "-fsS", "--unix-socket", "/var/run/docker.sock", "http://localhost/containers/json?all=true"]))
+        reference_hash = hashlib.sha256("\n".join(sorted(row["Id"] for row in reference)).encode()).hexdigest()
     started = time.monotonic()
     client = Client(name, f"{name}-{run}")
     try:
         match = wait(client.ready)
+        if name in NSH_OUT:
+            assert int(match[1]) == len(reference) and f"ids_sha256={reference_hash}" in client.log_path.read_text()
         ready = time.monotonic() - started
         client.activate()
         time.sleep(4)
@@ -431,8 +444,10 @@ def measure(name, run):
         graphics = sorted({line.split()[-1] for line in maps if any(p in line for p in ("libvulkan", "libGL", "libEGL", "/dri/", "libgtk-"))})
         screenshot = client.capture("window")
         pixels = list(struct.unpack(">II", screenshot.read_bytes()[16:24]))
-        backend = "native Wayland / KDE Plasma" if name == "mygo-beta" else "native Wayland / COSMIC"
+        backend = "native Wayland / KDE Plasma" if name in KDE_APPS else "native Wayland / COSMIC"
         result = {"name": name, "run": run, "backend": backend, "container_count": int(match[1]), "initial_load_ms": int(match[2]), "ready_with_data_seconds": ready, "warmup_seconds": 4, "idle_seconds": elapsed, "idle_cpu_percent_one_core": 100*(after["cpu_seconds"]-before["cpu_seconds"])/elapsed, "idle_rss_median_bytes": statistics.median(s["rss_bytes"] for s in samples), "idle_pss_median_bytes": statistics.median(s["pss_bytes"] for s in samples), "binary_bytes": (OUT / "bin" / name).stat().st_size, "binary_sha256": hashlib.sha256((OUT / "bin" / name).read_bytes()).hexdigest(), "capture_pixels": pixels, "graphics_libraries": graphics, "samples": samples}
+        if name in NSH_OUT:
+            result.update(matches_initial_inventory=True, reference_ids_sha256=reference_hash, gsk_renderer="vulkan")
         (OUT / f"{name}-{run}.json").write_text(json.dumps(result, indent=2) + "\n")
         print(json.dumps({k:v for k,v in result.items() if k!="samples"}), flush=True)
     finally:
@@ -447,6 +462,8 @@ if __name__ == "__main__":
     args = parser.parse_args()
     if args.name == "mygo-beta":
         OUT = BETA_OUT
+    elif args.name in NSH_OUT:
+        OUT = NSH_OUT[args.name]
     if args.mode == "functional":
         functional(args.name)
     elif args.mode == "renderer":

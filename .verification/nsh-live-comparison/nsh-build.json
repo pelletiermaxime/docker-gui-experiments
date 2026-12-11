@@ -1,0 +1,8 @@
+{
+  "elapsed_s": 57.50,
+  "cache": "One successful build with cached dependencies",
+  "rust": "1.100.0",
+  "gtk": "4.24.2",
+  "nsh": "0.9.0",
+  "bollard": "0.21.1"
+}

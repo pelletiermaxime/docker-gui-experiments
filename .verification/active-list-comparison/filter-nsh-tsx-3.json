@@ -1,0 +1,219 @@
+{
+  "app": "nsh-tsx",
+  "run": 3,
+  "fixture_count": 1000,
+  "fixture_ids_sha256": "4a0fbd497af20eebac2912d414b4e8ce20d5e8693c6a14760a094ad99d98f83f",
+  "binary_sha256": "b63da8c91c4b2adbf82cf05c9307420304401479a9f69bd0d70e524ef67ce97b",
+  "capture_pixels": [
+    1000,
+    708
+  ],
+  "capture_caps": "video/x-raw, format=(string)BGRx, interlace-mode=(string)progressive, width=(int)1000, height=(int)708, framerate=(fraction)0/1, max-framerate=(fraction)59999/500",
+  "window_geometry": "Window {b448e3ba-b408-4e41-ba03-53d833c03d25}\n  Position: 400,200\n  Geometry: 1000x708",
+  "filtering": [
+    {
+      "case": "broad",
+      "expected_count": 800,
+      "latency_ms": 14.039696
+    },
+    {
+      "case": "clear_broad",
+      "expected_count": 1000,
+      "latency_ms": 10.724784
+    },
+    {
+      "case": "narrow",
+      "expected_count": 25,
+      "latency_ms": 10.818512
+    },
+    {
+      "case": "clear_narrow",
+      "expected_count": 1000,
+      "latency_ms": 10.611964
+    },
+    {
+      "case": "broad",
+      "expected_count": 800,
+      "latency_ms": 14.044593
+    },
+    {
+      "case": "clear_broad",
+      "expected_count": 1000,
+      "latency_ms": 10.656942
+    },
+    {
+      "case": "narrow",
+      "expected_count": 25,
+      "latency_ms": 10.44215
+    },
+    {
+      "case": "clear_narrow",
+      "expected_count": 1000,
+      "latency_ms": 10.591696
+    },
+    {
+      "case": "broad",
+      "expected_count": 800,
+      "latency_ms": 13.000052
+    },
+    {
+      "case": "clear_broad",
+      "expected_count": 1000,
+      "latency_ms": 10.783935
+    },
+    {
+      "case": "narrow",
+      "expected_count": 25,
+      "latency_ms": 10.503994
+    },
+    {
+      "case": "clear_narrow",
+      "expected_count": 1000,
+      "latency_ms": 10.530155
+    },
+    {
+      "case": "broad",
+      "expected_count": 800,
+      "latency_ms": 13.50129
+    },
+    {
+      "case": "clear_broad",
+      "expected_count": 1000,
+      "latency_ms": 10.647545
+    },
+    {
+      "case": "narrow",
+      "expected_count": 25,
+      "latency_ms": 10.610374
+    },
+    {
+      "case": "clear_narrow",
+      "expected_count": 1000,
+      "latency_ms": 10.56986
+    },
+    {
+      "case": "broad",
+      "expected_count": 800,
+      "latency_ms": 13.680387
+    },
+    {
+      "case": "clear_broad",
+      "expected_count": 1000,
+      "latency_ms": 10.864684
+    },
+    {
+      "case": "narrow",
+      "expected_count": 25,
+      "latency_ms": 10.68395
+    },
+    {
+      "case": "clear_narrow",
+      "expected_count": 1000,
+      "latency_ms": 10.791004
+    },
+    {
+      "case": "broad",
+      "expected_count": 800,
+      "latency_ms": 7.23545
+    },
+    {
+      "case": "clear_broad",
+      "expected_count": 1000,
+      "latency_ms": 10.665286
+    },
+    {
+      "case": "narrow",
+      "expected_count": 25,
+      "latency_ms": 10.533883
+    },
+    {
+      "case": "clear_narrow",
+      "expected_count": 1000,
+      "latency_ms": 10.57494
+    },
+    {
+      "case": "broad",
+      "expected_count": 800,
+      "latency_ms": 7.071705
+    },
+    {
+      "case": "clear_broad",
+      "expected_count": 1000,
+      "latency_ms": 10.657933
+    },
+    {
+      "case": "narrow",
+      "expected_count": 25,
+      "latency_ms": 10.85718
+    },
+    {
+      "case": "clear_narrow",
+      "expected_count": 1000,
+      "latency_ms": 10.8378
+    },
+    {
+      "case": "broad",
+      "expected_count": 800,
+      "latency_ms": 14.084227
+    },
+    {
+      "case": "clear_broad",
+      "expected_count": 1000,
+      "latency_ms": 10.765423
+    },
+    {
+      "case": "narrow",
+      "expected_count": 25,
+      "latency_ms": 10.661809
+    },
+    {
+      "case": "clear_narrow",
+      "expected_count": 1000,
+      "latency_ms": 10.385254
+    },
+    {
+      "case": "broad",
+      "expected_count": 800,
+      "latency_ms": 12.890621
+    },
+    {
+      "case": "clear_broad",
+      "expected_count": 1000,
+      "latency_ms": 10.703149
+    },
+    {
+      "case": "narrow",
+      "expected_count": 25,
+      "latency_ms": 10.49773
+    },
+    {
+      "case": "clear_narrow",
+      "expected_count": 1000,
+      "latency_ms": 10.537655
+    },
+    {
+      "case": "broad",
+      "expected_count": 800,
+      "latency_ms": 14.650851
+    },
+    {
+      "case": "clear_broad",
+      "expected_count": 1000,
+      "latency_ms": 10.622057
+    },
+    {
+      "case": "narrow",
+      "expected_count": 25,
+      "latency_ms": 10.419991
+    },
+    {
+      "case": "clear_narrow",
+      "expected_count": 1000,
+      "latency_ms": 10.434125
+    }
+  ],
+  "gsk_renderer": "vulkan",
+  "vulkan_drivers": [
+    "libvulkan_intel.so"
+  ]
+}

@@ -13048,6 +13048,2613 @@
         "backend": "wgpu \u00b7 Vulkan",
         "evidence": "Rune wgpu renderer and Vulkan/Intel Vulkan driver recorded in the native Wayland production runs."
       }
+    },
+    "nsh": {
+      "label": "Rust + NSH 0.9.0",
+      "client": "Bollard 0.21.1",
+      "pin": "NSH v0.9.0 \u00b7 Bollard v0.21.1",
+      "url": "https://github.com/longbridge/nsh/releases/tag/v0.9.0",
+      "color": "#f4a8a3",
+      "runs": [
+        {
+          "name": "nsh",
+          "run": 1,
+          "backend": "native Wayland / KDE Plasma",
+          "container_count": 35,
+          "initial_load_ms": 50,
+          "ready_with_data_seconds": 0.20109387800039258,
+          "warmup_seconds": 4,
+          "idle_seconds": 20.062016603000302,
+          "idle_cpu_percent_one_core": 0.0,
+          "idle_rss_median_bytes": 106893312.0,
+          "idle_pss_median_bytes": 50920448.0,
+          "binary_bytes": 10713752,
+          "binary_sha256": "00ac157f151bf9c00db2decc88c03877f2c89089cb32c05db0526bcf0ab7487e",
+          "capture_pixels": [
+            1000,
+            680
+          ],
+          "graphics_libraries": [
+            "/usr/lib/libEGL.so.1.1.0",
+            "/usr/lib/libEGL_mesa.so.0.0.0",
+            "/usr/lib/libGLX.so.0.0.0",
+            "/usr/lib/libGLdispatch.so.0.0.0",
+            "/usr/lib/libgtk-4.so.1.2400.2",
+            "/usr/lib/libvulkan.so.1.4.363",
+            "/usr/lib/libvulkan_intel.so"
+          ],
+          "samples": [
+            {
+              "rss_bytes": 106893312,
+              "pss_bytes": 50920448,
+              "cpu_seconds": 0.2,
+              "processes": 1
+            },
+            {
+              "rss_bytes": 106893312,
+              "pss_bytes": 50920448,
+              "cpu_seconds": 0.2,
+              "processes": 1
+            },
+            {
+              "rss_bytes": 106893312,
+              "pss_bytes": 50920448,
+              "cpu_seconds": 0.2,
+              "processes": 1
+            },
+            {
+              "rss_bytes": 106893312,
+              "pss_bytes": 50920448,
+              "cpu_seconds": 0.2,
+              "processes": 1
+            },
+            {
+              "rss_bytes": 106893312,
+              "pss_bytes": 50920448,
+              "cpu_seconds": 0.2,
+              "processes": 1
+            },
+            {
+              "rss_bytes": 106893312,
+              "pss_bytes": 50920448,
+              "cpu_seconds": 0.2,
+              "processes": 1
+            },
+            {
+              "rss_bytes": 106893312,
+              "pss_bytes": 50920448,
+              "cpu_seconds": 0.2,
+              "processes": 1
+            },
+            {
+              "rss_bytes": 106893312,
+              "pss_bytes": 50920448,
+              "cpu_seconds": 0.2,
+              "processes": 1
+            },
+            {
+              "rss_bytes": 106893312,
+              "pss_bytes": 50920448,
+              "cpu_seconds": 0.2,
+              "processes": 1
+            },
+            {
+              "rss_bytes": 106893312,
+              "pss_bytes": 50920448,
+              "cpu_seconds": 0.2,
+              "processes": 1
+            },
+            {
+              "rss_bytes": 106893312,
+              "pss_bytes": 50920448,
+              "cpu_seconds": 0.2,
+              "processes": 1
+            },
+            {
+              "rss_bytes": 106893312,
+              "pss_bytes": 50920448,
+              "cpu_seconds": 0.2,
+              "processes": 1
+            },
+            {
+              "rss_bytes": 106893312,
+              "pss_bytes": 50920448,
+              "cpu_seconds": 0.2,
+              "processes": 1
+            },
+            {
+              "rss_bytes": 106893312,
+              "pss_bytes": 50920448,
+              "cpu_seconds": 0.2,
+              "processes": 1
+            },
+            {
+              "rss_bytes": 106893312,
+              "pss_bytes": 50920448,
+              "cpu_seconds": 0.2,
+              "processes": 1
+            },
+            {
+              "rss_bytes": 106893312,
+              "pss_bytes": 50920448,
+              "cpu_seconds": 0.2,
+              "processes": 1
+            },
+            {
+              "rss_bytes": 106893312,
+              "pss_bytes": 50920448,
+              "cpu_seconds": 0.2,
+              "processes": 1
+            },
+            {
+              "rss_bytes": 106893312,
+              "pss_bytes": 50920448,
+              "cpu_seconds": 0.2,
+              "processes": 1
+            },
+            {
+              "rss_bytes": 106893312,
+              "pss_bytes": 50920448,
+              "cpu_seconds": 0.2,
+              "processes": 1
+            },
+            {
+              "rss_bytes": 106893312,
+              "pss_bytes": 50920448,
+              "cpu_seconds": 0.2,
+              "processes": 1
+            },
+            {
+              "rss_bytes": 106893312,
+              "pss_bytes": 50920448,
+              "cpu_seconds": 0.2,
+              "processes": 1
+            },
+            {
+              "rss_bytes": 106893312,
+              "pss_bytes": 50920448,
+              "cpu_seconds": 0.2,
+              "processes": 1
+            },
+            {
+              "rss_bytes": 106893312,
+              "pss_bytes": 50920448,
+              "cpu_seconds": 0.2,
+              "processes": 1
+            },
+            {
+              "rss_bytes": 106893312,
+              "pss_bytes": 50920448,
+              "cpu_seconds": 0.2,
+              "processes": 1
+            },
+            {
+              "rss_bytes": 106868736,
+              "pss_bytes": 50895872,
+              "cpu_seconds": 0.2,
+              "processes": 1
+            },
+            {
+              "rss_bytes": 106868736,
+              "pss_bytes": 50895872,
+              "cpu_seconds": 0.2,
+              "processes": 1
+            },
+            {
+              "rss_bytes": 106868736,
+              "pss_bytes": 50895872,
+              "cpu_seconds": 0.2,
+              "processes": 1
+            },
+            {
+              "rss_bytes": 106868736,
+              "pss_bytes": 50895872,
+              "cpu_seconds": 0.2,
+              "processes": 1
+            },
+            {
+              "rss_bytes": 106868736,
+              "pss_bytes": 50895872,
+              "cpu_seconds": 0.2,
+              "processes": 1
+            },
+            {
+              "rss_bytes": 106868736,
+              "pss_bytes": 50895872,
+              "cpu_seconds": 0.2,
+              "processes": 1
+            },
+            {
+              "rss_bytes": 106868736,
+              "pss_bytes": 50895872,
+              "cpu_seconds": 0.2,
+              "processes": 1
+            },
+            {
+              "rss_bytes": 106868736,
+              "pss_bytes": 50895872,
+              "cpu_seconds": 0.2,
+              "processes": 1
+            },
+            {
+              "rss_bytes": 106868736,
+              "pss_bytes": 50895872,
+              "cpu_seconds": 0.2,
+              "processes": 1
+            },
+            {
+              "rss_bytes": 106868736,
+              "pss_bytes": 50895872,
+              "cpu_seconds": 0.2,
+              "processes": 1
+            },
+            {
+              "rss_bytes": 106868736,
+              "pss_bytes": 50892800,
+              "cpu_seconds": 0.2,
+              "processes": 1
+            },
+            {
+              "rss_bytes": 106868736,
+              "pss_bytes": 50892800,
+              "cpu_seconds": 0.2,
+              "processes": 1
+            },
+            {
+              "rss_bytes": 106868736,
+              "pss_bytes": 50891776,
+              "cpu_seconds": 0.2,
+              "processes": 1
+            },
+            {
+              "rss_bytes": 106868736,
+              "pss_bytes": 50895872,
+              "cpu_seconds": 0.2,
+              "processes": 1
+            },
+            {
+              "rss_bytes": 106868736,
+              "pss_bytes": 50895872,
+              "cpu_seconds": 0.2,
+              "processes": 1
+            },
+            {
+              "rss_bytes": 106868736,
+              "pss_bytes": 50892800,
+              "cpu_seconds": 0.2,
+              "processes": 1
+            }
+          ],
+          "matches_initial_inventory": true,
+          "reference_ids_sha256": "98fede3e894fc7f2026c01c409a7819e6a9bb5f6dc7ae13d4d2148aeb2c79b3e",
+          "gsk_renderer": "vulkan"
+        },
+        {
+          "name": "nsh",
+          "run": 2,
+          "backend": "native Wayland / KDE Plasma",
+          "container_count": 35,
+          "initial_load_ms": 8,
+          "ready_with_data_seconds": 0.20113876100003836,
+          "warmup_seconds": 4,
+          "idle_seconds": 20.059410346000732,
+          "idle_cpu_percent_one_core": 0.0,
+          "idle_rss_median_bytes": 107008000.0,
+          "idle_pss_median_bytes": 51047424.0,
+          "binary_bytes": 10713752,
+          "binary_sha256": "00ac157f151bf9c00db2decc88c03877f2c89089cb32c05db0526bcf0ab7487e",
+          "capture_pixels": [
+            1000,
+            680
+          ],
+          "graphics_libraries": [
+            "/usr/lib/libEGL.so.1.1.0",
+            "/usr/lib/libEGL_mesa.so.0.0.0",
+            "/usr/lib/libGLX.so.0.0.0",
+            "/usr/lib/libGLdispatch.so.0.0.0",
+            "/usr/lib/libgtk-4.so.1.2400.2",
+            "/usr/lib/libvulkan.so.1.4.363",
+            "/usr/lib/libvulkan_intel.so"
+          ],
+          "samples": [
+            {
+              "rss_bytes": 107008000,
+              "pss_bytes": 51047424,
+              "cpu_seconds": 0.22,
+              "processes": 1
+            },
+            {
+              "rss_bytes": 107008000,
+              "pss_bytes": 51047424,
+              "cpu_seconds": 0.22,
+              "processes": 1
+            },
+            {
+              "rss_bytes": 107008000,
+              "pss_bytes": 51046400,
+              "cpu_seconds": 0.22,
+              "processes": 1
+            },
+            {
+              "rss_bytes": 107008000,
+              "pss_bytes": 51047424,
+              "cpu_seconds": 0.22,
+              "processes": 1
+            },
+            {
+              "rss_bytes": 107008000,
+              "pss_bytes": 51047424,
+              "cpu_seconds": 0.22,
+              "processes": 1
+            },
+            {
+              "rss_bytes": 107008000,
+              "pss_bytes": 51047424,
+              "cpu_seconds": 0.22,
+              "processes": 1
+            },
+            {
+              "rss_bytes": 107008000,
+              "pss_bytes": 51047424,
+              "cpu_seconds": 0.22,
+              "processes": 1
+            },
+            {
+              "rss_bytes": 107008000,
+              "pss_bytes": 51047424,
+              "cpu_seconds": 0.22,
+              "processes": 1
+            },
+            {
+              "rss_bytes": 107008000,
+              "pss_bytes": 51047424,
+              "cpu_seconds": 0.22,
+              "processes": 1
+            },
+            {
+              "rss_bytes": 107008000,
+              "pss_bytes": 51047424,
+              "cpu_seconds": 0.22,
+              "processes": 1
+            },
+            {
+              "rss_bytes": 107008000,
+              "pss_bytes": 51047424,
+              "cpu_seconds": 0.22,
+              "processes": 1
+            },
+            {
+              "rss_bytes": 107008000,
+              "pss_bytes": 51047424,
+              "cpu_seconds": 0.22,
+              "processes": 1
+            },
+            {
+              "rss_bytes": 107008000,
+              "pss_bytes": 51047424,
+              "cpu_seconds": 0.22,
+              "processes": 1
+            },
+            {
+              "rss_bytes": 107008000,
+              "pss_bytes": 51047424,
+              "cpu_seconds": 0.22,
+              "processes": 1
+            },
+            {
+              "rss_bytes": 107008000,
+              "pss_bytes": 51047424,
+              "cpu_seconds": 0.22,
+              "processes": 1
+            },
+            {
+              "rss_bytes": 107008000,
+              "pss_bytes": 51047424,
+              "cpu_seconds": 0.22,
+              "processes": 1
+            },
+            {
+              "rss_bytes": 107008000,
+              "pss_bytes": 51047424,
+              "cpu_seconds": 0.22,
+              "processes": 1
+            },
+            {
+              "rss_bytes": 107008000,
+              "pss_bytes": 51047424,
+              "cpu_seconds": 0.22,
+              "processes": 1
+            },
+            {
+              "rss_bytes": 107008000,
+              "pss_bytes": 51047424,
+              "cpu_seconds": 0.22,
+              "processes": 1
+            },
+            {
+              "rss_bytes": 107008000,
+              "pss_bytes": 51047424,
+              "cpu_seconds": 0.22,
+              "processes": 1
+            },
+            {
+              "rss_bytes": 107008000,
+              "pss_bytes": 51047424,
+              "cpu_seconds": 0.22,
+              "processes": 1
+            },
+            {
+              "rss_bytes": 107008000,
+              "pss_bytes": 51047424,
+              "cpu_seconds": 0.22,
+              "processes": 1
+            },
+            {
+              "rss_bytes": 107008000,
+              "pss_bytes": 51047424,
+              "cpu_seconds": 0.22,
+              "processes": 1
+            },
+            {
+              "rss_bytes": 107008000,
+              "pss_bytes": 51047424,
+              "cpu_seconds": 0.22,
+              "processes": 1
+            },
+            {
+              "rss_bytes": 107012096,
+              "pss_bytes": 51051520,
+              "cpu_seconds": 0.22,
+              "processes": 1
+            },
+            {
+              "rss_bytes": 107012096,
+              "pss_bytes": 51051520,
+              "cpu_seconds": 0.22,
+              "processes": 1
+            },
+            {
+              "rss_bytes": 107012096,
+              "pss_bytes": 51051520,
+              "cpu_seconds": 0.22,
+              "processes": 1
+            },
+            {
+              "rss_bytes": 107012096,
+              "pss_bytes": 51051520,
+              "cpu_seconds": 0.22,
+              "processes": 1
+            },
+            {
+              "rss_bytes": 107012096,
+              "pss_bytes": 51051520,
+              "cpu_seconds": 0.22,
+              "processes": 1
+            },
+            {
+              "rss_bytes": 107012096,
+              "pss_bytes": 51051520,
+              "cpu_seconds": 0.22,
+              "processes": 1
+            },
+            {
+              "rss_bytes": 107012096,
+              "pss_bytes": 51051520,
+              "cpu_seconds": 0.22,
+              "processes": 1
+            },
+            {
+              "rss_bytes": 107012096,
+              "pss_bytes": 51051520,
+              "cpu_seconds": 0.22,
+              "processes": 1
+            },
+            {
+              "rss_bytes": 107012096,
+              "pss_bytes": 51051520,
+              "cpu_seconds": 0.22,
+              "processes": 1
+            },
+            {
+              "rss_bytes": 107012096,
+              "pss_bytes": 51051520,
+              "cpu_seconds": 0.22,
+              "processes": 1
+            },
+            {
+              "rss_bytes": 107012096,
+              "pss_bytes": 51051520,
+              "cpu_seconds": 0.22,
+              "processes": 1
+            },
+            {
+              "rss_bytes": 107012096,
+              "pss_bytes": 51051520,
+              "cpu_seconds": 0.22,
+              "processes": 1
+            },
+            {
+              "rss_bytes": 107012096,
+              "pss_bytes": 51051520,
+              "cpu_seconds": 0.22,
+              "processes": 1
+            },
+            {
+              "rss_bytes": 107012096,
+              "pss_bytes": 51051520,
+              "cpu_seconds": 0.22,
+              "processes": 1
+            },
+            {
+              "rss_bytes": 107012096,
+              "pss_bytes": 51051520,
+              "cpu_seconds": 0.22,
+              "processes": 1
+            },
+            {
+              "rss_bytes": 107012096,
+              "pss_bytes": 51051520,
+              "cpu_seconds": 0.22,
+              "processes": 1
+            }
+          ],
+          "matches_initial_inventory": true,
+          "reference_ids_sha256": "98fede3e894fc7f2026c01c409a7819e6a9bb5f6dc7ae13d4d2148aeb2c79b3e",
+          "gsk_renderer": "vulkan"
+        },
+        {
+          "name": "nsh",
+          "run": 3,
+          "backend": "native Wayland / KDE Plasma",
+          "container_count": 35,
+          "initial_load_ms": 8,
+          "ready_with_data_seconds": 0.20114760500018747,
+          "warmup_seconds": 4,
+          "idle_seconds": 20.06014156999936,
+          "idle_cpu_percent_one_core": 0.0,
+          "idle_rss_median_bytes": 106913792.0,
+          "idle_pss_median_bytes": 51003392.0,
+          "binary_bytes": 10713752,
+          "binary_sha256": "00ac157f151bf9c00db2decc88c03877f2c89089cb32c05db0526bcf0ab7487e",
+          "capture_pixels": [
+            1000,
+            680
+          ],
+          "graphics_libraries": [
+            "/usr/lib/libEGL.so.1.1.0",
+            "/usr/lib/libEGL_mesa.so.0.0.0",
+            "/usr/lib/libGLX.so.0.0.0",
+            "/usr/lib/libGLdispatch.so.0.0.0",
+            "/usr/lib/libgtk-4.so.1.2400.2",
+            "/usr/lib/libvulkan.so.1.4.363",
+            "/usr/lib/libvulkan_intel.so"
+          ],
+          "samples": [
+            {
+              "rss_bytes": 106913792,
+              "pss_bytes": 51003392,
+              "cpu_seconds": 0.2,
+              "processes": 1
+            },
+            {
+              "rss_bytes": 106913792,
+              "pss_bytes": 51003392,
+              "cpu_seconds": 0.2,
+              "processes": 1
+            },
+            {
+              "rss_bytes": 106913792,
+              "pss_bytes": 51003392,
+              "cpu_seconds": 0.2,
+              "processes": 1
+            },
+            {
+              "rss_bytes": 106913792,
+              "pss_bytes": 51003392,
+              "cpu_seconds": 0.2,
+              "processes": 1
+            },
+            {
+              "rss_bytes": 106913792,
+              "pss_bytes": 51003392,
+              "cpu_seconds": 0.2,
+              "processes": 1
+            },
+            {
+              "rss_bytes": 106913792,
+              "pss_bytes": 51003392,
+              "cpu_seconds": 0.2,
+              "processes": 1
+            },
+            {
+              "rss_bytes": 106913792,
+              "pss_bytes": 51003392,
+              "cpu_seconds": 0.2,
+              "processes": 1
+            },
+            {
+              "rss_bytes": 106913792,
+              "pss_bytes": 51003392,
+              "cpu_seconds": 0.2,
+              "processes": 1
+            },
+            {
+              "rss_bytes": 106913792,
+              "pss_bytes": 51003392,
+              "cpu_seconds": 0.2,
+              "processes": 1
+            },
+            {
+              "rss_bytes": 106913792,
+              "pss_bytes": 51003392,
+              "cpu_seconds": 0.2,
+              "processes": 1
+            },
+            {
+              "rss_bytes": 106913792,
+              "pss_bytes": 51003392,
+              "cpu_seconds": 0.2,
+              "processes": 1
+            },
+            {
+              "rss_bytes": 106913792,
+              "pss_bytes": 51003392,
+              "cpu_seconds": 0.2,
+              "processes": 1
+            },
+            {
+              "rss_bytes": 106913792,
+              "pss_bytes": 51003392,
+              "cpu_seconds": 0.2,
+              "processes": 1
+            },
+            {
+              "rss_bytes": 106913792,
+              "pss_bytes": 51003392,
+              "cpu_seconds": 0.2,
+              "processes": 1
+            },
+            {
+              "rss_bytes": 106913792,
+              "pss_bytes": 51003392,
+              "cpu_seconds": 0.2,
+              "processes": 1
+            },
+            {
+              "rss_bytes": 106913792,
+              "pss_bytes": 51003392,
+              "cpu_seconds": 0.2,
+              "processes": 1
+            },
+            {
+              "rss_bytes": 106913792,
+              "pss_bytes": 51003392,
+              "cpu_seconds": 0.2,
+              "processes": 1
+            },
+            {
+              "rss_bytes": 106913792,
+              "pss_bytes": 51003392,
+              "cpu_seconds": 0.2,
+              "processes": 1
+            },
+            {
+              "rss_bytes": 106913792,
+              "pss_bytes": 51003392,
+              "cpu_seconds": 0.2,
+              "processes": 1
+            },
+            {
+              "rss_bytes": 106913792,
+              "pss_bytes": 51003392,
+              "cpu_seconds": 0.2,
+              "processes": 1
+            },
+            {
+              "rss_bytes": 106913792,
+              "pss_bytes": 51003392,
+              "cpu_seconds": 0.2,
+              "processes": 1
+            },
+            {
+              "rss_bytes": 106913792,
+              "pss_bytes": 51003392,
+              "cpu_seconds": 0.2,
+              "processes": 1
+            },
+            {
+              "rss_bytes": 106913792,
+              "pss_bytes": 51003392,
+              "cpu_seconds": 0.2,
+              "processes": 1
+            },
+            {
+              "rss_bytes": 106913792,
+              "pss_bytes": 51003392,
+              "cpu_seconds": 0.2,
+              "processes": 1
+            },
+            {
+              "rss_bytes": 106913792,
+              "pss_bytes": 51003392,
+              "cpu_seconds": 0.2,
+              "processes": 1
+            },
+            {
+              "rss_bytes": 106913792,
+              "pss_bytes": 51003392,
+              "cpu_seconds": 0.2,
+              "processes": 1
+            },
+            {
+              "rss_bytes": 106913792,
+              "pss_bytes": 51003392,
+              "cpu_seconds": 0.2,
+              "processes": 1
+            },
+            {
+              "rss_bytes": 106913792,
+              "pss_bytes": 51003392,
+              "cpu_seconds": 0.2,
+              "processes": 1
+            },
+            {
+              "rss_bytes": 106913792,
+              "pss_bytes": 51003392,
+              "cpu_seconds": 0.2,
+              "processes": 1
+            },
+            {
+              "rss_bytes": 106913792,
+              "pss_bytes": 51003392,
+              "cpu_seconds": 0.2,
+              "processes": 1
+            },
+            {
+              "rss_bytes": 106913792,
+              "pss_bytes": 51002368,
+              "cpu_seconds": 0.2,
+              "processes": 1
+            },
+            {
+              "rss_bytes": 106913792,
+              "pss_bytes": 51003392,
+              "cpu_seconds": 0.2,
+              "processes": 1
+            },
+            {
+              "rss_bytes": 106913792,
+              "pss_bytes": 50994176,
+              "cpu_seconds": 0.2,
+              "processes": 1
+            },
+            {
+              "rss_bytes": 106913792,
+              "pss_bytes": 50994176,
+              "cpu_seconds": 0.2,
+              "processes": 1
+            },
+            {
+              "rss_bytes": 106913792,
+              "pss_bytes": 50994176,
+              "cpu_seconds": 0.2,
+              "processes": 1
+            },
+            {
+              "rss_bytes": 106913792,
+              "pss_bytes": 50983936,
+              "cpu_seconds": 0.2,
+              "processes": 1
+            },
+            {
+              "rss_bytes": 106913792,
+              "pss_bytes": 50983936,
+              "cpu_seconds": 0.2,
+              "processes": 1
+            },
+            {
+              "rss_bytes": 106913792,
+              "pss_bytes": 51003392,
+              "cpu_seconds": 0.2,
+              "processes": 1
+            },
+            {
+              "rss_bytes": 106913792,
+              "pss_bytes": 50985984,
+              "cpu_seconds": 0.2,
+              "processes": 1
+            },
+            {
+              "rss_bytes": 106913792,
+              "pss_bytes": 50985984,
+              "cpu_seconds": 0.2,
+              "processes": 1
+            }
+          ],
+          "matches_initial_inventory": true,
+          "reference_ids_sha256": "98fede3e894fc7f2026c01c409a7819e6a9bb5f6dc7ae13d4d2148aeb2c79b3e",
+          "gsk_renderer": "vulkan"
+        }
+      ],
+      "lines": {
+        "code": 256,
+        "physical": 268
+      },
+      "binary_bytes": 10713752,
+      "binary_sha256": "00ac157f151bf9c00db2decc88c03877f2c89089cb32c05db0526bcf0ab7487e",
+      "size_label": "Stripped ELF executable; system GTK excluded",
+      "all_runs_match_reference_ids": true,
+      "historical_snapshot_baseline": null,
+      "screenshot": ".verification/nsh-live-comparison/nsh-gallery-window.png",
+      "measurement_label": "2026-12-10 \u00b7 KDE Wayland \u00b7 3 \u00d7 20 s",
+      "profile": "Rust 1.100.0; opt-level=3, fat LTO, stripped; Rust-only NSH with optional Linux backend features off",
+      "rendering": {
+        "mode": "GPU",
+        "backend": "NSH \u00b7 GTK 4 / GSK Vulkan",
+        "evidence": "GSK_RENDERER=vulkan; Intel Vulkan driver mapped in every native Wayland measurement."
+      },
+      "build_observation": {
+        "elapsed_s": 57.5,
+        "cache": "One successful build with cached dependencies",
+        "rust": "1.100.0",
+        "gtk": "4.24.2",
+        "nsh": "0.9.0",
+        "bollard": "0.21.1"
+      },
+      "native_input_observation": {
+        "name": "nsh",
+        "backend": "native Wayland",
+        "container_count": 35,
+        "ids_sha256": "98fede3e894fc7f2026c01c409a7819e6a9bb5f6dc7ae13d4d2148aeb2c79b3e",
+        "binary_sha256": "00ac157f151bf9c00db2decc88c03877f2c89089cb32c05db0526bcf0ab7487e",
+        "search_case_insensitive": true,
+        "search_clear": true,
+        "no_matches": true,
+        "refresh_observed": true,
+        "successful_loads": 3,
+        "failed_refresh_retains_data": true,
+        "responsive_during_timeout": true,
+        "timeout_seconds": 10.38974711300034,
+        "recovery": true,
+        "input": "KDE Wayland keyboard; AT-SPI focus and text checks; Tab and Space on Refresh"
+      },
+      "idle_rss_median_bytes": {
+        "median": 106913792.0,
+        "min": 106893312.0,
+        "max": 107008000.0
+      },
+      "idle_pss_median_bytes": {
+        "median": 51003392.0,
+        "min": 50920448.0,
+        "max": 51047424.0
+      },
+      "idle_cpu_percent_one_core": {
+        "median": 0.0,
+        "min": 0.0,
+        "max": 0.0
+      },
+      "initial_load_ms": {
+        "median": 8,
+        "min": 8,
+        "max": 50
+      }
+    },
+    "nsh-tsx": {
+      "label": "TSX + NSH 0.9.0",
+      "client": "Bollard 0.21.1",
+      "pin": "NSH v0.9.0 \u00b7 Bollard v0.21.1",
+      "url": "https://github.com/longbridge/nsh/releases/tag/v0.9.0",
+      "color": "#cba5ff",
+      "runs": [
+        {
+          "name": "nsh-tsx",
+          "run": 1,
+          "backend": "native Wayland / KDE Plasma",
+          "container_count": 35,
+          "initial_load_ms": 8,
+          "ready_with_data_seconds": 0.20111608700062789,
+          "warmup_seconds": 4,
+          "idle_seconds": 20.074376553000548,
+          "idle_cpu_percent_one_core": 0.0,
+          "idle_rss_median_bytes": 116051968.0,
+          "idle_pss_median_bytes": 94237184.0,
+          "binary_bytes": 24859600,
+          "binary_sha256": "b63da8c91c4b2adbf82cf05c9307420304401479a9f69bd0d70e524ef67ce97b",
+          "capture_pixels": [
+            1000,
+            680
+          ],
+          "graphics_libraries": [
+            "/usr/lib/libEGL.so.1.1.0",
+            "/usr/lib/libEGL_mesa.so.0.0.0",
+            "/usr/lib/libGLX.so.0.0.0",
+            "/usr/lib/libGLdispatch.so.0.0.0",
+            "/usr/lib/libgtk-4.so.1.2400.2",
+            "/usr/lib/libvulkan.so.1.4.363",
+            "/usr/lib/libvulkan_intel.so"
+          ],
+          "samples": [
+            {
+              "rss_bytes": 116051968,
+              "pss_bytes": 94247936,
+              "cpu_seconds": 0.22,
+              "processes": 1
+            },
+            {
+              "rss_bytes": 116051968,
+              "pss_bytes": 94247936,
+              "cpu_seconds": 0.22,
+              "processes": 1
+            },
+            {
+              "rss_bytes": 116051968,
+              "pss_bytes": 94247936,
+              "cpu_seconds": 0.22,
+              "processes": 1
+            },
+            {
+              "rss_bytes": 116051968,
+              "pss_bytes": 94247936,
+              "cpu_seconds": 0.22,
+              "processes": 1
+            },
+            {
+              "rss_bytes": 116051968,
+              "pss_bytes": 94247936,
+              "cpu_seconds": 0.22,
+              "processes": 1
+            },
+            {
+              "rss_bytes": 116051968,
+              "pss_bytes": 94247936,
+              "cpu_seconds": 0.22,
+              "processes": 1
+            },
+            {
+              "rss_bytes": 116051968,
+              "pss_bytes": 94262272,
+              "cpu_seconds": 0.22,
+              "processes": 1
+            },
+            {
+              "rss_bytes": 116051968,
+              "pss_bytes": 94261248,
+              "cpu_seconds": 0.22,
+              "processes": 1
+            },
+            {
+              "rss_bytes": 116051968,
+              "pss_bytes": 94262272,
+              "cpu_seconds": 0.22,
+              "processes": 1
+            },
+            {
+              "rss_bytes": 116051968,
+              "pss_bytes": 94262272,
+              "cpu_seconds": 0.22,
+              "processes": 1
+            },
+            {
+              "rss_bytes": 116051968,
+              "pss_bytes": 94260224,
+              "cpu_seconds": 0.22,
+              "processes": 1
+            },
+            {
+              "rss_bytes": 116051968,
+              "pss_bytes": 94259200,
+              "cpu_seconds": 0.22,
+              "processes": 1
+            },
+            {
+              "rss_bytes": 116051968,
+              "pss_bytes": 94259200,
+              "cpu_seconds": 0.22,
+              "processes": 1
+            },
+            {
+              "rss_bytes": 116051968,
+              "pss_bytes": 94259200,
+              "cpu_seconds": 0.22,
+              "processes": 1
+            },
+            {
+              "rss_bytes": 116051968,
+              "pss_bytes": 94259200,
+              "cpu_seconds": 0.22,
+              "processes": 1
+            },
+            {
+              "rss_bytes": 116051968,
+              "pss_bytes": 94259200,
+              "cpu_seconds": 0.22,
+              "processes": 1
+            },
+            {
+              "rss_bytes": 116051968,
+              "pss_bytes": 94259200,
+              "cpu_seconds": 0.22,
+              "processes": 1
+            },
+            {
+              "rss_bytes": 116051968,
+              "pss_bytes": 94259200,
+              "cpu_seconds": 0.22,
+              "processes": 1
+            },
+            {
+              "rss_bytes": 116051968,
+              "pss_bytes": 94239744,
+              "cpu_seconds": 0.22,
+              "processes": 1
+            },
+            {
+              "rss_bytes": 116051968,
+              "pss_bytes": 94239744,
+              "cpu_seconds": 0.22,
+              "processes": 1
+            },
+            {
+              "rss_bytes": 116051968,
+              "pss_bytes": 94233600,
+              "cpu_seconds": 0.22,
+              "processes": 1
+            },
+            {
+              "rss_bytes": 116051968,
+              "pss_bytes": 94233600,
+              "cpu_seconds": 0.22,
+              "processes": 1
+            },
+            {
+              "rss_bytes": 116051968,
+              "pss_bytes": 94234624,
+              "cpu_seconds": 0.22,
+              "processes": 1
+            },
+            {
+              "rss_bytes": 116051968,
+              "pss_bytes": 94234624,
+              "cpu_seconds": 0.22,
+              "processes": 1
+            },
+            {
+              "rss_bytes": 116051968,
+              "pss_bytes": 94233600,
+              "cpu_seconds": 0.22,
+              "processes": 1
+            },
+            {
+              "rss_bytes": 116051968,
+              "pss_bytes": 94234624,
+              "cpu_seconds": 0.22,
+              "processes": 1
+            },
+            {
+              "rss_bytes": 116051968,
+              "pss_bytes": 94234624,
+              "cpu_seconds": 0.22,
+              "processes": 1
+            },
+            {
+              "rss_bytes": 116051968,
+              "pss_bytes": 94233600,
+              "cpu_seconds": 0.22,
+              "processes": 1
+            },
+            {
+              "rss_bytes": 116051968,
+              "pss_bytes": 94234624,
+              "cpu_seconds": 0.22,
+              "processes": 1
+            },
+            {
+              "rss_bytes": 116051968,
+              "pss_bytes": 94233600,
+              "cpu_seconds": 0.22,
+              "processes": 1
+            },
+            {
+              "rss_bytes": 116051968,
+              "pss_bytes": 94233600,
+              "cpu_seconds": 0.22,
+              "processes": 1
+            },
+            {
+              "rss_bytes": 116051968,
+              "pss_bytes": 94234624,
+              "cpu_seconds": 0.22,
+              "processes": 1
+            },
+            {
+              "rss_bytes": 116051968,
+              "pss_bytes": 94234624,
+              "cpu_seconds": 0.22,
+              "processes": 1
+            },
+            {
+              "rss_bytes": 116051968,
+              "pss_bytes": 94234624,
+              "cpu_seconds": 0.22,
+              "processes": 1
+            },
+            {
+              "rss_bytes": 116051968,
+              "pss_bytes": 94234624,
+              "cpu_seconds": 0.22,
+              "processes": 1
+            },
+            {
+              "rss_bytes": 116051968,
+              "pss_bytes": 94233600,
+              "cpu_seconds": 0.22,
+              "processes": 1
+            },
+            {
+              "rss_bytes": 116051968,
+              "pss_bytes": 94234624,
+              "cpu_seconds": 0.22,
+              "processes": 1
+            },
+            {
+              "rss_bytes": 116051968,
+              "pss_bytes": 94234624,
+              "cpu_seconds": 0.22,
+              "processes": 1
+            },
+            {
+              "rss_bytes": 116051968,
+              "pss_bytes": 94234624,
+              "cpu_seconds": 0.22,
+              "processes": 1
+            },
+            {
+              "rss_bytes": 116051968,
+              "pss_bytes": 94234624,
+              "cpu_seconds": 0.22,
+              "processes": 1
+            }
+          ],
+          "matches_initial_inventory": true,
+          "reference_ids_sha256": "98fede3e894fc7f2026c01c409a7819e6a9bb5f6dc7ae13d4d2148aeb2c79b3e",
+          "gsk_renderer": "vulkan"
+        },
+        {
+          "name": "nsh-tsx",
+          "run": 2,
+          "backend": "native Wayland / KDE Plasma",
+          "container_count": 35,
+          "initial_load_ms": 7,
+          "ready_with_data_seconds": 0.20141881000017747,
+          "warmup_seconds": 4,
+          "idle_seconds": 20.073697657000594,
+          "idle_cpu_percent_one_core": 0.0,
+          "idle_rss_median_bytes": 116760576.0,
+          "idle_pss_median_bytes": 95002624.0,
+          "binary_bytes": 24859600,
+          "binary_sha256": "b63da8c91c4b2adbf82cf05c9307420304401479a9f69bd0d70e524ef67ce97b",
+          "capture_pixels": [
+            1000,
+            680
+          ],
+          "graphics_libraries": [
+            "/usr/lib/libEGL.so.1.1.0",
+            "/usr/lib/libEGL_mesa.so.0.0.0",
+            "/usr/lib/libGLX.so.0.0.0",
+            "/usr/lib/libGLdispatch.so.0.0.0",
+            "/usr/lib/libgtk-4.so.1.2400.2",
+            "/usr/lib/libvulkan.so.1.4.363",
+            "/usr/lib/libvulkan_intel.so"
+          ],
+          "samples": [
+            {
+              "rss_bytes": 116760576,
+              "pss_bytes": 95002624,
+              "cpu_seconds": 0.22,
+              "processes": 1
+            },
+            {
+              "rss_bytes": 116760576,
+              "pss_bytes": 95002624,
+              "cpu_seconds": 0.22,
+              "processes": 1
+            },
+            {
+              "rss_bytes": 116760576,
+              "pss_bytes": 95002624,
+              "cpu_seconds": 0.22,
+              "processes": 1
+            },
+            {
+              "rss_bytes": 116760576,
+              "pss_bytes": 95002624,
+              "cpu_seconds": 0.22,
+              "processes": 1
+            },
+            {
+              "rss_bytes": 116760576,
+              "pss_bytes": 95002624,
+              "cpu_seconds": 0.22,
+              "processes": 1
+            },
+            {
+              "rss_bytes": 116760576,
+              "pss_bytes": 95002624,
+              "cpu_seconds": 0.22,
+              "processes": 1
+            },
+            {
+              "rss_bytes": 116760576,
+              "pss_bytes": 95002624,
+              "cpu_seconds": 0.22,
+              "processes": 1
+            },
+            {
+              "rss_bytes": 116760576,
+              "pss_bytes": 95002624,
+              "cpu_seconds": 0.22,
+              "processes": 1
+            },
+            {
+              "rss_bytes": 116760576,
+              "pss_bytes": 95002624,
+              "cpu_seconds": 0.22,
+              "processes": 1
+            },
+            {
+              "rss_bytes": 116760576,
+              "pss_bytes": 95002624,
+              "cpu_seconds": 0.22,
+              "processes": 1
+            },
+            {
+              "rss_bytes": 116760576,
+              "pss_bytes": 95002624,
+              "cpu_seconds": 0.22,
+              "processes": 1
+            },
+            {
+              "rss_bytes": 116760576,
+              "pss_bytes": 95002624,
+              "cpu_seconds": 0.22,
+              "processes": 1
+            },
+            {
+              "rss_bytes": 116760576,
+              "pss_bytes": 95002624,
+              "cpu_seconds": 0.22,
+              "processes": 1
+            },
+            {
+              "rss_bytes": 116760576,
+              "pss_bytes": 95002624,
+              "cpu_seconds": 0.22,
+              "processes": 1
+            },
+            {
+              "rss_bytes": 116760576,
+              "pss_bytes": 95002624,
+              "cpu_seconds": 0.22,
+              "processes": 1
+            },
+            {
+              "rss_bytes": 116760576,
+              "pss_bytes": 95002624,
+              "cpu_seconds": 0.22,
+              "processes": 1
+            },
+            {
+              "rss_bytes": 116760576,
+              "pss_bytes": 95002624,
+              "cpu_seconds": 0.22,
+              "processes": 1
+            },
+            {
+              "rss_bytes": 116760576,
+              "pss_bytes": 95002624,
+              "cpu_seconds": 0.22,
+              "processes": 1
+            },
+            {
+              "rss_bytes": 116760576,
+              "pss_bytes": 95002624,
+              "cpu_seconds": 0.22,
+              "processes": 1
+            },
+            {
+              "rss_bytes": 116760576,
+              "pss_bytes": 95002624,
+              "cpu_seconds": 0.22,
+              "processes": 1
+            },
+            {
+              "rss_bytes": 116760576,
+              "pss_bytes": 95002624,
+              "cpu_seconds": 0.22,
+              "processes": 1
+            },
+            {
+              "rss_bytes": 116760576,
+              "pss_bytes": 95002624,
+              "cpu_seconds": 0.22,
+              "processes": 1
+            },
+            {
+              "rss_bytes": 116760576,
+              "pss_bytes": 95002624,
+              "cpu_seconds": 0.22,
+              "processes": 1
+            },
+            {
+              "rss_bytes": 116760576,
+              "pss_bytes": 95002624,
+              "cpu_seconds": 0.22,
+              "processes": 1
+            },
+            {
+              "rss_bytes": 116760576,
+              "pss_bytes": 95002624,
+              "cpu_seconds": 0.22,
+              "processes": 1
+            },
+            {
+              "rss_bytes": 116760576,
+              "pss_bytes": 95002624,
+              "cpu_seconds": 0.22,
+              "processes": 1
+            },
+            {
+              "rss_bytes": 116760576,
+              "pss_bytes": 95002624,
+              "cpu_seconds": 0.22,
+              "processes": 1
+            },
+            {
+              "rss_bytes": 116760576,
+              "pss_bytes": 95002624,
+              "cpu_seconds": 0.22,
+              "processes": 1
+            },
+            {
+              "rss_bytes": 116760576,
+              "pss_bytes": 95002624,
+              "cpu_seconds": 0.22,
+              "processes": 1
+            },
+            {
+              "rss_bytes": 116760576,
+              "pss_bytes": 95002624,
+              "cpu_seconds": 0.22,
+              "processes": 1
+            },
+            {
+              "rss_bytes": 116760576,
+              "pss_bytes": 95002624,
+              "cpu_seconds": 0.22,
+              "processes": 1
+            },
+            {
+              "rss_bytes": 116760576,
+              "pss_bytes": 95002624,
+              "cpu_seconds": 0.22,
+              "processes": 1
+            },
+            {
+              "rss_bytes": 116760576,
+              "pss_bytes": 95002624,
+              "cpu_seconds": 0.22,
+              "processes": 1
+            },
+            {
+              "rss_bytes": 116760576,
+              "pss_bytes": 95002624,
+              "cpu_seconds": 0.22,
+              "processes": 1
+            },
+            {
+              "rss_bytes": 116760576,
+              "pss_bytes": 95002624,
+              "cpu_seconds": 0.22,
+              "processes": 1
+            },
+            {
+              "rss_bytes": 116760576,
+              "pss_bytes": 95002624,
+              "cpu_seconds": 0.22,
+              "processes": 1
+            },
+            {
+              "rss_bytes": 116760576,
+              "pss_bytes": 95002624,
+              "cpu_seconds": 0.22,
+              "processes": 1
+            },
+            {
+              "rss_bytes": 116760576,
+              "pss_bytes": 95002624,
+              "cpu_seconds": 0.22,
+              "processes": 1
+            },
+            {
+              "rss_bytes": 116760576,
+              "pss_bytes": 95002624,
+              "cpu_seconds": 0.22,
+              "processes": 1
+            },
+            {
+              "rss_bytes": 116760576,
+              "pss_bytes": 95002624,
+              "cpu_seconds": 0.22,
+              "processes": 1
+            }
+          ],
+          "matches_initial_inventory": true,
+          "reference_ids_sha256": "98fede3e894fc7f2026c01c409a7819e6a9bb5f6dc7ae13d4d2148aeb2c79b3e",
+          "gsk_renderer": "vulkan"
+        },
+        {
+          "name": "nsh-tsx",
+          "run": 3,
+          "backend": "native Wayland / KDE Plasma",
+          "container_count": 35,
+          "initial_load_ms": 7,
+          "ready_with_data_seconds": 0.20123149100072624,
+          "warmup_seconds": 4,
+          "idle_seconds": 20.071607064999625,
+          "idle_cpu_percent_one_core": 0.0,
+          "idle_rss_median_bytes": 116436992.0,
+          "idle_pss_median_bytes": 94529536.0,
+          "binary_bytes": 24859600,
+          "binary_sha256": "b63da8c91c4b2adbf82cf05c9307420304401479a9f69bd0d70e524ef67ce97b",
+          "capture_pixels": [
+            1000,
+            680
+          ],
+          "graphics_libraries": [
+            "/usr/lib/libEGL.so.1.1.0",
+            "/usr/lib/libEGL_mesa.so.0.0.0",
+            "/usr/lib/libGLX.so.0.0.0",
+            "/usr/lib/libGLdispatch.so.0.0.0",
+            "/usr/lib/libgtk-4.so.1.2400.2",
+            "/usr/lib/libvulkan.so.1.4.363",
+            "/usr/lib/libvulkan_intel.so"
+          ],
+          "samples": [
+            {
+              "rss_bytes": 116436992,
+              "pss_bytes": 94529536,
+              "cpu_seconds": 0.23,
+              "processes": 1
+            },
+            {
+              "rss_bytes": 116436992,
+              "pss_bytes": 94524416,
+              "cpu_seconds": 0.23,
+              "processes": 1
+            },
+            {
+              "rss_bytes": 116436992,
+              "pss_bytes": 94524416,
+              "cpu_seconds": 0.23,
+              "processes": 1
+            },
+            {
+              "rss_bytes": 116436992,
+              "pss_bytes": 94524416,
+              "cpu_seconds": 0.23,
+              "processes": 1
+            },
+            {
+              "rss_bytes": 116436992,
+              "pss_bytes": 94524416,
+              "cpu_seconds": 0.23,
+              "processes": 1
+            },
+            {
+              "rss_bytes": 116436992,
+              "pss_bytes": 94529536,
+              "cpu_seconds": 0.23,
+              "processes": 1
+            },
+            {
+              "rss_bytes": 116436992,
+              "pss_bytes": 94529536,
+              "cpu_seconds": 0.23,
+              "processes": 1
+            },
+            {
+              "rss_bytes": 116436992,
+              "pss_bytes": 94529536,
+              "cpu_seconds": 0.23,
+              "processes": 1
+            },
+            {
+              "rss_bytes": 116436992,
+              "pss_bytes": 94529536,
+              "cpu_seconds": 0.23,
+              "processes": 1
+            },
+            {
+              "rss_bytes": 116436992,
+              "pss_bytes": 94529536,
+              "cpu_seconds": 0.23,
+              "processes": 1
+            },
+            {
+              "rss_bytes": 116436992,
+              "pss_bytes": 94529536,
+              "cpu_seconds": 0.23,
+              "processes": 1
+            },
+            {
+              "rss_bytes": 116436992,
+              "pss_bytes": 94529536,
+              "cpu_seconds": 0.23,
+              "processes": 1
+            },
+            {
+              "rss_bytes": 116436992,
+              "pss_bytes": 94510080,
+              "cpu_seconds": 0.23,
+              "processes": 1
+            },
+            {
+              "rss_bytes": 116436992,
+              "pss_bytes": 94510080,
+              "cpu_seconds": 0.23,
+              "processes": 1
+            },
+            {
+              "rss_bytes": 116436992,
+              "pss_bytes": 94510080,
+              "cpu_seconds": 0.23,
+              "processes": 1
+            },
+            {
+              "rss_bytes": 116436992,
+              "pss_bytes": 94510080,
+              "cpu_seconds": 0.23,
+              "processes": 1
+            },
+            {
+              "rss_bytes": 116436992,
+              "pss_bytes": 94510080,
+              "cpu_seconds": 0.23,
+              "processes": 1
+            },
+            {
+              "rss_bytes": 116436992,
+              "pss_bytes": 94510080,
+              "cpu_seconds": 0.23,
+              "processes": 1
+            },
+            {
+              "rss_bytes": 116436992,
+              "pss_bytes": 94529536,
+              "cpu_seconds": 0.23,
+              "processes": 1
+            },
+            {
+              "rss_bytes": 116436992,
+              "pss_bytes": 94529536,
+              "cpu_seconds": 0.23,
+              "processes": 1
+            },
+            {
+              "rss_bytes": 116436992,
+              "pss_bytes": 94529536,
+              "cpu_seconds": 0.23,
+              "processes": 1
+            },
+            {
+              "rss_bytes": 116436992,
+              "pss_bytes": 94529536,
+              "cpu_seconds": 0.23,
+              "processes": 1
+            },
+            {
+              "rss_bytes": 116436992,
+              "pss_bytes": 94529536,
+              "cpu_seconds": 0.23,
+              "processes": 1
+            },
+            {
+              "rss_bytes": 116436992,
+              "pss_bytes": 94529536,
+              "cpu_seconds": 0.23,
+              "processes": 1
+            },
+            {
+              "rss_bytes": 116436992,
+              "pss_bytes": 94529536,
+              "cpu_seconds": 0.23,
+              "processes": 1
+            },
+            {
+              "rss_bytes": 116436992,
+              "pss_bytes": 94529536,
+              "cpu_seconds": 0.23,
+              "processes": 1
+            },
+            {
+              "rss_bytes": 116436992,
+              "pss_bytes": 94529536,
+              "cpu_seconds": 0.23,
+              "processes": 1
+            },
+            {
+              "rss_bytes": 116436992,
+              "pss_bytes": 94529536,
+              "cpu_seconds": 0.23,
+              "processes": 1
+            },
+            {
+              "rss_bytes": 116436992,
+              "pss_bytes": 94529536,
+              "cpu_seconds": 0.23,
+              "processes": 1
+            },
+            {
+              "rss_bytes": 116436992,
+              "pss_bytes": 94529536,
+              "cpu_seconds": 0.23,
+              "processes": 1
+            },
+            {
+              "rss_bytes": 116436992,
+              "pss_bytes": 94529536,
+              "cpu_seconds": 0.23,
+              "processes": 1
+            },
+            {
+              "rss_bytes": 116436992,
+              "pss_bytes": 94529536,
+              "cpu_seconds": 0.23,
+              "processes": 1
+            },
+            {
+              "rss_bytes": 116436992,
+              "pss_bytes": 94529536,
+              "cpu_seconds": 0.23,
+              "processes": 1
+            },
+            {
+              "rss_bytes": 116436992,
+              "pss_bytes": 94529536,
+              "cpu_seconds": 0.23,
+              "processes": 1
+            },
+            {
+              "rss_bytes": 116436992,
+              "pss_bytes": 94529536,
+              "cpu_seconds": 0.23,
+              "processes": 1
+            },
+            {
+              "rss_bytes": 116436992,
+              "pss_bytes": 94525440,
+              "cpu_seconds": 0.23,
+              "processes": 1
+            },
+            {
+              "rss_bytes": 116436992,
+              "pss_bytes": 94525440,
+              "cpu_seconds": 0.23,
+              "processes": 1
+            },
+            {
+              "rss_bytes": 116436992,
+              "pss_bytes": 94529536,
+              "cpu_seconds": 0.23,
+              "processes": 1
+            },
+            {
+              "rss_bytes": 116436992,
+              "pss_bytes": 94529536,
+              "cpu_seconds": 0.23,
+              "processes": 1
+            },
+            {
+              "rss_bytes": 116436992,
+              "pss_bytes": 94529536,
+              "cpu_seconds": 0.23,
+              "processes": 1
+            }
+          ],
+          "matches_initial_inventory": true,
+          "reference_ids_sha256": "98fede3e894fc7f2026c01c409a7819e6a9bb5f6dc7ae13d4d2148aeb2c79b3e",
+          "gsk_renderer": "vulkan"
+        }
+      ],
+      "lines": {
+        "code": 224,
+        "physical": 244
+      },
+      "binary_bytes": 24859600,
+      "binary_sha256": "b63da8c91c4b2adbf82cf05c9307420304401479a9f69bd0d70e524ef67ce97b",
+      "size_label": "Stripped ELF incl. embedded JS and QuickJS; system GTK excluded",
+      "all_runs_match_reference_ids": true,
+      "historical_snapshot_baseline": null,
+      "screenshot": ".verification/nsh-tsx-live-comparison/nsh-tsx-gallery-window.png",
+      "measurement_label": "2026-12-10 \u00b7 KDE Wayland \u00b7 3 \u00d7 20 s",
+      "profile": "Rust 1.100.0; opt-level=3, fat LTO, stripped; NSH TSX compiled to embedded JS, QuickJS enabled",
+      "rendering": {
+        "mode": "GPU",
+        "backend": "NSH \u00b7 GTK 4 / GSK Vulkan",
+        "evidence": "GSK_RENDERER=vulkan; Intel Vulkan driver mapped in every native Wayland measurement."
+      },
+      "build_observation": {
+        "elapsed_s": 103.3,
+        "cache": "One successful build with cached dependencies",
+        "measurement_date": "2026-12-10",
+        "rust": "1.100.0",
+        "gtk": "4.24.2",
+        "nsh": "0.9.0",
+        "bollard": "0.21.1"
+      },
+      "native_input_observation": {
+        "name": "nsh-tsx",
+        "backend": "native Wayland",
+        "container_count": 35,
+        "ids_sha256": "98fede3e894fc7f2026c01c409a7819e6a9bb5f6dc7ae13d4d2148aeb2c79b3e",
+        "binary_sha256": "b63da8c91c4b2adbf82cf05c9307420304401479a9f69bd0d70e524ef67ce97b",
+        "search_case_insensitive": true,
+        "search_clear": true,
+        "no_matches": true,
+        "refresh_observed": true,
+        "successful_loads": 3,
+        "failed_refresh_retains_data": true,
+        "responsive_during_timeout": true,
+        "timeout_seconds": 10.360524769001131,
+        "recovery": true,
+        "input": "KDE Wayland keyboard; AT-SPI focus and text checks; Tab and Space on Refresh"
+      },
+      "idle_rss_median_bytes": {
+        "median": 116436992.0,
+        "min": 116051968.0,
+        "max": 116760576.0
+      },
+      "idle_pss_median_bytes": {
+        "median": 94529536.0,
+        "min": 94237184.0,
+        "max": 95002624.0
+      },
+      "idle_cpu_percent_one_core": {
+        "median": 0.0,
+        "min": 0.0,
+        "max": 0.0
+      },
+      "initial_load_ms": {
+        "median": 7,
+        "min": 7,
+        "max": 8
+      },
+      "rust_control": {
+        "runs": [
+          {
+            "name": "nsh",
+            "run": 1,
+            "backend": "native Wayland / KDE Plasma",
+            "container_count": 35,
+            "initial_load_ms": 7,
+            "ready_with_data_seconds": 0.2010758079995867,
+            "warmup_seconds": 4,
+            "idle_seconds": 20.06567167100002,
+            "idle_cpu_percent_one_core": 0.0,
+            "idle_rss_median_bytes": 107704320.0,
+            "idle_pss_median_bytes": 85773312.0,
+            "binary_bytes": 10713752,
+            "binary_sha256": "00ac157f151bf9c00db2decc88c03877f2c89089cb32c05db0526bcf0ab7487e",
+            "capture_pixels": [
+              1000,
+              680
+            ],
+            "graphics_libraries": [
+              "/usr/lib/libEGL.so.1.1.0",
+              "/usr/lib/libEGL_mesa.so.0.0.0",
+              "/usr/lib/libGLX.so.0.0.0",
+              "/usr/lib/libGLdispatch.so.0.0.0",
+              "/usr/lib/libgtk-4.so.1.2400.2",
+              "/usr/lib/libvulkan.so.1.4.363",
+              "/usr/lib/libvulkan_intel.so"
+            ],
+            "samples": [
+              {
+                "rss_bytes": 107704320,
+                "pss_bytes": 85751808,
+                "cpu_seconds": 0.21,
+                "processes": 1
+              },
+              {
+                "rss_bytes": 107704320,
+                "pss_bytes": 85751808,
+                "cpu_seconds": 0.21,
+                "processes": 1
+              },
+              {
+                "rss_bytes": 107704320,
+                "pss_bytes": 85773312,
+                "cpu_seconds": 0.21,
+                "processes": 1
+              },
+              {
+                "rss_bytes": 107704320,
+                "pss_bytes": 85773312,
+                "cpu_seconds": 0.21,
+                "processes": 1
+              },
+              {
+                "rss_bytes": 107704320,
+                "pss_bytes": 85773312,
+                "cpu_seconds": 0.21,
+                "processes": 1
+              },
+              {
+                "rss_bytes": 107704320,
+                "pss_bytes": 85773312,
+                "cpu_seconds": 0.21,
+                "processes": 1
+              },
+              {
+                "rss_bytes": 107704320,
+                "pss_bytes": 85773312,
+                "cpu_seconds": 0.21,
+                "processes": 1
+              },
+              {
+                "rss_bytes": 107704320,
+                "pss_bytes": 85773312,
+                "cpu_seconds": 0.21,
+                "processes": 1
+              },
+              {
+                "rss_bytes": 107704320,
+                "pss_bytes": 85773312,
+                "cpu_seconds": 0.21,
+                "processes": 1
+              },
+              {
+                "rss_bytes": 107704320,
+                "pss_bytes": 85773312,
+                "cpu_seconds": 0.21,
+                "processes": 1
+              },
+              {
+                "rss_bytes": 107704320,
+                "pss_bytes": 85773312,
+                "cpu_seconds": 0.21,
+                "processes": 1
+              },
+              {
+                "rss_bytes": 107704320,
+                "pss_bytes": 85773312,
+                "cpu_seconds": 0.21,
+                "processes": 1
+              },
+              {
+                "rss_bytes": 107704320,
+                "pss_bytes": 85773312,
+                "cpu_seconds": 0.21,
+                "processes": 1
+              },
+              {
+                "rss_bytes": 107704320,
+                "pss_bytes": 85773312,
+                "cpu_seconds": 0.21,
+                "processes": 1
+              },
+              {
+                "rss_bytes": 107704320,
+                "pss_bytes": 85773312,
+                "cpu_seconds": 0.21,
+                "processes": 1
+              },
+              {
+                "rss_bytes": 107704320,
+                "pss_bytes": 85773312,
+                "cpu_seconds": 0.21,
+                "processes": 1
+              },
+              {
+                "rss_bytes": 107704320,
+                "pss_bytes": 85773312,
+                "cpu_seconds": 0.21,
+                "processes": 1
+              },
+              {
+                "rss_bytes": 107704320,
+                "pss_bytes": 85773312,
+                "cpu_seconds": 0.21,
+                "processes": 1
+              },
+              {
+                "rss_bytes": 107704320,
+                "pss_bytes": 85773312,
+                "cpu_seconds": 0.21,
+                "processes": 1
+              },
+              {
+                "rss_bytes": 107704320,
+                "pss_bytes": 85773312,
+                "cpu_seconds": 0.21,
+                "processes": 1
+              },
+              {
+                "rss_bytes": 107704320,
+                "pss_bytes": 85773312,
+                "cpu_seconds": 0.21,
+                "processes": 1
+              },
+              {
+                "rss_bytes": 107704320,
+                "pss_bytes": 85773312,
+                "cpu_seconds": 0.21,
+                "processes": 1
+              },
+              {
+                "rss_bytes": 107704320,
+                "pss_bytes": 85773312,
+                "cpu_seconds": 0.21,
+                "processes": 1
+              },
+              {
+                "rss_bytes": 107704320,
+                "pss_bytes": 85773312,
+                "cpu_seconds": 0.21,
+                "processes": 1
+              },
+              {
+                "rss_bytes": 107704320,
+                "pss_bytes": 85773312,
+                "cpu_seconds": 0.21,
+                "processes": 1
+              },
+              {
+                "rss_bytes": 107704320,
+                "pss_bytes": 85773312,
+                "cpu_seconds": 0.21,
+                "processes": 1
+              },
+              {
+                "rss_bytes": 107704320,
+                "pss_bytes": 85773312,
+                "cpu_seconds": 0.21,
+                "processes": 1
+              },
+              {
+                "rss_bytes": 107704320,
+                "pss_bytes": 85773312,
+                "cpu_seconds": 0.21,
+                "processes": 1
+              },
+              {
+                "rss_bytes": 107704320,
+                "pss_bytes": 85773312,
+                "cpu_seconds": 0.21,
+                "processes": 1
+              },
+              {
+                "rss_bytes": 107704320,
+                "pss_bytes": 85773312,
+                "cpu_seconds": 0.21,
+                "processes": 1
+              },
+              {
+                "rss_bytes": 107704320,
+                "pss_bytes": 85773312,
+                "cpu_seconds": 0.21,
+                "processes": 1
+              },
+              {
+                "rss_bytes": 107704320,
+                "pss_bytes": 85773312,
+                "cpu_seconds": 0.21,
+                "processes": 1
+              },
+              {
+                "rss_bytes": 107704320,
+                "pss_bytes": 85773312,
+                "cpu_seconds": 0.21,
+                "processes": 1
+              },
+              {
+                "rss_bytes": 107704320,
+                "pss_bytes": 85773312,
+                "cpu_seconds": 0.21,
+                "processes": 1
+              },
+              {
+                "rss_bytes": 107704320,
+                "pss_bytes": 85753856,
+                "cpu_seconds": 0.21,
+                "processes": 1
+              },
+              {
+                "rss_bytes": 107704320,
+                "pss_bytes": 85748736,
+                "cpu_seconds": 0.21,
+                "processes": 1
+              },
+              {
+                "rss_bytes": 107704320,
+                "pss_bytes": 85748736,
+                "cpu_seconds": 0.21,
+                "processes": 1
+              },
+              {
+                "rss_bytes": 107704320,
+                "pss_bytes": 85748736,
+                "cpu_seconds": 0.21,
+                "processes": 1
+              },
+              {
+                "rss_bytes": 107704320,
+                "pss_bytes": 85753856,
+                "cpu_seconds": 0.21,
+                "processes": 1
+              },
+              {
+                "rss_bytes": 107704320,
+                "pss_bytes": 85753856,
+                "cpu_seconds": 0.21,
+                "processes": 1
+              }
+            ],
+            "matches_initial_inventory": true,
+            "reference_ids_sha256": "98fede3e894fc7f2026c01c409a7819e6a9bb5f6dc7ae13d4d2148aeb2c79b3e",
+            "gsk_renderer": "vulkan"
+          },
+          {
+            "name": "nsh",
+            "run": 2,
+            "backend": "native Wayland / KDE Plasma",
+            "container_count": 35,
+            "initial_load_ms": 6,
+            "ready_with_data_seconds": 0.20104087099934986,
+            "warmup_seconds": 4,
+            "idle_seconds": 20.065528529001313,
+            "idle_cpu_percent_one_core": 0.0,
+            "idle_rss_median_bytes": 107728896.0,
+            "idle_pss_median_bytes": 85925888.0,
+            "binary_bytes": 10713752,
+            "binary_sha256": "00ac157f151bf9c00db2decc88c03877f2c89089cb32c05db0526bcf0ab7487e",
+            "capture_pixels": [
+              1000,
+              680
+            ],
+            "graphics_libraries": [
+              "/usr/lib/libEGL.so.1.1.0",
+              "/usr/lib/libEGL_mesa.so.0.0.0",
+              "/usr/lib/libGLX.so.0.0.0",
+              "/usr/lib/libGLdispatch.so.0.0.0",
+              "/usr/lib/libgtk-4.so.1.2400.2",
+              "/usr/lib/libvulkan.so.1.4.363",
+              "/usr/lib/libvulkan_intel.so"
+            ],
+            "samples": [
+              {
+                "rss_bytes": 107728896,
+                "pss_bytes": 85925888,
+                "cpu_seconds": 0.21,
+                "processes": 1
+              },
+              {
+                "rss_bytes": 107728896,
+                "pss_bytes": 85925888,
+                "cpu_seconds": 0.21,
+                "processes": 1
+              },
+              {
+                "rss_bytes": 107728896,
+                "pss_bytes": 85925888,
+                "cpu_seconds": 0.21,
+                "processes": 1
+              },
+              {
+                "rss_bytes": 107728896,
+                "pss_bytes": 85925888,
+                "cpu_seconds": 0.21,
+                "processes": 1
+              },
+              {
+                "rss_bytes": 107728896,
+                "pss_bytes": 85925888,
+                "cpu_seconds": 0.21,
+                "processes": 1
+              },
+              {
+                "rss_bytes": 107728896,
+                "pss_bytes": 85892096,
+                "cpu_seconds": 0.21,
+                "processes": 1
+              },
+              {
+                "rss_bytes": 107728896,
+                "pss_bytes": 85925888,
+                "cpu_seconds": 0.21,
+                "processes": 1
+              },
+              {
+                "rss_bytes": 107728896,
+                "pss_bytes": 85925888,
+                "cpu_seconds": 0.21,
+                "processes": 1
+              },
+              {
+                "rss_bytes": 107728896,
+                "pss_bytes": 85925888,
+                "cpu_seconds": 0.21,
+                "processes": 1
+              },
+              {
+                "rss_bytes": 107728896,
+                "pss_bytes": 85925888,
+                "cpu_seconds": 0.21,
+                "processes": 1
+              },
+              {
+                "rss_bytes": 107728896,
+                "pss_bytes": 85925888,
+                "cpu_seconds": 0.21,
+                "processes": 1
+              },
+              {
+                "rss_bytes": 107728896,
+                "pss_bytes": 85925888,
+                "cpu_seconds": 0.21,
+                "processes": 1
+              },
+              {
+                "rss_bytes": 107728896,
+                "pss_bytes": 85879808,
+                "cpu_seconds": 0.21,
+                "processes": 1
+              },
+              {
+                "rss_bytes": 107728896,
+                "pss_bytes": 85879808,
+                "cpu_seconds": 0.21,
+                "processes": 1
+              },
+              {
+                "rss_bytes": 107728896,
+                "pss_bytes": 85888000,
+                "cpu_seconds": 0.21,
+                "processes": 1
+              },
+              {
+                "rss_bytes": 107728896,
+                "pss_bytes": 85898240,
+                "cpu_seconds": 0.21,
+                "processes": 1
+              },
+              {
+                "rss_bytes": 107728896,
+                "pss_bytes": 85892096,
+                "cpu_seconds": 0.21,
+                "processes": 1
+              },
+              {
+                "rss_bytes": 107728896,
+                "pss_bytes": 85885952,
+                "cpu_seconds": 0.21,
+                "processes": 1
+              },
+              {
+                "rss_bytes": 107728896,
+                "pss_bytes": 85885952,
+                "cpu_seconds": 0.21,
+                "processes": 1
+              },
+              {
+                "rss_bytes": 107728896,
+                "pss_bytes": 85885952,
+                "cpu_seconds": 0.21,
+                "processes": 1
+              },
+              {
+                "rss_bytes": 107728896,
+                "pss_bytes": 85925888,
+                "cpu_seconds": 0.21,
+                "processes": 1
+              },
+              {
+                "rss_bytes": 107728896,
+                "pss_bytes": 85925888,
+                "cpu_seconds": 0.21,
+                "processes": 1
+              },
+              {
+                "rss_bytes": 107728896,
+                "pss_bytes": 85925888,
+                "cpu_seconds": 0.21,
+                "processes": 1
+              },
+              {
+                "rss_bytes": 107728896,
+                "pss_bytes": 85925888,
+                "cpu_seconds": 0.21,
+                "processes": 1
+              },
+              {
+                "rss_bytes": 107728896,
+                "pss_bytes": 85925888,
+                "cpu_seconds": 0.21,
+                "processes": 1
+              },
+              {
+                "rss_bytes": 107728896,
+                "pss_bytes": 85925888,
+                "cpu_seconds": 0.21,
+                "processes": 1
+              },
+              {
+                "rss_bytes": 107728896,
+                "pss_bytes": 85925888,
+                "cpu_seconds": 0.21,
+                "processes": 1
+              },
+              {
+                "rss_bytes": 107728896,
+                "pss_bytes": 85925888,
+                "cpu_seconds": 0.21,
+                "processes": 1
+              },
+              {
+                "rss_bytes": 107728896,
+                "pss_bytes": 85925888,
+                "cpu_seconds": 0.21,
+                "processes": 1
+              },
+              {
+                "rss_bytes": 107728896,
+                "pss_bytes": 85925888,
+                "cpu_seconds": 0.21,
+                "processes": 1
+              },
+              {
+                "rss_bytes": 107728896,
+                "pss_bytes": 85925888,
+                "cpu_seconds": 0.21,
+                "processes": 1
+              },
+              {
+                "rss_bytes": 107728896,
+                "pss_bytes": 85925888,
+                "cpu_seconds": 0.21,
+                "processes": 1
+              },
+              {
+                "rss_bytes": 107728896,
+                "pss_bytes": 85925888,
+                "cpu_seconds": 0.21,
+                "processes": 1
+              },
+              {
+                "rss_bytes": 107728896,
+                "pss_bytes": 85925888,
+                "cpu_seconds": 0.21,
+                "processes": 1
+              },
+              {
+                "rss_bytes": 107728896,
+                "pss_bytes": 85925888,
+                "cpu_seconds": 0.21,
+                "processes": 1
+              },
+              {
+                "rss_bytes": 107728896,
+                "pss_bytes": 85925888,
+                "cpu_seconds": 0.21,
+                "processes": 1
+              },
+              {
+                "rss_bytes": 107728896,
+                "pss_bytes": 85925888,
+                "cpu_seconds": 0.21,
+                "processes": 1
+              },
+              {
+                "rss_bytes": 107728896,
+                "pss_bytes": 85925888,
+                "cpu_seconds": 0.21,
+                "processes": 1
+              },
+              {
+                "rss_bytes": 107728896,
+                "pss_bytes": 85925888,
+                "cpu_seconds": 0.21,
+                "processes": 1
+              },
+              {
+                "rss_bytes": 107728896,
+                "pss_bytes": 85925888,
+                "cpu_seconds": 0.21,
+                "processes": 1
+              }
+            ],
+            "matches_initial_inventory": true,
+            "reference_ids_sha256": "98fede3e894fc7f2026c01c409a7819e6a9bb5f6dc7ae13d4d2148aeb2c79b3e",
+            "gsk_renderer": "vulkan"
+          },
+          {
+            "name": "nsh",
+            "run": 3,
+            "backend": "native Wayland / KDE Plasma",
+            "container_count": 35,
+            "initial_load_ms": 7,
+            "ready_with_data_seconds": 0.20099659399966185,
+            "warmup_seconds": 4,
+            "idle_seconds": 20.067153694999433,
+            "idle_cpu_percent_one_core": 0.0,
+            "idle_rss_median_bytes": 107773952.0,
+            "idle_pss_median_bytes": 85786624.0,
+            "binary_bytes": 10713752,
+            "binary_sha256": "00ac157f151bf9c00db2decc88c03877f2c89089cb32c05db0526bcf0ab7487e",
+            "capture_pixels": [
+              1000,
+              680
+            ],
+            "graphics_libraries": [
+              "/usr/lib/libEGL.so.1.1.0",
+              "/usr/lib/libEGL_mesa.so.0.0.0",
+              "/usr/lib/libGLX.so.0.0.0",
+              "/usr/lib/libGLdispatch.so.0.0.0",
+              "/usr/lib/libgtk-4.so.1.2400.2",
+              "/usr/lib/libvulkan.so.1.4.363",
+              "/usr/lib/libvulkan_intel.so"
+            ],
+            "samples": [
+              {
+                "rss_bytes": 107773952,
+                "pss_bytes": 85791744,
+                "cpu_seconds": 0.21,
+                "processes": 1
+              },
+              {
+                "rss_bytes": 107773952,
+                "pss_bytes": 85791744,
+                "cpu_seconds": 0.21,
+                "processes": 1
+              },
+              {
+                "rss_bytes": 107773952,
+                "pss_bytes": 85791744,
+                "cpu_seconds": 0.21,
+                "processes": 1
+              },
+              {
+                "rss_bytes": 107773952,
+                "pss_bytes": 85791744,
+                "cpu_seconds": 0.21,
+                "processes": 1
+              },
+              {
+                "rss_bytes": 107773952,
+                "pss_bytes": 85791744,
+                "cpu_seconds": 0.21,
+                "processes": 1
+              },
+              {
+                "rss_bytes": 107773952,
+                "pss_bytes": 85791744,
+                "cpu_seconds": 0.21,
+                "processes": 1
+              },
+              {
+                "rss_bytes": 107773952,
+                "pss_bytes": 85791744,
+                "cpu_seconds": 0.21,
+                "processes": 1
+              },
+              {
+                "rss_bytes": 107773952,
+                "pss_bytes": 85791744,
+                "cpu_seconds": 0.21,
+                "processes": 1
+              },
+              {
+                "rss_bytes": 107773952,
+                "pss_bytes": 85791744,
+                "cpu_seconds": 0.21,
+                "processes": 1
+              },
+              {
+                "rss_bytes": 107773952,
+                "pss_bytes": 85791744,
+                "cpu_seconds": 0.21,
+                "processes": 1
+              },
+              {
+                "rss_bytes": 107773952,
+                "pss_bytes": 85791744,
+                "cpu_seconds": 0.21,
+                "processes": 1
+              },
+              {
+                "rss_bytes": 107773952,
+                "pss_bytes": 85791744,
+                "cpu_seconds": 0.21,
+                "processes": 1
+              },
+              {
+                "rss_bytes": 107773952,
+                "pss_bytes": 85791744,
+                "cpu_seconds": 0.21,
+                "processes": 1
+              },
+              {
+                "rss_bytes": 107773952,
+                "pss_bytes": 85791744,
+                "cpu_seconds": 0.21,
+                "processes": 1
+              },
+              {
+                "rss_bytes": 107773952,
+                "pss_bytes": 85791744,
+                "cpu_seconds": 0.21,
+                "processes": 1
+              },
+              {
+                "rss_bytes": 107773952,
+                "pss_bytes": 85791744,
+                "cpu_seconds": 0.21,
+                "processes": 1
+              },
+              {
+                "rss_bytes": 107773952,
+                "pss_bytes": 85791744,
+                "cpu_seconds": 0.21,
+                "processes": 1
+              },
+              {
+                "rss_bytes": 107773952,
+                "pss_bytes": 85791744,
+                "cpu_seconds": 0.21,
+                "processes": 1
+              },
+              {
+                "rss_bytes": 107773952,
+                "pss_bytes": 85786624,
+                "cpu_seconds": 0.21,
+                "processes": 1
+              },
+              {
+                "rss_bytes": 107773952,
+                "pss_bytes": 85786624,
+                "cpu_seconds": 0.21,
+                "processes": 1
+              },
+              {
+                "rss_bytes": 107773952,
+                "pss_bytes": 85780480,
+                "cpu_seconds": 0.21,
+                "processes": 1
+              },
+              {
+                "rss_bytes": 107773952,
+                "pss_bytes": 85780480,
+                "cpu_seconds": 0.21,
+                "processes": 1
+              },
+              {
+                "rss_bytes": 107773952,
+                "pss_bytes": 85780480,
+                "cpu_seconds": 0.21,
+                "processes": 1
+              },
+              {
+                "rss_bytes": 107773952,
+                "pss_bytes": 85791744,
+                "cpu_seconds": 0.21,
+                "processes": 1
+              },
+              {
+                "rss_bytes": 107761664,
+                "pss_bytes": 85773312,
+                "cpu_seconds": 0.21,
+                "processes": 1
+              },
+              {
+                "rss_bytes": 107761664,
+                "pss_bytes": 85773312,
+                "cpu_seconds": 0.21,
+                "processes": 1
+              },
+              {
+                "rss_bytes": 107761664,
+                "pss_bytes": 85779456,
+                "cpu_seconds": 0.21,
+                "processes": 1
+              },
+              {
+                "rss_bytes": 107761664,
+                "pss_bytes": 85779456,
+                "cpu_seconds": 0.21,
+                "processes": 1
+              },
+              {
+                "rss_bytes": 107761664,
+                "pss_bytes": 85779456,
+                "cpu_seconds": 0.21,
+                "processes": 1
+              },
+              {
+                "rss_bytes": 107761664,
+                "pss_bytes": 85779456,
+                "cpu_seconds": 0.21,
+                "processes": 1
+              },
+              {
+                "rss_bytes": 107761664,
+                "pss_bytes": 85779456,
+                "cpu_seconds": 0.21,
+                "processes": 1
+              },
+              {
+                "rss_bytes": 107761664,
+                "pss_bytes": 85738496,
+                "cpu_seconds": 0.21,
+                "processes": 1
+              },
+              {
+                "rss_bytes": 107761664,
+                "pss_bytes": 85742592,
+                "cpu_seconds": 0.21,
+                "processes": 1
+              },
+              {
+                "rss_bytes": 107761664,
+                "pss_bytes": 85779456,
+                "cpu_seconds": 0.21,
+                "processes": 1
+              },
+              {
+                "rss_bytes": 107761664,
+                "pss_bytes": 85779456,
+                "cpu_seconds": 0.21,
+                "processes": 1
+              },
+              {
+                "rss_bytes": 107761664,
+                "pss_bytes": 85779456,
+                "cpu_seconds": 0.21,
+                "processes": 1
+              },
+              {
+                "rss_bytes": 107761664,
+                "pss_bytes": 85773312,
+                "cpu_seconds": 0.21,
+                "processes": 1
+              },
+              {
+                "rss_bytes": 107761664,
+                "pss_bytes": 85773312,
+                "cpu_seconds": 0.21,
+                "processes": 1
+              },
+              {
+                "rss_bytes": 107761664,
+                "pss_bytes": 85773312,
+                "cpu_seconds": 0.21,
+                "processes": 1
+              },
+              {
+                "rss_bytes": 107761664,
+                "pss_bytes": 85779456,
+                "cpu_seconds": 0.21,
+                "processes": 1
+              }
+            ],
+            "matches_initial_inventory": true,
+            "reference_ids_sha256": "98fede3e894fc7f2026c01c409a7819e6a9bb5f6dc7ae13d4d2148aeb2c79b3e",
+            "gsk_renderer": "vulkan"
+          }
+        ],
+        "idle_rss_median_bytes": 107728896.0,
+        "idle_pss_median_bytes": 85786624.0,
+        "idle_cpu_percent_one_core": 0.0
+      }
     }
   },
   "transport_observations": {

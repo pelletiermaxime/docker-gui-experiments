@@ -2,7 +2,7 @@
 
 Small Docker container-list applications written in **Zig, Go, Rust, C# and TypeScript**, with the
 HTML reports, screenshots and measurements collected during an exploratory session
-on October 19–December 7, 2026. These are isolated experiments inspired by FerryDock, not a
+on October 19–December 10, 2026. These are isolated experiments inspired by FerryDock, not a
 rewrite or a release of the full application.
 
 The applications show container name, image, state and status, with search and
@@ -21,9 +21,9 @@ under `.verification/` when publishing the site.
 | Experiment | HTML report | Sources |
 | --- | --- | --- |
 | JSON snapshot / Docker CLI comparison | [Four integrations](.verification/gui-comparison/rapport.html) | [Zig + NanoUI](experiments/nanoui-containers), [Go + MyGo](experiments/mygo-containers), [Rust + GPUI-pre](experiments/gpui-containers), [archived GPUI Kit](.verification/gui-comparison/gpui-kit-baseline) |
-| Live Docker client-library comparison | [Nine variants, one table and screenshot gallery](.verification/gui-live-comparison/rapport.html) | [All live variants](experiments/live-docker) |
+| Live Docker client-library comparison | [Eleven variants, one table and screenshot gallery](.verification/gui-live-comparison/rapport.html) | [All live variants](experiments/live-docker) |
 | Slint renderer comparison | [Eight configurations](.verification/slint-renderers/rapport.html) | [Same Slint application](experiments/live-docker/slint-renderers) |
-| Active list comparison | [Scroll and filter 1,000 synthetic containers](.verification/active-list-comparison/rapport.html) | [MyGo, GPUI, and Slint workload and reproduction](experiments/live-docker/ACTIVE-LIST.md) |
+| Active list comparison | [Scroll and filter 1,000 synthetic containers](.verification/active-list-comparison/rapport.html) | [MyGo, GPUI, Slint, and NSH workload and reproduction](experiments/live-docker/ACTIVE-LIST.md) |
 
 MAUI, Avalonia and Native SDK are included in the shared live comparison above. Detailed build
 and backend notes remain available in the [MAUI appendix](.verification/maui-live-comparison/rapport.html)
@@ -54,6 +54,8 @@ holds the Slint application constant while changing its rendering configuration.
 | Rust | GPUI-pre 0.3.11 | Bollard |
 | Rust | Rune f73f72c / wgpu | Bollard |
 | Rust | Slint 1.18.1 | Bollard |
+| Rust | [NSH 0.9.0 / GTK 4 Vulkan](experiments/live-docker/nsh-containers/README.md) | Bollard |
+| TSX + Rust | [NSH 0.9.0 / GTK 4 Vulkan + QuickJS](experiments/live-docker/nsh-tsx-containers/README.md) | Same Bollard loader via a native module |
 | C# | .NET MAUI 10 / experimental GTK4 Linux backend | Docker.DotNet.Enhanced 4.3.3 |
 | C# | Avalonia 12.1.2 / desktop Skia | Docker.DotNet.Enhanced 4.3.3 |
 | TypeScript | Native SDK 0.11.0 / compiled native UI | Compiled TypeScript service + native Moby Go SDK worker v0.6.2 |

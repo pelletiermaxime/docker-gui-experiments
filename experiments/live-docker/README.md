@@ -11,6 +11,8 @@ Docker Engine directly through a Docker client library at startup and on Refresh
 | [Rust](gpui-containers/README.md) | gpui-pre 0.3.11, no Kit | Bollard 0.21.1 |
 | [Rust + software renderer](slint-containers/README.md) | Slint 1.18.1, Winit + software | Bollard 0.21.1 |
 | [Rust + Rune](rune-containers/README.md) | Rune / rune-kit f73f72c, wgpu + Vulkan | Bollard 0.21.1 |
+| [Rust + NSH](nsh-containers/README.md) | NSH 0.9.0, GTK 4 + GSK Vulkan | Bollard 0.21.1 |
+| [TSX + NSH](nsh-tsx-containers/README.md) | NSH 0.9.0, GTK 4 + GSK Vulkan, QuickJS | Same Rust Bollard loader |
 
 A separate [Slint renderer comparison](slint-renderers/README.md) keeps the same
 Slint UI and Docker code while comparing CPU/GPU renderer families and Qt. Its
