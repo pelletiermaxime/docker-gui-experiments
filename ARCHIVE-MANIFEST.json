@@ -21,9 +21,39 @@
     },
     {
       "path": ".verification/active-list-comparison/build_report.py",
-      "bytes": 14721,
-      "sha256": "474a50f9625fa46b687bbdc5ffc791694463b66cbd08d93e84476e5a7065562d",
+      "bytes": 14452,
+      "sha256": "6931320d321d7d23523f0dc42c3ebadcfa2d0f87fc41c872b999b29d35b3e42d",
       "original_sha256": "9322adc44c1c92a2c22ad38e6290490348f224136d4ef0bc1ddaff055ae92fc5"
+    },
+    {
+      "path": ".verification/active-list-comparison/filter-blood-1.json",
+      "bytes": 4650,
+      "sha256": "1b5113e24e2c0da33bfc192a09056de80164cef11eba50f15c8f15e63fe8b856"
+    },
+    {
+      "path": ".verification/active-list-comparison/filter-blood-2.json",
+      "bytes": 4645,
+      "sha256": "4f38f169282e7d49ffa242bb361c7f08da032d1e80c6de6144b18167df0d467b"
+    },
+    {
+      "path": ".verification/active-list-comparison/filter-blood-3.json",
+      "bytes": 4649,
+      "sha256": "a1c97f1cf3ed5322630e3c1e96dd2a028191c9a761db3551d0a79239794ccaa9"
+    },
+    {
+      "path": ".verification/active-list-comparison/filter-blood-static-1.json",
+      "bytes": 4633,
+      "sha256": "bfc84b953278b5401080508d82be192d7a95b9d187e0d6b49cb3e8f473fedf80"
+    },
+    {
+      "path": ".verification/active-list-comparison/filter-blood-static-2.json",
+      "bytes": 4634,
+      "sha256": "ca33d0c786e062bec45b877513085ad892e300e2386fde0bdba961834b4664c3"
+    },
+    {
+      "path": ".verification/active-list-comparison/filter-blood-static-3.json",
+      "bytes": 4633,
+      "sha256": "aa716af48c412520b362a36651e338a501cc128039040f81fb2e2b28d7cbe747"
     },
     {
       "path": ".verification/active-list-comparison/filter-nsh-1.json",
@@ -221,6 +251,56 @@
       "sha256": "46bef9faadf8950b32111ec428310c72e7ccedbd7e0f9e4a7065f1c00f7b8d7e"
     },
     {
+      "path": ".verification/active-list-comparison/pace-blood-1-initial.png",
+      "bytes": 108150,
+      "sha256": "886289dbf2febe47283e73f7492ce4b6dd9bd91f0b8c776f62ecc5f2bbda413f"
+    },
+    {
+      "path": ".verification/active-list-comparison/pace-blood-1-scrolled.png",
+      "bytes": 110583,
+      "sha256": "fb0955a6e17aa2aea553833633af983d4b939befdbf7f06ec8797d31f36f682a"
+    },
+    {
+      "path": ".verification/active-list-comparison/pace-blood-1.json",
+      "bytes": 13474,
+      "sha256": "0fa52ab9217dd98d0e86475638d9ee7a3e9bc0ec0a491e3abf4ad53a94b34b73"
+    },
+    {
+      "path": ".verification/active-list-comparison/pace-blood-2.json",
+      "bytes": 13485,
+      "sha256": "ce763cde1a78631b9482eb469c2c96e7c82b3cd4abc8bc05e2f580bfac36fd3a"
+    },
+    {
+      "path": ".verification/active-list-comparison/pace-blood-3.json",
+      "bytes": 13484,
+      "sha256": "5dde461d14b2df252206d14d5d0e36b69383ae5330a63409f17d4adb9aec56e8"
+    },
+    {
+      "path": ".verification/active-list-comparison/pace-blood-static-1-initial.png",
+      "bytes": 108150,
+      "sha256": "886289dbf2febe47283e73f7492ce4b6dd9bd91f0b8c776f62ecc5f2bbda413f"
+    },
+    {
+      "path": ".verification/active-list-comparison/pace-blood-static-1-scrolled.png",
+      "bytes": 110583,
+      "sha256": "fb0955a6e17aa2aea553833633af983d4b939befdbf7f06ec8797d31f36f682a"
+    },
+    {
+      "path": ".verification/active-list-comparison/pace-blood-static-1.json",
+      "bytes": 13466,
+      "sha256": "04a060a3f0da3b1fef665d30ad49be39ed1a6c82210a1471e69d253ef5451370"
+    },
+    {
+      "path": ".verification/active-list-comparison/pace-blood-static-2.json",
+      "bytes": 13449,
+      "sha256": "4a9285c97991c68567de4f0c975ff0a0604f3140afaf7c7598f98ea9d8aeb65a"
+    },
+    {
+      "path": ".verification/active-list-comparison/pace-blood-static-3.json",
+      "bytes": 13458,
+      "sha256": "1e41ff75d6789cf97d61e9cf69cbabd9ef91eb76d9a3b501e38b780a98a63ae1"
+    },
+    {
       "path": ".verification/active-list-comparison/pace-gpui-1-initial.png",
       "bytes": 86462,
       "sha256": "665909f5c031071664b801884b84fa4cdf0c6dd4909abca736749dad53a46245"
@@ -397,8 +477,8 @@
     },
     {
       "path": ".verification/active-list-comparison/rapport.html",
-      "bytes": 1793007,
-      "sha256": "39afcb08dbd61e9baf38493f173dab9eb137548e26897badfee88f53e7101b54",
+      "bytes": 2307667,
+      "sha256": "76c0f71ce9aba913225bf4cd1749fce849af7a63a000379bb2e7851d095be156",
       "original_sha256": "edc7e58f4b7dadc292d7f1ce0d9774d9dbf26766614f6f446716eec0346c5bbe"
     },
     {
@@ -408,8 +488,8 @@
     },
     {
       "path": ".verification/active-list-comparison/summary.json",
-      "bytes": 743326,
-      "sha256": "8018ca6fa888eb4fe89a5751e49e0df315c4287404ff2b1fc979346e1ba6f625",
+      "bytes": 907389,
+      "sha256": "8819ad8b00880dcf44dc25c843a00a2ea88b30af9ef9be4cfca4e125008a8d6e",
       "original_sha256": "8ea082d96414561b9753a13458fbe2dc86c458d404f9ec009be0b25013776cf6"
     },
     {
@@ -1274,9 +1354,35 @@
       "sha256": "075319773aa8373545d905ff258b995a521918806914d51dcee0b0cc215fc560"
     },
     {
+      "path": ".verification/gui-live-comparison/blood-failed-refresh.png",
+      "bytes": 98990,
+      "sha256": "4b18339498f9ce6913a4bc39b42e1184b2a2616853deb41f7dc1b4f957be451f"
+    },
+    {
+      "path": ".verification/gui-live-comparison/blood-gallery.png",
+      "bytes": 97107,
+      "sha256": "4ef473f675cb660742ddd178e833f7df206651f21ca0b27eec7b96b60c5cdf8e"
+    },
+    {
+      "path": ".verification/gui-live-comparison/blood-measurements.json",
+      "bytes": 92923,
+      "sha256": "925955c4851cba57ac4dc7e08edc67e37282fc4aaa7d8f99e35f67f39a8c9346"
+    },
+    {
+      "path": ".verification/gui-live-comparison/blood-static-gallery.png",
+      "bytes": 94741,
+      "sha256": "c88b2d6bdcff4e779ac6fd0b5f5cf0f272b3f443bae256cedfed3e76b37c76d8"
+    },
+    {
+      "path": ".verification/gui-live-comparison/blood.html",
+      "bytes": 262702,
+      "sha256": "6e53644c67f0e3e9d87b9189ac5bf388780353ad6520381c9296f43eee2d4c35",
+      "original_sha256": "4cb8bec0ff6815ca0ad9948c7b934917e21fded67bec59bb912cf239fbbc3c26"
+    },
+    {
       "path": ".verification/gui-live-comparison/build_report.py",
-      "bytes": 40591,
-      "sha256": "d4aa9ad53022bfce139a1a03961d1c283dfa7c1aea6462cc0c56b42bf862a4a9",
+      "bytes": 49256,
+      "sha256": "2d3b18237da7f9c345a6286e48b32693aaa501ee8838867ddcfbd723c7779df6",
       "original_sha256": "307ce4fb00f98f2ddda31f965e24499ea94febce9a5339ff0b64a793ce886c0a"
     },
     {
@@ -1676,8 +1782,8 @@
     },
     {
       "path": ".verification/gui-live-comparison/rapport.html",
-      "bytes": 11767705,
-      "sha256": "ba8e21df0f1229bbf808aa7a02f7ac17f3b5f19ecf6fcb2e6c0abc536247521c",
+      "bytes": 12434159,
+      "sha256": "2c1468c4ff53269e97140309fe6435f9743a6ead040cbd853988136dbe6c81be",
       "original_sha256": "466edf878065c304a6736e68b1e73a5c99d09e0609c8590b637b963e979d4efc"
     },
     {
@@ -1842,8 +1948,8 @@
     },
     {
       "path": ".verification/gui-live-comparison/summary.json",
-      "bytes": 724881,
-      "sha256": "97fb19f5b927eed1d4f57dbd1a7e438d2344d5435178215f8fc230afc452a309",
+      "bytes": 837556,
+      "sha256": "0e8873ad6910f354fada679297feea926c3131b9eac96438a677be173914b725",
       "original_sha256": "891670aa97e0118d1f39b8703303ef050bf28d809181210fd3a60eb49c46c8a2"
     },
     {
@@ -4208,8 +4314,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 11646,
-      "sha256": "5d186d699c2553cea2ebcfa7d9d14aa838980294f94c26e31226e1f1a86b5d7b",
+      "bytes": 11870,
+      "sha256": "443b7fea6a9fd476bfae3d1041cfcf6959bfb0c9db415507b994c7f0d7e78050",
       "original_sha256": "249de09a42ce0b7a1adc7db2bc0f87a71f2dcab1e5615ed14d818be7d2fff171"
     },
     {
@@ -4254,20 +4360,20 @@
     },
     {
       "path": "experiments/live-docker/ACTIVE-LIST.md",
-      "bytes": 4750,
-      "sha256": "8d737bf297167f61812489fb7495d81b414e0350be9abb84cd91cb73c7235856",
+      "bytes": 5111,
+      "sha256": "3918abbbb63eed7c31fca66779be9da778c598c2cf44a8ecdabca4868d289809",
       "original_sha256": "3b2c1a770f05566fbcc87a69df379a687516a381525fefb24029436f9dbf61f4"
     },
     {
       "path": "experiments/live-docker/README.md",
-      "bytes": 6967,
-      "sha256": "88c046a63240c21cd2a4d65d644707572701a4bd9ff0a676bc52d4664b39e5af",
+      "bytes": 7252,
+      "sha256": "3e96556a24ad48b34279768bb74c7a2f9152faf1a64d070d63a7040105498c40",
       "original_sha256": "05b71b43fe388ebd5b1462d936aa3b2251a3f5b2d4710910a4509596ae9267ba"
     },
     {
       "path": "experiments/live-docker/active_list_benchmark.py",
-      "bytes": 30254,
-      "sha256": "2fcc01e576fd8251b41334a9d7cb40a578893eb817e39aa6e3270cc54903006f",
+      "bytes": 31140,
+      "sha256": "68311bcc6f05da5188f9f007d15e0e0c658151258e3d7f58d50fae8f0c9b3a4b",
       "original_sha256": "a2e2e748f2184ce974461cd4cd47d892a15c3c64459c1221a273bbfe0103cfb0"
     },
     {
@@ -4310,6 +4416,47 @@
       "bytes": 5702,
       "sha256": "78b2409770f321d793564b361163a5a48074966fa73aee76deea0c50a46a9b1e",
       "original_sha256": "32913eb504cda98fa666a66811a74829604fd576306754095c6c9eb619a62034"
+    },
+    {
+      "path": "experiments/live-docker/blood-containers/.gitignore",
+      "bytes": 8,
+      "sha256": "fa8dc50df5975a926c340a0171743668f0d2565510d997cd3d4198ed3fd02803"
+    },
+    {
+      "path": "experiments/live-docker/blood-containers/README.md",
+      "bytes": 3090,
+      "sha256": "ad3ca0e614cd6a141f01b25492f97ad745347dbe9b0a46291949f50f61d518e5",
+      "original_sha256": "885c7cebc0ada4a136d0b68913258bbcdc6b991a4f045b2b89b9d5fd47f6304f"
+    },
+    {
+      "path": "experiments/live-docker/blood-containers/blood-clang",
+      "bytes": 467,
+      "sha256": "e6e3e49b80e32d54d223350e984b8ab9f33ac2363987f7a081cf906dbae6995c"
+    },
+    {
+      "path": "experiments/live-docker/blood-containers/build.sh",
+      "bytes": 1233,
+      "sha256": "b2ababf35ef3be97dd8db5ce388afeecd3457f78e5ebd39b10810e6a4fed7006"
+    },
+    {
+      "path": "experiments/live-docker/blood-containers/docker.blood",
+      "bytes": 3838,
+      "sha256": "7b692b6a69c2e96d217de7c22c29b9278345afe3890b09ab667f574786992389"
+    },
+    {
+      "path": "experiments/live-docker/blood-containers/main.blood",
+      "bytes": 7635,
+      "sha256": "3439eaf067be470304415ab620c2390b21fac389d438177ec0f8e1dfb16b580f"
+    },
+    {
+      "path": "experiments/live-docker/blood-containers/package.blood",
+      "bytes": 645,
+      "sha256": "0c7ba61bd2fa9747681e6edd794bdd08c7e50a2ab4541aeee90c3b1f7e476aaa"
+    },
+    {
+      "path": "experiments/live-docker/blood-containers/package.lock",
+      "bytes": 3978,
+      "sha256": "57011a00924824e0eb8c269b5fa6a20af897a2f8b007ccbca1dc995edc03d35a"
     },
     {
       "path": "experiments/live-docker/gpui-containers/.gitignore",
@@ -4393,8 +4540,9 @@
     },
     {
       "path": "experiments/live-docker/measure.py",
-      "bytes": 7356,
-      "sha256": "0f2bd9ef83bb11e5bc9426eeeaa3a9022f323e3fb502954f8b850b6c3009bd36"
+      "bytes": 7625,
+      "sha256": "e93d61d21e8ac6cf86d0e0e452485fcbef037b0f644e51f0508a402dc1611612",
+      "original_sha256": "0f2bd9ef83bb11e5bc9426eeeaa3a9022f323e3fb502954f8b850b6c3009bd36"
     },
     {
       "path": "experiments/live-docker/mygo-beta-containers/README.md",
@@ -4802,8 +4950,8 @@
     },
     {
       "path": "index.html",
-      "bytes": 3211,
-      "sha256": "79303b37bad65ffa0f119e9e67115911c746dfc2a8946c4703946f3890d89a9f",
+      "bytes": 3362,
+      "sha256": "52fbb44388b8bd20deb82bbc1da3d40b3e6e4bc4dfa5d3eb1417eb0de66ff337",
       "original_sha256": "11c5f3ebd3e10d6c80ac017f9edff8972db5d7e8bb35cbdd30bbf02849efee06"
     },
     {

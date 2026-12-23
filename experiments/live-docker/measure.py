@@ -35,6 +35,7 @@ def process_sample(pid):
 
 
 def measure(args, run):
+    blood = args.name in ("blood", "blood-static")
     env = dict(os.environ, GDK_BACKEND="x11")
     env.pop("CONTAINER_SNAPSHOT", None)
     env.pop("WAYLAND_DISPLAY", None)
@@ -61,12 +62,14 @@ def measure(args, run):
             if window is None:
                 raise RuntimeError("No visible window within 15 seconds")
             visible_after = time.monotonic() - started
-            subprocess.run(["xdotool", "windowactivate", "--sync", window], env=env, capture_output=True, timeout=3, check=True)
             # The toolkits interpret WindowOptions.Height differently (frame vs
             # client). Normalize the captured client surface before sampling.
+            if not blood:
+                subprocess.run(["xdotool", "windowactivate", "--sync", window], env=env, capture_output=True, timeout=3, check=True)
             subprocess.run(["xdotool", "windowsize", "--sync", window, "1000", "680"], env=env, capture_output=True, timeout=3, check=True)
-            # Keep the pointer out of app windows to avoid hover animation.
-            subprocess.run(["xdotool", "mousemove", "0", "0"], env=env, capture_output=True, timeout=3, check=True)
+            if not blood:
+                # Keep the pointer out of app windows to avoid hover animation.
+                subprocess.run(["xdotool", "mousemove", "0", "0"], env=env, capture_output=True, timeout=3, check=True)
             while time.monotonic() - started < visible_after + args.warmup:
                 if proc.poll() is not None:
                     raise RuntimeError("App exited during warmup")
@@ -96,10 +99,11 @@ def measure(args, run):
                 "max_processes": max(s["processes"] for s in samples),
                 "binary_bytes": args.binary.stat().st_size,
                 "binary_sha256": hashlib.sha256(args.binary.read_bytes()).hexdigest(),
-                "data_source": "live Docker Engine API via SDK",
+                "data_source": "Docker Engine API via Blood HTTP over Unix socket" if blood else "live Docker Engine API via SDK",
                 "docker_host": env.get("DOCKER_HOST", "library default"),
                 "load_log": stem.with_suffix(".log").read_text(),
-                "backend": ("gpui-pre 0.3.9 / X11 on Plasma Wayland (XWayland)" if args.name == "gpui"
+                "backend": ("Blood UI 0.0.19 / wgpu-native 29 / XWayland" if blood
+                            else "gpui-pre 0.3.9 / X11 on Plasma Wayland (XWayland)" if args.name == "gpui"
                             else "Slint 1.18.1 software / Winit X11 on Plasma Wayland (XWayland)" if args.name == "slint"
                             else "GTK3 / X11 on Plasma Wayland (XWayland)"),
                 "client_size": [1000, 680],

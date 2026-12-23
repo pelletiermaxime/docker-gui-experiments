@@ -2,7 +2,8 @@
 
 [Open the separate report](../../.verification/active-list-comparison/rapport.html).
 It compares MyGo 0.8.1, MyGo 1.0.0-beta.6, gpui-pre 0.3.11, Slint 1.18.1
-with software rendering and FemtoVG/WGPU, and NSH 0.9.0 in Rust and TSX on a seeded
+with software rendering and FemtoVG/WGPU, NSH 0.9.0 in Rust and TSX, and
+Blood 0.0.19 with dynamic and static wgpu on a seeded
 1,000-container inventory. It does not change the earlier idle results.
 
 The driver supplies a private Unix socket serving Docker negotiation and list
@@ -17,7 +18,7 @@ or the end of an in-process function.
 
 ## Reproduce on the measured KDE host
 
-Use KDE Wayland with an accessible 144 Hz HDMI output at logical position
+Use KDE Wayland with an accessible 120 or 144 Hz HDMI output at logical position
 `0,0` and scale 1, access to `/dev/uinput`, and no concurrent desktop input.
 The driver expects KWin's window screencast and fake-input interfaces, `kdotool`,
 GStreamer/PipeWire, PyGObject, NumPy, Pillow, Python evdev, Tesseract, a C
@@ -49,8 +50,13 @@ python .verification/active-list-comparison/build_report.py
 To reproduce the NSH rows, build the pinned binary from the
 [Rust instructions](nsh-containers/README.md) or [TSX instructions](nsh-tsx-containers/README.md)
 and substitute `nsh` or `nsh-tsx` for `all` in both commands.
-The NSH runs used 120 Hz on the same scale-1 output.
-Earlier runs used 144 Hz, so frame timings are not display-matched.
+
+For Blood, [build both executables](blood-containers/README.md) and run
+the two commands with each of `blood` and `blood-static` in place of `all`.
+Run dynamic first in rounds 1 and 3 and static first in round 2 for each
+workload. Both use 160 high-resolution wheel units per input slot.
+NSH and Blood ran at 120 Hz on the same scale-1 output. Earlier runs used
+144 Hz, which can affect the observed frame gaps and filter latency.
 
 Use `slint` instead of `all` to rerun just the two Slint modes. They run from
 the same release binary. The driver selects `software` or `femtovg-wgpu` at

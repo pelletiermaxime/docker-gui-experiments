@@ -1,10 +1,12 @@
-# Live Docker SDK comparison
+# Live Docker comparison
 
 Independent variants of the original minimal native container list. Each reads
-Docker Engine directly through a Docker client library at startup and on Refresh:
+Docker Engine at startup and on Refresh. The [shared report](../../.verification/gui-live-comparison/rapport.html)
+includes [Blood's build times and renderer distribution sizes](../../.verification/gui-live-comparison/blood.html).
 
 | App | UI | Docker client |
 | --- | --- | --- |
+| [Blood 0.0.19](blood-containers/README.md) | Blood UI with dynamic or static wgpu-native 29 | Direct Docker API 1.45 over a Unix socket |
 | [Zig](nanoui-containers/README.md) | NanoUI 0.12.0 | Zig Docker SDK 1.0.0, zig-0.17 revision d65b714977eeadb5b38c1b577f4ef53e3f88083a |
 | [Go](mygo-containers/README.md) | MyGo 0.8.1 (1dfa5a1f912b) | official Moby client v0.6.2 |
 | [Go, beta variant](mygo-beta-containers/README.md) | MyGo 1.0.0-beta.6 (5762a626949a) | official Moby client v0.6.2 |

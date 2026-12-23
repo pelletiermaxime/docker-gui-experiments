@@ -23,6 +23,11 @@ NSH = {
     "nsh-tsx": ("NSH 0.9.0 · TSX", "GTK 4 / Vulkan · QuickJS", "Rust 1.100.0 + NSH TSX compiler", "v0.9.0"),
 }
 APPS.update({key: app for key, app in NSH.items() if (OUT / f"pace-{key}-1.json").exists()})
+BLOOD = {
+    "blood": ("Blood · dynamic wgpu", "Blood UI / wgpu-native 29", "Blood 0.0.19", "2d107f137191"),
+    "blood-static": ("Blood · static wgpu", "Blood UI / wgpu-native 29", "Blood 0.0.19", "2d107f137191"),
+}
+APPS.update(BLOOD)
 CASES = {"broad": 800, "clear_broad": 1000, "narrow": 25, "clear_narrow": 1000}
 TARGET_PIXELS = 5760  # 180 rows at 32 px in the original three implementations.
 
@@ -102,7 +107,7 @@ def matched_speed(data):
 <p class="muted">The target was 5,760 px in two seconds (180 rows at 32 px). Pixel speed keeps the comparison fair when row heights differ. Passes ended at {finish_min:,.0f}–{finish_max:,.0f} px, with median speeds of {min(speeds):,.0f}–{max(speeds):,.0f} px/s. Positions were checked every 250 ms. Updates count changes in the captured list, not monitor refreshes.</p></section>'''
 
 
-data = {"fixture_count": 1000, "rounds": 3, "display_hz": 144,
+data = {"fixture_count": 1000, "rounds": 3,
         "system": "KDE Plasma / native Wayland, scale 1, HDMI-A-1",
         "cpu": "Intel Core Ultra 7 155H", "kwin": "6.8.4", "pipewire": "1.6.12", "apps": {}}
 filter_rows = []
@@ -121,7 +126,7 @@ for app, (name, renderer, compiler, revision) in APPS.items():
     rates = {capture_hz(run) for run in runs}
     assert len(rates) == 1
     hz = rates.pop()
-    assert hz > 0 and (app in NSH or round(hz) == 144)
+    assert round(hz) in (120, 144)
     for run in runs:
         for case, expected in CASES.items():
             matches = [sample for sample in run["filtering"] if sample["case"] == case]
@@ -130,13 +135,14 @@ for app, (name, renderer, compiler, revision) in APPS.items():
     data["apps"][app] = {"name": name, "renderer": renderer, "compiler": compiler, "revision": revision,
                          "display_hz": hz, "filter_latency_ms": keys, "runs": runs}
     filters = "".join(f'<td>{entry["median"]:.1f} / {entry["p95"]:.1f}</td>' for entry in keys.values())
-    filter_rows.append(f'<tr><th scope="row">{name}<br><small>{hz:.0f} Hz</small></th>{filters}</tr>')
+    filter_rows.append(f'<tr id="filter-{app}"><th scope="row">{name}<br><small>{hz:.0f} Hz</small></th>{filters}</tr>')
     screenshot = base64.b64encode((OUT / f"pace-{app}-1-scrolled.png").read_bytes()).decode()
     gallery.append(f'<figure><img src="data:image/png;base64,{screenshot}" alt="{name} after the matched-speed run">'
                    f'<figcaption><strong>{name}</strong> · {renderer}<br>{compiler} · {revision}</figcaption></figure>')
 assert len(fixtures) == 1
 data["fixture_ids_sha256"] = fixtures.pop()
-data["measurement_date"] = "2026-12-07"
+data["measurement_period"] = ["2026-12-07", "2026-12-22"]
+data["display_rates_hz"] = sorted({app["display_hz"] for app in data["apps"].values()})
 matched_section = matched_speed(data)
 raw = json.dumps(data, indent=2) + "\n"
 (OUT / "summary.json").write_text(raw)
@@ -149,14 +155,7 @@ if SLINT.keys() <= data["apps"].keys():
     soft, gpu = (data["apps"][key]["filter_latency_ms"] for key in SLINT)
     filter_note = (f'Slint software was quicker on the broad query ({soft["broad"]["median"]:.1f} vs. {gpu["broad"]["median"]:.1f} ms). '
                    f'FemtoVG/WGPU was quicker on the narrow query ({gpu["narrow"]["median"]:.1f} vs. {soft["narrow"]["median"]:.1f} ms).')
-nsh_note = ""
-if "nsh" in data["apps"]:
-    hz = data["apps"]["nsh"]["display_hz"]
-    display_note = " The display rate can affect measured latency and visible updates." if round(hz) != 144 else ""
-    nsh_note = f'<p><strong>NSH was added on December 10 at {hz:.0f} Hz.</strong> The archived runs used 144 Hz. NSH used the same synthetic inventory, input schedule and capture method.{display_note} See the <a href="../gui-live-comparison/rapport.html#nsh">idle measurements</a> for its size and memory.</p>'
-if "nsh-tsx" in data["apps"]:
-    hz = data["apps"]["nsh-tsx"]["display_hz"]
-    nsh_note += f'<p><strong>NSH TSX used {hz:.0f} Hz.</strong> It uses the same GTK/Vulkan renderer and Bollard loader as Rust NSH, with filtering and recycled row bindings in QuickJS. See <a href="../gui-live-comparison/rapport.html#nsh-tsx">its executable and idle measurements</a>.</p>'
+rates = " and ".join(f"{hz:.0f} Hz" for hz in data["display_rates_hz"])
 page = f'''<!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>FerryDock · Active list benchmark</title><style>
@@ -169,16 +168,16 @@ th,td{{text-align:left;padding:12px;border-bottom:1px solid #394b5d}} thead{{bac
 figure{{margin:0;background:#192533;border:1px solid #394b5d;border-radius:12px;overflow:hidden}} figcaption{{padding:10px 14px}} img{{display:block;width:100%;height:auto}}
 details,footer{{margin-top:2rem}} summary{{cursor:pointer}} a{{overflow-wrap:anywhere}}
 </style></head><body><main>
-<p class="eyebrow">FerryDock experiments / December 7, 2026</p><h1>1,000 containers in motion</h1>
-<p>{"MyGo, GPUI, and two Slint renderers" if SLINT.keys() <= APPS.keys() else "MyGo 0.8.1, MyGo 1.0 beta, and GPUI"}{", plus NSH in Rust and TSX" if "nsh-tsx" in APPS else ", plus NSH" if "nsh" in APPS else ""} on KDE Wayland. Each app used the same 1,000 fake containers.</p>
-{nsh_note}
+<p class="eyebrow">FerryDock experiments / December 7–22, 2026</p><h1>1,000 containers in motion</h1>
+<p>All {len(APPS)} configurations scrolled and filtered the same synthetic inventory on KDE Wayland. The December 7 tests covered MyGo, GPUI and Slint. Later sessions added <a href="../gui-live-comparison/rapport.html#nsh">NSH</a> and <a href="../gui-live-comparison/rapport.html#nsh-tsx">NSH TSX</a> on December 10 and both <a href="../gui-live-comparison/blood.html">Blood builds</a> on December 22.</p>
+<p class="muted">The display ran at {rates} across measurement sessions. Compare rows at the same refresh rate when judging latency and visible updates.</p>
 {matched_section}
 <section><h2>Filtering latency</h2><p>Milliseconds from dispatching the key to receiving the first KWin window frame showing the expected count. Each cell is <strong>median / p95</strong>, 30 observations per action per app.</p>
 <div class="table"><table><thead><tr><th scope="col">App</th><th scope="col">Broad · 800 rows</th><th scope="col">Clear broad · 1,000</th><th scope="col">Narrow · 25 rows</th><th scope="col">Clear narrow · 1,000</th></tr></thead><tbody>{''.join(filter_rows)}</tbody></table></div>
 <p class="muted">{filter_note}</p></section>
 <details><summary>Method and window captures</summary>
-<p>Three passes per app, with rotating app order and a fresh release window for each workload. The apps read the same 1,000 IDs over a private read-only socket. Wheel input was calibrated per app. CPU and frame gaps cover active input, not the glide after it. Input and capture overhead are included, and results compare the full app stacks rather than the toolkits alone.</p>
-<p>Archived host: KWin 6.8.4, PipeWire 1.6.12, Intel Core Ultra 7 155H, and a 144 Hz output at scale 1. The captures below show the matched scroll finish.</p>
+<p>Each configuration ran three times in its measurement session, with a fresh release window for each workload. The apps read the same 1,000 IDs over a private read-only socket. Wheel input was calibrated per app. CPU and frame gaps cover active input only. Measurements include input and capture overhead.</p>
+<p>KWin 6.8.4 and PipeWire 1.6.12 captured each window on an Intel Core Ultra 7 155H system at scale 1. The captures below show where scrolling stopped.</p>
 {"<p>Both Slint modes use the same release binary and 36 px rows. Separate diagnostics identified the software and FemtoVG/WGPU renderers. Only the WGPU process mapped Intel’s Vulkan driver. The other apps use 32 px rows, so scrolling is matched in pixels.</p>" if SLINT.keys() <= APPS.keys() else ""}<div class="grid">{''.join(gallery)}</div></details>
 <p><a href="data:application/json;base64,{download}" download="ferrydock-active-list-results.json">Download measurement data</a> · <a href="../../experiments/live-docker/ACTIVE-LIST.md">Reproduction</a> · <a href="../gui-live-comparison/rapport.html">Live Docker / idle comparison</a></p>
 <footer>Archive report · synthetic data only</footer></main></body></html>'''

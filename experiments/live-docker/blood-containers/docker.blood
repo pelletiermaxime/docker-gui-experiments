@@ -1,0 +1,90 @@
+namespace ferrydock
+
+// Only the summary fields used by the other live Docker experiments.
+@derive(std.Json)
+priv struct Summary {
+    Id: str
+    Names: Vec<str>
+    Image: str
+    State: str
+    Status: str
+}
+
+struct Row {
+    name: str
+    image: str
+    state: str
+    status: str
+    search: str
+}
+
+struct Listing {
+    rows: Vec<Row> = []
+    error: str = ""
+}
+
+priv fn decode(body: [u8]) -> Listing needs { std.sys.Stdio } {
+    let data = std.json.decode_bytes<Vec<Summary>>(body) catch {
+        std.json.Bad { .. } => return Listing { error: "Invalid Docker container list" }
+    }
+    if data.len() > 20000 { return Listing { error: "Docker returned more than 20,000 containers" } }
+    let rows = Vec.with_capacity<Row>(data.len())
+    let ids = Vec.with_capacity<str>(data.len())
+    for item in data {
+        let names: Vec<str> = []
+        for name in item.Names {
+            names.push(if name.starts_with("/") { name[1..name.len()].clone() } else { name.clone() })
+        }
+        let name = std.text.join(names, ", ")
+        let search = std.text.lower("$name ${item.Image} ${item.State}")
+        rows.push(Row { name: move name, image: item.Image.clone(), state: item.State.clone(),
+            status: item.Status.clone(), search: move search })
+        ids.push(item.Id.clone())
+    }
+    ids.sort()
+    let hash = std.enc.hex_str(std.crypto.sha256(std.text.join(ids, "\n")))
+    std.sys.Stdio.eprintln("source=blood-api containers=${rows.len()} ids_sha256=$hash")
+    Listing { rows: move rows }
+}
+
+// Request connection close so both content-length and chunked replies can be
+// parsed as one message. Keep the deadline absolute across partial reads.
+priv fn request(path: str, deadline: u64) -> Listing
+    needs { std.os.Libc, std.sys.Net, std.sys.Clock, std.sys.Stdio } {
+    let fd = std.os.unix_connect_nonblocking(path) catch {
+        std.os.Errno { .. } => return Listing { error: "Cannot connect to Docker. Check the socket and permissions." }
+    }
+    defer std.os.close_quiet(move fd)
+    let get = "GET /v1.45/containers/json?all=1 HTTP/1.1\r\nHost: localhost\r\nConnection: close\r\n\r\n"
+    std.sys.Net.send(fd, get) catch {
+        std.sys.IoError { .. } => return Listing { error: "Cannot send the Docker request" }
+    }
+    let bytes = std.bytes.Bytes.new()
+    let limit = 64u64 * 1024 * 1024
+    loop {
+        let now = std.sys.Clock.now()
+        if now >= deadline { return Listing { error: "Docker timed out after 10 seconds" } }
+        let n = std.sys.read_fd_within(fd.borrow().raw_fd(), "Docker", mut bytes, deadline - now, false) catch {
+            std.sys.IoError { kind, .. } => return Listing {
+                error: if kind is .TimedOut { "Docker timed out after 10 seconds" } else { "Cannot read Docker response" }
+            }
+        }
+        if n == 0 { break }
+        if bytes.len() > limit { return Listing { error: "Docker response exceeds 64 MiB" } }
+    }
+    let reply = http.parse_reply_bounded(bytes.view_of(), false, limit) catch {
+        http.BadReply { .. } => return Listing { error: "Invalid HTTP response from Docker" }
+        http.BodyTooLarge { .. } => return Listing { error: "Docker response exceeds 64 MiB" }
+    }
+    if reply.status != 200 { return Listing { error: "Docker API returned HTTP ${reply.status}" } }
+    decode(reply.body)
+}
+
+fn load(host: str) -> Listing needs { std.os.Libc, std.sys.Stdio, std.sys.Clock, std.sys.Net } {
+    if !host.starts_with("unix:///") { return Listing { error: "DOCKER_HOST must use unix:///path/to/socket" } }
+    let start = std.sys.Clock.now()
+    let result = request(host[7..host.len()], start + 10000000000)
+    let ms = (std.sys.Clock.now() - start) / 1000000
+    std.sys.Stdio.eprintln(if result.error.is_empty() { "elapsed_ms=$ms" } else { "elapsed_ms=$ms ${result.error}" })
+    move result
+}

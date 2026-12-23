@@ -1,0 +1,3432 @@
+{
+  "started_at": "2026-12-22T19:42:30-05:00",
+  "first_table_build_by": "2026-12-22T19:48:00-05:00",
+  "both_builds_checked_by": "2026-12-22T19:53:05-05:00",
+  "development_wall_seconds": 635,
+  "scope": "First inspection through final app build and check, including iteration and interactive verification. Excludes toolchain setup, repeated benchmarks and report work.",
+  "blood": "0.0.19",
+  "packages": "2d107f137191b2c89b36998034017627a48fbf34",
+  "clang": "23.1.7",
+  "wgpu_native": "29.0.1.1-1",
+  "wgpu_shared_bytes": 7800576,
+  "wgpu_shared_sha256": "0112e59add6920c61ca9a272fcb286e09091ba47d70d15ef3db1995018ea034c",
+  "app_lines": {
+    "physical": 250,
+    "nonblank_noncomment": 227
+  },
+  "sizes": {
+    "dynamic": {
+      "elf": 1819768,
+      "payload": 9620344,
+      "gzip": 3672654
+    },
+    "static": {
+      "elf": 8975432,
+      "payload": 8975432,
+      "gzip": 3564900
+    }
+  },
+  "build_method": "GNU time on ./build.sh dynamic or static in fresh directories on tmpfs. Dependencies pre-fetched, project store initially absent. Same command for unchanged rebuild. Host caches shared.",
+  "build": [
+    {
+      "mode": "dynamic",
+      "run": 1,
+      "kind": "clean",
+      "seconds": 8.48,
+      "user_s": 31.02,
+      "system_s": 2.38,
+      "max_rss_kib": 1077836,
+      "exit": 0
+    },
+    {
+      "mode": "dynamic",
+      "run": 1,
+      "kind": "noop",
+      "seconds": 0.61,
+      "user_s": 0.91,
+      "system_s": 0.44,
+      "max_rss_kib": 347192,
+      "exit": 0
+    },
+    {
+      "mode": "static",
+      "run": 1,
+      "kind": "clean",
+      "seconds": 4.05,
+      "user_s": 18.6,
+      "system_s": 1.7,
+      "max_rss_kib": 1074728,
+      "exit": 0
+    },
+    {
+      "mode": "static",
+      "run": 1,
+      "kind": "noop",
+      "seconds": 0.64,
+      "user_s": 0.99,
+      "system_s": 0.46,
+      "max_rss_kib": 346672,
+      "exit": 0
+    },
+    {
+      "mode": "dynamic",
+      "run": 2,
+      "kind": "clean",
+      "seconds": 3.89,
+      "user_s": 18.77,
+      "system_s": 1.44,
+      "max_rss_kib": 1095920,
+      "exit": 0
+    },
+    {
+      "mode": "dynamic",
+      "run": 2,
+      "kind": "noop",
+      "seconds": 0.64,
+      "user_s": 0.92,
+      "system_s": 0.46,
+      "max_rss_kib": 348248,
+      "exit": 0
+    },
+    {
+      "mode": "static",
+      "run": 2,
+      "kind": "clean",
+      "seconds": 4.23,
+      "user_s": 19.66,
+      "system_s": 1.66,
+      "max_rss_kib": 1106280,
+      "exit": 0
+    },
+    {
+      "mode": "static",
+      "run": 2,
+      "kind": "noop",
+      "seconds": 0.68,
+      "user_s": 0.98,
+      "system_s": 0.51,
+      "max_rss_kib": 347524,
+      "exit": 0
+    },
+    {
+      "mode": "dynamic",
+      "run": 3,
+      "kind": "clean",
+      "seconds": 3.97,
+      "user_s": 18.41,
+      "system_s": 1.6,
+      "max_rss_kib": 1079272,
+      "exit": 0
+    },
+    {
+      "mode": "dynamic",
+      "run": 3,
+      "kind": "noop",
+      "seconds": 0.67,
+      "user_s": 0.97,
+      "system_s": 0.5,
+      "max_rss_kib": 347768,
+      "exit": 0
+    },
+    {
+      "mode": "static",
+      "run": 3,
+      "kind": "clean",
+      "seconds": 4.82,
+      "user_s": 19.66,
+      "system_s": 1.75,
+      "max_rss_kib": 1080396,
+      "exit": 0
+    },
+    {
+      "mode": "static",
+      "run": 3,
+      "kind": "noop",
+      "seconds": 0.71,
+      "user_s": 1.06,
+      "system_s": 0.52,
+      "max_rss_kib": 347172,
+      "exit": 0
+    }
+  ],
+  "history": [
+    {
+      "seconds": 0,
+      "user_s": 0,
+      "system_s": 0,
+      "max_rss_kib": 12744,
+      "exit": 1,
+      "command": "blood pkg lock"
+    },
+    {
+      "seconds": 2.87,
+      "user_s": 0.31,
+      "system_s": 0.42,
+      "max_rss_kib": 21436,
+      "exit": 1,
+      "command": "blood pkg lock"
+    },
+    {
+      "seconds": 0.72,
+      "user_s": 0.14,
+      "system_s": 0.21,
+      "max_rss_kib": 18904,
+      "exit": 1,
+      "command": "blood pkg lock --offline"
+    },
+    {
+      "seconds": 0,
+      "user_s": 0,
+      "system_s": 0,
+      "max_rss_kib": 11756,
+      "exit": 1,
+      "command": "blood pkg lock --offline"
+    },
+    {
+      "seconds": 0.89,
+      "user_s": 0.19,
+      "system_s": 0.25,
+      "max_rss_kib": 26160,
+      "exit": 0,
+      "command": "blood pkg lock --offline"
+    },
+    {
+      "seconds": 0.04,
+      "user_s": 0.02,
+      "system_s": 0.01,
+      "max_rss_kib": 23868,
+      "exit": 0,
+      "command": "blood pkg fetch --offline"
+    },
+    {
+      "seconds": 0.38,
+      "user_s": 1.19,
+      "system_s": 0.12,
+      "max_rss_kib": 303288,
+      "exit": 1,
+      "command": "blood check"
+    },
+    {
+      "seconds": 3.56,
+      "user_s": 20.78,
+      "system_s": 1.48,
+      "max_rss_kib": 1436432,
+      "exit": 0,
+      "command": "blood check"
+    },
+    {
+      "seconds": 3.72,
+      "user_s": 18.27,
+      "system_s": 2.65,
+      "max_rss_kib": 566516,
+      "exit": 0,
+      "command": "blood build -o build/demo"
+    },
+    {
+      "seconds": 0.92,
+      "user_s": 1.24,
+      "system_s": 0.28,
+      "max_rss_kib": 435624,
+      "exit": 1,
+      "command": "blood check"
+    },
+    {
+      "seconds": 0.7,
+      "user_s": 1.26,
+      "system_s": 0.28,
+      "max_rss_kib": 428020,
+      "exit": 1,
+      "command": "blood check"
+    },
+    {
+      "seconds": 5.83,
+      "user_s": 36.3,
+      "system_s": 1.61,
+      "max_rss_kib": 1742364,
+      "exit": 1,
+      "command": "blood check"
+    },
+    {
+      "seconds": 3.33,
+      "user_s": 20.79,
+      "system_s": 1.21,
+      "max_rss_kib": 1505612,
+      "exit": 1,
+      "command": "blood check"
+    },
+    {
+      "seconds": 3.47,
+      "user_s": 21.73,
+      "system_s": 1.22,
+      "max_rss_kib": 1549412,
+      "exit": 0,
+      "command": "blood check"
+    },
+    {
+      "seconds": 5.12,
+      "user_s": 32.39,
+      "system_s": 3.18,
+      "max_rss_kib": 868784,
+      "exit": 0,
+      "command": "blood build -o build/live"
+    },
+    {
+      "seconds": 0.71,
+      "user_s": 1.23,
+      "system_s": 0.29,
+      "max_rss_kib": 445724,
+      "exit": 0,
+      "command": "blood check"
+    },
+    {
+      "seconds": 3.36,
+      "user_s": 16.85,
+      "system_s": 2.65,
+      "max_rss_kib": 745708,
+      "exit": 0,
+      "command": "blood build -o build/blood"
+    },
+    {
+      "seconds": 2.62,
+      "user_s": 3.2,
+      "system_s": 1.91,
+      "max_rss_kib": 652124,
+      "exit": 0,
+      "command": "blood build -o build/blood"
+    },
+    {
+      "seconds": 1.47,
+      "user_s": 2.17,
+      "system_s": 1.88,
+      "max_rss_kib": 653732,
+      "exit": 0,
+      "command": "blood build -o build/blood"
+    },
+    {
+      "seconds": 0.03,
+      "user_s": 0.02,
+      "system_s": 0.01,
+      "max_rss_kib": 21152,
+      "exit": 1,
+      "command": "blood build -o build/static"
+    },
+    {
+      "seconds": 4.59,
+      "user_s": 21.58,
+      "system_s": 3,
+      "max_rss_kib": 654792,
+      "exit": 0,
+      "command": "blood build -o build/static"
+    },
+    {
+      "seconds": 0.79,
+      "user_s": 0.31,
+      "system_s": 0.13,
+      "max_rss_kib": 176432,
+      "exit": 0,
+      "command": "blood check"
+    },
+    {
+      "seconds": 5.7,
+      "user_s": 28.84,
+      "system_s": 3.54,
+      "max_rss_kib": 681604,
+      "exit": 0,
+      "command": "./build.sh"
+    },
+    {
+      "seconds": 0.77,
+      "user_s": 1.03,
+      "system_s": 0.58,
+      "max_rss_kib": 345228,
+      "exit": 0,
+      "command": "./build.sh static"
+    },
+    {
+      "seconds": 0.78,
+      "user_s": 0.96,
+      "system_s": 0.52,
+      "max_rss_kib": 342840,
+      "exit": 0,
+      "command": "./build.sh"
+    },
+    {
+      "seconds": 0.68,
+      "user_s": 0.96,
+      "system_s": 0.6,
+      "max_rss_kib": 342764,
+      "exit": 0,
+      "command": "./build.sh static"
+    },
+    {
+      "seconds": 0.03,
+      "user_s": 0.02,
+      "system_s": 0.01,
+      "max_rss_kib": 32612,
+      "exit": 0,
+      "command": "blood check"
+    },
+    {
+      "seconds": 1.26,
+      "user_s": 1.9,
+      "system_s": 0.37,
+      "max_rss_kib": 417124,
+      "exit": 0,
+      "command": "blood lint"
+    },
+    {
+      "seconds": 0.29,
+      "user_s": 0.15,
+      "system_s": 0.05,
+      "max_rss_kib": 166288,
+      "exit": 0,
+      "command": "blood check"
+    },
+    {
+      "seconds": 2.71,
+      "user_s": 3.5,
+      "system_s": 1.84,
+      "max_rss_kib": 675740,
+      "exit": 0,
+      "command": "./build.sh"
+    },
+    {
+      "seconds": 0.75,
+      "user_s": 1.01,
+      "system_s": 0.51,
+      "max_rss_kib": 345904,
+      "exit": 0,
+      "command": "./build.sh static"
+    },
+    {
+      "seconds": 1.09,
+      "user_s": 1.78,
+      "system_s": 0.34,
+      "max_rss_kib": 403912,
+      "exit": 0,
+      "command": "blood lint"
+    }
+  ],
+  "runs": [
+    {
+      "name": "blood",
+      "run": 1,
+      "visible_after_seconds": 0.05771583109162748,
+      "warmup_seconds": 4,
+      "idle_seconds": 20.099491280969232,
+      "idle_cpu_percent_one_core": 0,
+      "idle_rss_median_bytes": 145133568,
+      "idle_pss_median_bytes": 133810176,
+      "sampled_peak_rss_bytes": 145133568,
+      "max_processes": 1,
+      "binary_bytes": 1819768,
+      "binary_sha256": "0e33acbcfed07bc5a427034ede6a719eb858d46dbd115832250745ed6c50aa05",
+      "data_source": "Docker Engine API via Blood HTTP over Unix socket",
+      "docker_host": "unix:///var/run/docker.sock",
+      "load_log": "source=blood-api containers=40 ids_sha256=ebfb4defd773dbbb6789f48c4199559887219ff9151978514c484db55c3b0d37\nelapsed_ms=2\n",
+      "backend": "Blood UI 0.0.19 / wgpu-native 29 / XWayland",
+      "client_size": [
+        1000,
+        680
+      ],
+      "gpui_x11_scale_factor": null,
+      "shared_libraries": [
+        "/etc/ld.so.cache",
+        "/usr/lib/ld-linux-x86-64.so.2",
+        "/usr/lib/libEGL.so.1.1.0",
+        "/usr/lib/libEGL_mesa.so.0.0.0",
+        "/usr/lib/libGLX_nvidia.so.620.85.02",
+        "/usr/lib/libGLdispatch.so.0.0.0",
+        "/usr/lib/libLLVM.so.23.1",
+        "/usr/lib/libSPIRV-Tools.so",
+        "/usr/lib/libVkLayer_MESA_device_select.so",
+        "/usr/lib/libX11-xcb.so.1.0.0",
+        "/usr/lib/libX11.so.6.4.0",
+        "/usr/lib/libXau.so.6.0.0",
+        "/usr/lib/libXdmcp.so.6.0.0",
+        "/usr/lib/libXext.so.6.4.0",
+        "/usr/lib/libbrotlicommon.so.1.2.1",
+        "/usr/lib/libbrotlidec.so.1.2.1",
+        "/usr/lib/libbz2.so.1.0.8",
+        "/usr/lib/libc.so.6",
+        "/usr/lib/libdbus-1.so.3.38.5",
+        "/usr/lib/libdisplay-info.so.0.4.0",
+        "/usr/lib/libdl.so.2",
+        "/usr/lib/libdrm.so.2.134.0",
+        "/usr/lib/libdrm_amdgpu.so.1.134.0",
+        "/usr/lib/libdrm_intel.so.1.134.0",
+        "/usr/lib/libedit.so.0.0.78",
+        "/usr/lib/libelf-0.197.so",
+        "/usr/lib/libexpat.so.1.14.0",
+        "/usr/lib/libffi.so.8.5.3",
+        "/usr/lib/libfontconfig.so.1.17.0",
+        "/usr/lib/libfreetype.so.6.20.7",
+        "/usr/lib/libgallium-26.3.3-arch3.1.so",
+        "/usr/lib/libgbm.so.1.0.0",
+        "/usr/lib/libgcc_s.so.1",
+        "/usr/lib/libglib-2.0.so.0.9000.2",
+        "/usr/lib/libgraphite2.so.3.3.1",
+        "/usr/lib/libharfbuzz.so.0.61520.0",
+        "/usr/lib/libicudata.so.78.3",
+        "/usr/lib/libicuuc.so.78.3",
+        "/usr/lib/libm.so.6",
+        "/usr/lib/libncursesw.so.6.6",
+        "/usr/lib/libnvidia-allocator.so.620.85.02",
+        "/usr/lib/libnvidia-glcore.so.620.85.02",
+        "/usr/lib/libnvidia-glsi.so.620.85.02",
+        "/usr/lib/libnvidia-glvkspirv.so.620.85.02",
+        "/usr/lib/libnvidia-gpucomp.so.620.85.02",
+        "/usr/lib/libnvidia-tls.so.620.85.02",
+        "/usr/lib/libpciaccess.so.0.11.1",
+        "/usr/lib/libpcre2-8.so.0.17.0",
+        "/usr/lib/libpng16.so.16.50.0",
+        "/usr/lib/libpthread.so.0",
+        "/usr/lib/librt.so.1",
+        "/usr/lib/libsensors.so.5.0.0",
+        "/usr/lib/libstdc++.so.6.0.36",
+        "/usr/lib/libsystemd.so.0.45.0",
+        "/usr/lib/libudev.so.1.7.15",
+        "/usr/lib/libvulkan.so.1.4.370",
+        "/usr/lib/libvulkan_intel.so",
+        "/usr/lib/libvulkan_lvp.so",
+        "/usr/lib/libwayland-client.so.0.26.0",
+        "/usr/lib/libwgpu_native.so",
+        "/usr/lib/libxcb-dri3.so.0.1.0",
+        "/usr/lib/libxcb-glx.so.0.0.0",
+        "/usr/lib/libxcb-keysyms.so.1.0.0",
+        "/usr/lib/libxcb-present.so.0.0.0",
+        "/usr/lib/libxcb-randr.so.0.1.0",
+        "/usr/lib/libxcb-shm.so.0.0.0",
+        "/usr/lib/libxcb-sync.so.1.0.0",
+        "/usr/lib/libxcb-xfixes.so.0.0.0",
+        "/usr/lib/libxcb.so.1.1.0",
+        "/usr/lib/libxkbcommon.so.0.13.3",
+        "/usr/lib/libxml2.so.16.1.4",
+        "/usr/lib/libxshmfence.so.1.0.0",
+        "/usr/lib/libz.so.1.3.1.zlib-ng",
+        "/usr/lib/libzstd.so.1.6.0"
+      ],
+      "graphics_libraries": [
+        "/usr/lib/libEGL.so.1.1.0",
+        "/usr/lib/libEGL_mesa.so.0.0.0",
+        "/usr/lib/libGLX_nvidia.so.620.85.02",
+        "/usr/lib/libGLdispatch.so.0.0.0",
+        "/usr/lib/libvulkan.so.1.4.370",
+        "/usr/lib/libvulkan_intel.so",
+        "/usr/lib/libvulkan_lvp.so"
+      ],
+      "samples": [
+        {
+          "phase": "warmup",
+          "rss_bytes": 54161408,
+          "pss_bytes": 49893376,
+          "cpu_seconds": 0.05,
+          "processes": 1
+        },
+        {
+          "phase": "warmup",
+          "rss_bytes": 54165504,
+          "pss_bytes": 49897472,
+          "cpu_seconds": 0.05,
+          "processes": 1
+        },
+        {
+          "phase": "warmup",
+          "rss_bytes": 54165504,
+          "pss_bytes": 49897472,
+          "cpu_seconds": 0.3,
+          "processes": 1
+        },
+        {
+          "phase": "warmup",
+          "rss_bytes": 92176384,
+          "pss_bytes": 86712320,
+          "cpu_seconds": 0.51,
+          "processes": 1
+        },
+        {
+          "phase": "warmup",
+          "rss_bytes": 144441344,
+          "pss_bytes": 133085184,
+          "cpu_seconds": 0.62,
+          "processes": 1
+        },
+        {
+          "phase": "warmup",
+          "rss_bytes": 145133568,
+          "pss_bytes": 133792768,
+          "cpu_seconds": 0.62,
+          "processes": 1
+        },
+        {
+          "phase": "warmup",
+          "rss_bytes": 145133568,
+          "pss_bytes": 133792768,
+          "cpu_seconds": 0.62,
+          "processes": 1
+        },
+        {
+          "phase": "warmup",
+          "rss_bytes": 145133568,
+          "pss_bytes": 133792768,
+          "cpu_seconds": 0.62,
+          "processes": 1
+        },
+        {
+          "phase": "warmup",
+          "rss_bytes": 145133568,
+          "pss_bytes": 133789696,
+          "cpu_seconds": 0.62,
+          "processes": 1
+        },
+        {
+          "phase": "warmup",
+          "rss_bytes": 145133568,
+          "pss_bytes": 133789696,
+          "cpu_seconds": 0.62,
+          "processes": 1
+        },
+        {
+          "phase": "warmup",
+          "rss_bytes": 145133568,
+          "pss_bytes": 133789696,
+          "cpu_seconds": 0.62,
+          "processes": 1
+        },
+        {
+          "phase": "warmup",
+          "rss_bytes": 145133568,
+          "pss_bytes": 133789696,
+          "cpu_seconds": 0.62,
+          "processes": 1
+        },
+        {
+          "phase": "warmup",
+          "rss_bytes": 145133568,
+          "pss_bytes": 133785600,
+          "cpu_seconds": 0.62,
+          "processes": 1
+        },
+        {
+          "phase": "warmup",
+          "rss_bytes": 145133568,
+          "pss_bytes": 133787648,
+          "cpu_seconds": 0.62,
+          "processes": 1
+        },
+        {
+          "phase": "warmup",
+          "rss_bytes": 145133568,
+          "pss_bytes": 133792768,
+          "cpu_seconds": 0.62,
+          "processes": 1
+        },
+        {
+          "phase": "warmup",
+          "rss_bytes": 145133568,
+          "pss_bytes": 133792768,
+          "cpu_seconds": 0.62,
+          "processes": 1
+        },
+        {
+          "phase": "idle",
+          "rss_bytes": 145133568,
+          "pss_bytes": 133792768,
+          "cpu_seconds": 0.62,
+          "processes": 1
+        },
+        {
+          "phase": "idle",
+          "rss_bytes": 145133568,
+          "pss_bytes": 133792768,
+          "cpu_seconds": 0.62,
+          "processes": 1
+        },
+        {
+          "phase": "idle",
+          "rss_bytes": 145133568,
+          "pss_bytes": 133783552,
+          "cpu_seconds": 0.62,
+          "processes": 1
+        },
+        {
+          "phase": "idle",
+          "rss_bytes": 145133568,
+          "pss_bytes": 133773312,
+          "cpu_seconds": 0.62,
+          "processes": 1
+        },
+        {
+          "phase": "idle",
+          "rss_bytes": 145133568,
+          "pss_bytes": 133764096,
+          "cpu_seconds": 0.62,
+          "processes": 1
+        },
+        {
+          "phase": "idle",
+          "rss_bytes": 145133568,
+          "pss_bytes": 133774336,
+          "cpu_seconds": 0.62,
+          "processes": 1
+        },
+        {
+          "phase": "idle",
+          "rss_bytes": 145133568,
+          "pss_bytes": 133762048,
+          "cpu_seconds": 0.62,
+          "processes": 1
+        },
+        {
+          "phase": "idle",
+          "rss_bytes": 145133568,
+          "pss_bytes": 133762048,
+          "cpu_seconds": 0.62,
+          "processes": 1
+        },
+        {
+          "phase": "idle",
+          "rss_bytes": 145133568,
+          "pss_bytes": 133783552,
+          "cpu_seconds": 0.62,
+          "processes": 1
+        },
+        {
+          "phase": "idle",
+          "rss_bytes": 145133568,
+          "pss_bytes": 133776384,
+          "cpu_seconds": 0.62,
+          "processes": 1
+        },
+        {
+          "phase": "idle",
+          "rss_bytes": 145133568,
+          "pss_bytes": 133776384,
+          "cpu_seconds": 0.62,
+          "processes": 1
+        },
+        {
+          "phase": "idle",
+          "rss_bytes": 145133568,
+          "pss_bytes": 133776384,
+          "cpu_seconds": 0.62,
+          "processes": 1
+        },
+        {
+          "phase": "idle",
+          "rss_bytes": 145133568,
+          "pss_bytes": 133810176,
+          "cpu_seconds": 0.62,
+          "processes": 1
+        },
+        {
+          "phase": "idle",
+          "rss_bytes": 145133568,
+          "pss_bytes": 133810176,
+          "cpu_seconds": 0.62,
+          "processes": 1
+        },
+        {
+          "phase": "idle",
+          "rss_bytes": 145133568,
+          "pss_bytes": 133807104,
+          "cpu_seconds": 0.62,
+          "processes": 1
+        },
+        {
+          "phase": "idle",
+          "rss_bytes": 145133568,
+          "pss_bytes": 133810176,
+          "cpu_seconds": 0.62,
+          "processes": 1
+        },
+        {
+          "phase": "idle",
+          "rss_bytes": 145133568,
+          "pss_bytes": 133810176,
+          "cpu_seconds": 0.62,
+          "processes": 1
+        },
+        {
+          "phase": "idle",
+          "rss_bytes": 145133568,
+          "pss_bytes": 133810176,
+          "cpu_seconds": 0.62,
+          "processes": 1
+        },
+        {
+          "phase": "idle",
+          "rss_bytes": 145133568,
+          "pss_bytes": 133810176,
+          "cpu_seconds": 0.62,
+          "processes": 1
+        },
+        {
+          "phase": "idle",
+          "rss_bytes": 145133568,
+          "pss_bytes": 133810176,
+          "cpu_seconds": 0.62,
+          "processes": 1
+        },
+        {
+          "phase": "idle",
+          "rss_bytes": 145133568,
+          "pss_bytes": 133810176,
+          "cpu_seconds": 0.62,
+          "processes": 1
+        },
+        {
+          "phase": "idle",
+          "rss_bytes": 145133568,
+          "pss_bytes": 133810176,
+          "cpu_seconds": 0.62,
+          "processes": 1
+        },
+        {
+          "phase": "idle",
+          "rss_bytes": 145133568,
+          "pss_bytes": 133810176,
+          "cpu_seconds": 0.62,
+          "processes": 1
+        },
+        {
+          "phase": "idle",
+          "rss_bytes": 145133568,
+          "pss_bytes": 133810176,
+          "cpu_seconds": 0.62,
+          "processes": 1
+        },
+        {
+          "phase": "idle",
+          "rss_bytes": 145133568,
+          "pss_bytes": 133810176,
+          "cpu_seconds": 0.62,
+          "processes": 1
+        },
+        {
+          "phase": "idle",
+          "rss_bytes": 145133568,
+          "pss_bytes": 133810176,
+          "cpu_seconds": 0.62,
+          "processes": 1
+        },
+        {
+          "phase": "idle",
+          "rss_bytes": 145133568,
+          "pss_bytes": 133810176,
+          "cpu_seconds": 0.62,
+          "processes": 1
+        },
+        {
+          "phase": "idle",
+          "rss_bytes": 145133568,
+          "pss_bytes": 133810176,
+          "cpu_seconds": 0.62,
+          "processes": 1
+        },
+        {
+          "phase": "idle",
+          "rss_bytes": 145133568,
+          "pss_bytes": 133810176,
+          "cpu_seconds": 0.62,
+          "processes": 1
+        },
+        {
+          "phase": "idle",
+          "rss_bytes": 145133568,
+          "pss_bytes": 133810176,
+          "cpu_seconds": 0.62,
+          "processes": 1
+        },
+        {
+          "phase": "idle",
+          "rss_bytes": 145133568,
+          "pss_bytes": 133810176,
+          "cpu_seconds": 0.62,
+          "processes": 1
+        },
+        {
+          "phase": "idle",
+          "rss_bytes": 145133568,
+          "pss_bytes": 133810176,
+          "cpu_seconds": 0.62,
+          "processes": 1
+        },
+        {
+          "phase": "idle",
+          "rss_bytes": 145133568,
+          "pss_bytes": 133810176,
+          "cpu_seconds": 0.62,
+          "processes": 1
+        },
+        {
+          "phase": "idle",
+          "rss_bytes": 145133568,
+          "pss_bytes": 133810176,
+          "cpu_seconds": 0.62,
+          "processes": 1
+        },
+        {
+          "phase": "idle",
+          "rss_bytes": 145133568,
+          "pss_bytes": 133810176,
+          "cpu_seconds": 0.62,
+          "processes": 1
+        },
+        {
+          "phase": "idle",
+          "rss_bytes": 145133568,
+          "pss_bytes": 133810176,
+          "cpu_seconds": 0.62,
+          "processes": 1
+        },
+        {
+          "phase": "idle",
+          "rss_bytes": 145133568,
+          "pss_bytes": 133810176,
+          "cpu_seconds": 0.62,
+          "processes": 1
+        },
+        {
+          "phase": "idle",
+          "rss_bytes": 145133568,
+          "pss_bytes": 133810176,
+          "cpu_seconds": 0.62,
+          "processes": 1
+        },
+        {
+          "phase": "idle",
+          "rss_bytes": 145133568,
+          "pss_bytes": 133704704,
+          "cpu_seconds": 0.62,
+          "processes": 1
+        },
+        {
+          "phase": "idle",
+          "rss_bytes": 145133568,
+          "pss_bytes": 133708800,
+          "cpu_seconds": 0.62,
+          "processes": 1
+        }
+      ]
+    },
+    {
+      "name": "blood",
+      "run": 2,
+      "visible_after_seconds": 0.06324093299917877,
+      "warmup_seconds": 4,
+      "idle_seconds": 20.090944911004044,
+      "idle_cpu_percent_one_core": 0,
+      "idle_rss_median_bytes": 143400960,
+      "idle_pss_median_bytes": 131976704,
+      "sampled_peak_rss_bytes": 143400960,
+      "max_processes": 1,
+      "binary_bytes": 1819768,
+      "binary_sha256": "0e33acbcfed07bc5a427034ede6a719eb858d46dbd115832250745ed6c50aa05",
+      "data_source": "Docker Engine API via Blood HTTP over Unix socket",
+      "docker_host": "unix:///var/run/docker.sock",
+      "load_log": "source=blood-api containers=40 ids_sha256=ebfb4defd773dbbb6789f48c4199559887219ff9151978514c484db55c3b0d37\nelapsed_ms=2\n",
+      "backend": "Blood UI 0.0.19 / wgpu-native 29 / XWayland",
+      "client_size": [
+        1000,
+        680
+      ],
+      "gpui_x11_scale_factor": null,
+      "shared_libraries": [
+        "/etc/ld.so.cache",
+        "/usr/lib/ld-linux-x86-64.so.2",
+        "/usr/lib/libEGL.so.1.1.0",
+        "/usr/lib/libEGL_mesa.so.0.0.0",
+        "/usr/lib/libGLX_nvidia.so.620.85.02",
+        "/usr/lib/libGLdispatch.so.0.0.0",
+        "/usr/lib/libLLVM.so.23.1",
+        "/usr/lib/libSPIRV-Tools.so",
+        "/usr/lib/libVkLayer_MESA_device_select.so",
+        "/usr/lib/libX11-xcb.so.1.0.0",
+        "/usr/lib/libX11.so.6.4.0",
+        "/usr/lib/libXau.so.6.0.0",
+        "/usr/lib/libXdmcp.so.6.0.0",
+        "/usr/lib/libXext.so.6.4.0",
+        "/usr/lib/libbrotlicommon.so.1.2.1",
+        "/usr/lib/libbrotlidec.so.1.2.1",
+        "/usr/lib/libbz2.so.1.0.8",
+        "/usr/lib/libc.so.6",
+        "/usr/lib/libdbus-1.so.3.38.5",
+        "/usr/lib/libdisplay-info.so.0.4.0",
+        "/usr/lib/libdl.so.2",
+        "/usr/lib/libdrm.so.2.134.0",
+        "/usr/lib/libdrm_amdgpu.so.1.134.0",
+        "/usr/lib/libdrm_intel.so.1.134.0",
+        "/usr/lib/libedit.so.0.0.78",
+        "/usr/lib/libelf-0.197.so",
+        "/usr/lib/libexpat.so.1.14.0",
+        "/usr/lib/libffi.so.8.5.3",
+        "/usr/lib/libfontconfig.so.1.17.0",
+        "/usr/lib/libfreetype.so.6.20.7",
+        "/usr/lib/libgallium-26.3.3-arch3.1.so",
+        "/usr/lib/libgbm.so.1.0.0",
+        "/usr/lib/libgcc_s.so.1",
+        "/usr/lib/libglib-2.0.so.0.9000.2",
+        "/usr/lib/libgraphite2.so.3.3.1",
+        "/usr/lib/libharfbuzz.so.0.61520.0",
+        "/usr/lib/libicudata.so.78.3",
+        "/usr/lib/libicuuc.so.78.3",
+        "/usr/lib/libm.so.6",
+        "/usr/lib/libncursesw.so.6.6",
+        "/usr/lib/libnvidia-allocator.so.620.85.02",
+        "/usr/lib/libnvidia-glcore.so.620.85.02",
+        "/usr/lib/libnvidia-glsi.so.620.85.02",
+        "/usr/lib/libnvidia-glvkspirv.so.620.85.02",
+        "/usr/lib/libnvidia-gpucomp.so.620.85.02",
+        "/usr/lib/libnvidia-tls.so.620.85.02",
+        "/usr/lib/libpciaccess.so.0.11.1",
+        "/usr/lib/libpcre2-8.so.0.17.0",
+        "/usr/lib/libpng16.so.16.50.0",
+        "/usr/lib/libpthread.so.0",
+        "/usr/lib/librt.so.1",
+        "/usr/lib/libsensors.so.5.0.0",
+        "/usr/lib/libstdc++.so.6.0.36",
+        "/usr/lib/libsystemd.so.0.45.0",
+        "/usr/lib/libudev.so.1.7.15",
+        "/usr/lib/libvulkan.so.1.4.370",
+        "/usr/lib/libvulkan_intel.so",
+        "/usr/lib/libvulkan_lvp.so",
+        "/usr/lib/libwayland-client.so.0.26.0",
+        "/usr/lib/libwgpu_native.so",
+        "/usr/lib/libxcb-dri3.so.0.1.0",
+        "/usr/lib/libxcb-glx.so.0.0.0",
+        "/usr/lib/libxcb-keysyms.so.1.0.0",
+        "/usr/lib/libxcb-present.so.0.0.0",
+        "/usr/lib/libxcb-randr.so.0.1.0",
+        "/usr/lib/libxcb-shm.so.0.0.0",
+        "/usr/lib/libxcb-sync.so.1.0.0",
+        "/usr/lib/libxcb-xfixes.so.0.0.0",
+        "/usr/lib/libxcb.so.1.1.0",
+        "/usr/lib/libxkbcommon.so.0.13.3",
+        "/usr/lib/libxml2.so.16.1.4",
+        "/usr/lib/libxshmfence.so.1.0.0",
+        "/usr/lib/libz.so.1.3.1.zlib-ng",
+        "/usr/lib/libzstd.so.1.6.0"
+      ],
+      "graphics_libraries": [
+        "/usr/lib/libEGL.so.1.1.0",
+        "/usr/lib/libEGL_mesa.so.0.0.0",
+        "/usr/lib/libGLX_nvidia.so.620.85.02",
+        "/usr/lib/libGLdispatch.so.0.0.0",
+        "/usr/lib/libvulkan.so.1.4.370",
+        "/usr/lib/libvulkan_intel.so",
+        "/usr/lib/libvulkan_lvp.so"
+      ],
+      "samples": [
+        {
+          "phase": "warmup",
+          "rss_bytes": 123527168,
+          "pss_bytes": 117444608,
+          "cpu_seconds": 0.1,
+          "processes": 1
+        },
+        {
+          "phase": "warmup",
+          "rss_bytes": 143400960,
+          "pss_bytes": 131980288,
+          "cpu_seconds": 0.13,
+          "processes": 1
+        },
+        {
+          "phase": "warmup",
+          "rss_bytes": 143400960,
+          "pss_bytes": 131980288,
+          "cpu_seconds": 0.13,
+          "processes": 1
+        },
+        {
+          "phase": "warmup",
+          "rss_bytes": 143400960,
+          "pss_bytes": 131980288,
+          "cpu_seconds": 0.13,
+          "processes": 1
+        },
+        {
+          "phase": "warmup",
+          "rss_bytes": 143400960,
+          "pss_bytes": 131980288,
+          "cpu_seconds": 0.13,
+          "processes": 1
+        },
+        {
+          "phase": "warmup",
+          "rss_bytes": 143400960,
+          "pss_bytes": 131980288,
+          "cpu_seconds": 0.13,
+          "processes": 1
+        },
+        {
+          "phase": "warmup",
+          "rss_bytes": 143400960,
+          "pss_bytes": 131980288,
+          "cpu_seconds": 0.13,
+          "processes": 1
+        },
+        {
+          "phase": "warmup",
+          "rss_bytes": 143400960,
+          "pss_bytes": 131980288,
+          "cpu_seconds": 0.13,
+          "processes": 1
+        },
+        {
+          "phase": "warmup",
+          "rss_bytes": 143400960,
+          "pss_bytes": 131980288,
+          "cpu_seconds": 0.13,
+          "processes": 1
+        },
+        {
+          "phase": "warmup",
+          "rss_bytes": 143400960,
+          "pss_bytes": 131980288,
+          "cpu_seconds": 0.13,
+          "processes": 1
+        },
+        {
+          "phase": "warmup",
+          "rss_bytes": 143400960,
+          "pss_bytes": 131980288,
+          "cpu_seconds": 0.13,
+          "processes": 1
+        },
+        {
+          "phase": "warmup",
+          "rss_bytes": 143400960,
+          "pss_bytes": 131977216,
+          "cpu_seconds": 0.13,
+          "processes": 1
+        },
+        {
+          "phase": "warmup",
+          "rss_bytes": 143400960,
+          "pss_bytes": 131980288,
+          "cpu_seconds": 0.13,
+          "processes": 1
+        },
+        {
+          "phase": "warmup",
+          "rss_bytes": 143400960,
+          "pss_bytes": 131978240,
+          "cpu_seconds": 0.13,
+          "processes": 1
+        },
+        {
+          "phase": "warmup",
+          "rss_bytes": 143400960,
+          "pss_bytes": 131978240,
+          "cpu_seconds": 0.13,
+          "processes": 1
+        },
+        {
+          "phase": "warmup",
+          "rss_bytes": 143400960,
+          "pss_bytes": 131978240,
+          "cpu_seconds": 0.13,
+          "processes": 1
+        },
+        {
+          "phase": "idle",
+          "rss_bytes": 143400960,
+          "pss_bytes": 131978240,
+          "cpu_seconds": 0.13,
+          "processes": 1
+        },
+        {
+          "phase": "idle",
+          "rss_bytes": 143400960,
+          "pss_bytes": 131975168,
+          "cpu_seconds": 0.13,
+          "processes": 1
+        },
+        {
+          "phase": "idle",
+          "rss_bytes": 143400960,
+          "pss_bytes": 131980288,
+          "cpu_seconds": 0.13,
+          "processes": 1
+        },
+        {
+          "phase": "idle",
+          "rss_bytes": 143400960,
+          "pss_bytes": 131980288,
+          "cpu_seconds": 0.13,
+          "processes": 1
+        },
+        {
+          "phase": "idle",
+          "rss_bytes": 143400960,
+          "pss_bytes": 131980288,
+          "cpu_seconds": 0.13,
+          "processes": 1
+        },
+        {
+          "phase": "idle",
+          "rss_bytes": 143400960,
+          "pss_bytes": 131978240,
+          "cpu_seconds": 0.13,
+          "processes": 1
+        },
+        {
+          "phase": "idle",
+          "rss_bytes": 143400960,
+          "pss_bytes": 131974144,
+          "cpu_seconds": 0.13,
+          "processes": 1
+        },
+        {
+          "phase": "idle",
+          "rss_bytes": 143400960,
+          "pss_bytes": 131974144,
+          "cpu_seconds": 0.13,
+          "processes": 1
+        },
+        {
+          "phase": "idle",
+          "rss_bytes": 143400960,
+          "pss_bytes": 131974144,
+          "cpu_seconds": 0.13,
+          "processes": 1
+        },
+        {
+          "phase": "idle",
+          "rss_bytes": 143400960,
+          "pss_bytes": 131977216,
+          "cpu_seconds": 0.13,
+          "processes": 1
+        },
+        {
+          "phase": "idle",
+          "rss_bytes": 143400960,
+          "pss_bytes": 131972096,
+          "cpu_seconds": 0.13,
+          "processes": 1
+        },
+        {
+          "phase": "idle",
+          "rss_bytes": 143400960,
+          "pss_bytes": 131972096,
+          "cpu_seconds": 0.13,
+          "processes": 1
+        },
+        {
+          "phase": "idle",
+          "rss_bytes": 143400960,
+          "pss_bytes": 131980288,
+          "cpu_seconds": 0.13,
+          "processes": 1
+        },
+        {
+          "phase": "idle",
+          "rss_bytes": 143400960,
+          "pss_bytes": 131973120,
+          "cpu_seconds": 0.13,
+          "processes": 1
+        },
+        {
+          "phase": "idle",
+          "rss_bytes": 143400960,
+          "pss_bytes": 131973120,
+          "cpu_seconds": 0.13,
+          "processes": 1
+        },
+        {
+          "phase": "idle",
+          "rss_bytes": 143400960,
+          "pss_bytes": 131973120,
+          "cpu_seconds": 0.13,
+          "processes": 1
+        },
+        {
+          "phase": "idle",
+          "rss_bytes": 143400960,
+          "pss_bytes": 131970048,
+          "cpu_seconds": 0.13,
+          "processes": 1
+        },
+        {
+          "phase": "idle",
+          "rss_bytes": 143400960,
+          "pss_bytes": 131970048,
+          "cpu_seconds": 0.13,
+          "processes": 1
+        },
+        {
+          "phase": "idle",
+          "rss_bytes": 143400960,
+          "pss_bytes": 131970048,
+          "cpu_seconds": 0.13,
+          "processes": 1
+        },
+        {
+          "phase": "idle",
+          "rss_bytes": 143400960,
+          "pss_bytes": 131947520,
+          "cpu_seconds": 0.13,
+          "processes": 1
+        },
+        {
+          "phase": "idle",
+          "rss_bytes": 143400960,
+          "pss_bytes": 131974144,
+          "cpu_seconds": 0.13,
+          "processes": 1
+        },
+        {
+          "phase": "idle",
+          "rss_bytes": 143400960,
+          "pss_bytes": 131974144,
+          "cpu_seconds": 0.13,
+          "processes": 1
+        },
+        {
+          "phase": "idle",
+          "rss_bytes": 143400960,
+          "pss_bytes": 131974144,
+          "cpu_seconds": 0.13,
+          "processes": 1
+        },
+        {
+          "phase": "idle",
+          "rss_bytes": 143400960,
+          "pss_bytes": 131980288,
+          "cpu_seconds": 0.13,
+          "processes": 1
+        },
+        {
+          "phase": "idle",
+          "rss_bytes": 143400960,
+          "pss_bytes": 131980288,
+          "cpu_seconds": 0.13,
+          "processes": 1
+        },
+        {
+          "phase": "idle",
+          "rss_bytes": 143400960,
+          "pss_bytes": 131980288,
+          "cpu_seconds": 0.13,
+          "processes": 1
+        },
+        {
+          "phase": "idle",
+          "rss_bytes": 143400960,
+          "pss_bytes": 131980288,
+          "cpu_seconds": 0.13,
+          "processes": 1
+        },
+        {
+          "phase": "idle",
+          "rss_bytes": 143400960,
+          "pss_bytes": 131978240,
+          "cpu_seconds": 0.13,
+          "processes": 1
+        },
+        {
+          "phase": "idle",
+          "rss_bytes": 143400960,
+          "pss_bytes": 131943424,
+          "cpu_seconds": 0.13,
+          "processes": 1
+        },
+        {
+          "phase": "idle",
+          "rss_bytes": 143400960,
+          "pss_bytes": 131975168,
+          "cpu_seconds": 0.13,
+          "processes": 1
+        },
+        {
+          "phase": "idle",
+          "rss_bytes": 143400960,
+          "pss_bytes": 131975168,
+          "cpu_seconds": 0.13,
+          "processes": 1
+        },
+        {
+          "phase": "idle",
+          "rss_bytes": 143400960,
+          "pss_bytes": 131980288,
+          "cpu_seconds": 0.13,
+          "processes": 1
+        },
+        {
+          "phase": "idle",
+          "rss_bytes": 143400960,
+          "pss_bytes": 131978240,
+          "cpu_seconds": 0.13,
+          "processes": 1
+        },
+        {
+          "phase": "idle",
+          "rss_bytes": 143400960,
+          "pss_bytes": 131976192,
+          "cpu_seconds": 0.13,
+          "processes": 1
+        },
+        {
+          "phase": "idle",
+          "rss_bytes": 143400960,
+          "pss_bytes": 131978240,
+          "cpu_seconds": 0.13,
+          "processes": 1
+        },
+        {
+          "phase": "idle",
+          "rss_bytes": 143400960,
+          "pss_bytes": 131978240,
+          "cpu_seconds": 0.13,
+          "processes": 1
+        },
+        {
+          "phase": "idle",
+          "rss_bytes": 143400960,
+          "pss_bytes": 131978240,
+          "cpu_seconds": 0.13,
+          "processes": 1
+        },
+        {
+          "phase": "idle",
+          "rss_bytes": 143400960,
+          "pss_bytes": 131978240,
+          "cpu_seconds": 0.13,
+          "processes": 1
+        },
+        {
+          "phase": "idle",
+          "rss_bytes": 143400960,
+          "pss_bytes": 131978240,
+          "cpu_seconds": 0.13,
+          "processes": 1
+        },
+        {
+          "phase": "idle",
+          "rss_bytes": 143400960,
+          "pss_bytes": 131985408,
+          "cpu_seconds": 0.13,
+          "processes": 1
+        }
+      ]
+    },
+    {
+      "name": "blood",
+      "run": 3,
+      "visible_after_seconds": 0.05605966201983392,
+      "warmup_seconds": 4,
+      "idle_seconds": 20.09317639202345,
+      "idle_cpu_percent_one_core": 0,
+      "idle_rss_median_bytes": 143323136,
+      "idle_pss_median_bytes": 131981312,
+      "sampled_peak_rss_bytes": 143323136,
+      "max_processes": 1,
+      "binary_bytes": 1819768,
+      "binary_sha256": "0e33acbcfed07bc5a427034ede6a719eb858d46dbd115832250745ed6c50aa05",
+      "data_source": "Docker Engine API via Blood HTTP over Unix socket",
+      "docker_host": "unix:///var/run/docker.sock",
+      "load_log": "source=blood-api containers=40 ids_sha256=ebfb4defd773dbbb6789f48c4199559887219ff9151978514c484db55c3b0d37\nelapsed_ms=3\n",
+      "backend": "Blood UI 0.0.19 / wgpu-native 29 / XWayland",
+      "client_size": [
+        1000,
+        680
+      ],
+      "gpui_x11_scale_factor": null,
+      "shared_libraries": [
+        "/etc/ld.so.cache",
+        "/usr/lib/ld-linux-x86-64.so.2",
+        "/usr/lib/libEGL.so.1.1.0",
+        "/usr/lib/libEGL_mesa.so.0.0.0",
+        "/usr/lib/libGLX_nvidia.so.620.85.02",
+        "/usr/lib/libGLdispatch.so.0.0.0",
+        "/usr/lib/libLLVM.so.23.1",
+        "/usr/lib/libSPIRV-Tools.so",
+        "/usr/lib/libVkLayer_MESA_device_select.so",
+        "/usr/lib/libX11-xcb.so.1.0.0",
+        "/usr/lib/libX11.so.6.4.0",
+        "/usr/lib/libXau.so.6.0.0",
+        "/usr/lib/libXdmcp.so.6.0.0",
+        "/usr/lib/libXext.so.6.4.0",
+        "/usr/lib/libbrotlicommon.so.1.2.1",
+        "/usr/lib/libbrotlidec.so.1.2.1",
+        "/usr/lib/libbz2.so.1.0.8",
+        "/usr/lib/libc.so.6",
+        "/usr/lib/libdbus-1.so.3.38.5",
+        "/usr/lib/libdisplay-info.so.0.4.0",
+        "/usr/lib/libdl.so.2",
+        "/usr/lib/libdrm.so.2.134.0",
+        "/usr/lib/libdrm_amdgpu.so.1.134.0",
+        "/usr/lib/libdrm_intel.so.1.134.0",
+        "/usr/lib/libedit.so.0.0.78",
+        "/usr/lib/libelf-0.197.so",
+        "/usr/lib/libexpat.so.1.14.0",
+        "/usr/lib/libffi.so.8.5.3",
+        "/usr/lib/libfontconfig.so.1.17.0",
+        "/usr/lib/libfreetype.so.6.20.7",
+        "/usr/lib/libgallium-26.3.3-arch3.1.so",
+        "/usr/lib/libgbm.so.1.0.0",
+        "/usr/lib/libgcc_s.so.1",
+        "/usr/lib/libglib-2.0.so.0.9000.2",
+        "/usr/lib/libgraphite2.so.3.3.1",
+        "/usr/lib/libharfbuzz.so.0.61520.0",
+        "/usr/lib/libicudata.so.78.3",
+        "/usr/lib/libicuuc.so.78.3",
+        "/usr/lib/libm.so.6",
+        "/usr/lib/libncursesw.so.6.6",
+        "/usr/lib/libnvidia-allocator.so.620.85.02",
+        "/usr/lib/libnvidia-glcore.so.620.85.02",
+        "/usr/lib/libnvidia-glsi.so.620.85.02",
+        "/usr/lib/libnvidia-glvkspirv.so.620.85.02",
+        "/usr/lib/libnvidia-gpucomp.so.620.85.02",
+        "/usr/lib/libnvidia-tls.so.620.85.02",
+        "/usr/lib/libpciaccess.so.0.11.1",
+        "/usr/lib/libpcre2-8.so.0.17.0",
+        "/usr/lib/libpng16.so.16.50.0",
+        "/usr/lib/libpthread.so.0",
+        "/usr/lib/librt.so.1",
+        "/usr/lib/libsensors.so.5.0.0",
+        "/usr/lib/libstdc++.so.6.0.36",
+        "/usr/lib/libsystemd.so.0.45.0",
+        "/usr/lib/libudev.so.1.7.15",
+        "/usr/lib/libvulkan.so.1.4.370",
+        "/usr/lib/libvulkan_intel.so",
+        "/usr/lib/libvulkan_lvp.so",
+        "/usr/lib/libwayland-client.so.0.26.0",
+        "/usr/lib/libwgpu_native.so",
+        "/usr/lib/libxcb-dri3.so.0.1.0",
+        "/usr/lib/libxcb-glx.so.0.0.0",
+        "/usr/lib/libxcb-keysyms.so.1.0.0",
+        "/usr/lib/libxcb-present.so.0.0.0",
+        "/usr/lib/libxcb-randr.so.0.1.0",
+        "/usr/lib/libxcb-shm.so.0.0.0",
+        "/usr/lib/libxcb-sync.so.1.0.0",
+        "/usr/lib/libxcb-xfixes.so.0.0.0",
+        "/usr/lib/libxcb.so.1.1.0",
+        "/usr/lib/libxkbcommon.so.0.13.3",
+        "/usr/lib/libxml2.so.16.1.4",
+        "/usr/lib/libxshmfence.so.1.0.0",
+        "/usr/lib/libz.so.1.3.1.zlib-ng",
+        "/usr/lib/libzstd.so.1.6.0"
+      ],
+      "graphics_libraries": [
+        "/usr/lib/libEGL.so.1.1.0",
+        "/usr/lib/libEGL_mesa.so.0.0.0",
+        "/usr/lib/libGLX_nvidia.so.620.85.02",
+        "/usr/lib/libGLdispatch.so.0.0.0",
+        "/usr/lib/libvulkan.so.1.4.370",
+        "/usr/lib/libvulkan_intel.so",
+        "/usr/lib/libvulkan_lvp.so"
+      ],
+      "samples": [
+        {
+          "phase": "warmup",
+          "rss_bytes": 135942144,
+          "pss_bytes": 128123904,
+          "cpu_seconds": 0.11,
+          "processes": 1
+        },
+        {
+          "phase": "warmup",
+          "rss_bytes": 143323136,
+          "pss_bytes": 131981312,
+          "cpu_seconds": 0.12,
+          "processes": 1
+        },
+        {
+          "phase": "warmup",
+          "rss_bytes": 143323136,
+          "pss_bytes": 131981312,
+          "cpu_seconds": 0.12,
+          "processes": 1
+        },
+        {
+          "phase": "warmup",
+          "rss_bytes": 143323136,
+          "pss_bytes": 131981312,
+          "cpu_seconds": 0.12,
+          "processes": 1
+        },
+        {
+          "phase": "warmup",
+          "rss_bytes": 143323136,
+          "pss_bytes": 131981312,
+          "cpu_seconds": 0.12,
+          "processes": 1
+        },
+        {
+          "phase": "warmup",
+          "rss_bytes": 143323136,
+          "pss_bytes": 131981312,
+          "cpu_seconds": 0.12,
+          "processes": 1
+        },
+        {
+          "phase": "warmup",
+          "rss_bytes": 143323136,
+          "pss_bytes": 131981312,
+          "cpu_seconds": 0.12,
+          "processes": 1
+        },
+        {
+          "phase": "warmup",
+          "rss_bytes": 143323136,
+          "pss_bytes": 131981312,
+          "cpu_seconds": 0.12,
+          "processes": 1
+        },
+        {
+          "phase": "warmup",
+          "rss_bytes": 143323136,
+          "pss_bytes": 131981312,
+          "cpu_seconds": 0.12,
+          "processes": 1
+        },
+        {
+          "phase": "warmup",
+          "rss_bytes": 143323136,
+          "pss_bytes": 131981312,
+          "cpu_seconds": 0.12,
+          "processes": 1
+        },
+        {
+          "phase": "warmup",
+          "rss_bytes": 143323136,
+          "pss_bytes": 131981312,
+          "cpu_seconds": 0.12,
+          "processes": 1
+        },
+        {
+          "phase": "warmup",
+          "rss_bytes": 143323136,
+          "pss_bytes": 131981312,
+          "cpu_seconds": 0.12,
+          "processes": 1
+        },
+        {
+          "phase": "warmup",
+          "rss_bytes": 143323136,
+          "pss_bytes": 131981312,
+          "cpu_seconds": 0.12,
+          "processes": 1
+        },
+        {
+          "phase": "warmup",
+          "rss_bytes": 143323136,
+          "pss_bytes": 131981312,
+          "cpu_seconds": 0.12,
+          "processes": 1
+        },
+        {
+          "phase": "warmup",
+          "rss_bytes": 143323136,
+          "pss_bytes": 131981312,
+          "cpu_seconds": 0.12,
+          "processes": 1
+        },
+        {
+          "phase": "warmup",
+          "rss_bytes": 143323136,
+          "pss_bytes": 131981312,
+          "cpu_seconds": 0.12,
+          "processes": 1
+        },
+        {
+          "phase": "idle",
+          "rss_bytes": 143323136,
+          "pss_bytes": 131981312,
+          "cpu_seconds": 0.12,
+          "processes": 1
+        },
+        {
+          "phase": "idle",
+          "rss_bytes": 143323136,
+          "pss_bytes": 131981312,
+          "cpu_seconds": 0.12,
+          "processes": 1
+        },
+        {
+          "phase": "idle",
+          "rss_bytes": 143323136,
+          "pss_bytes": 131981312,
+          "cpu_seconds": 0.12,
+          "processes": 1
+        },
+        {
+          "phase": "idle",
+          "rss_bytes": 143323136,
+          "pss_bytes": 131981312,
+          "cpu_seconds": 0.12,
+          "processes": 1
+        },
+        {
+          "phase": "idle",
+          "rss_bytes": 143323136,
+          "pss_bytes": 131981312,
+          "cpu_seconds": 0.12,
+          "processes": 1
+        },
+        {
+          "phase": "idle",
+          "rss_bytes": 143323136,
+          "pss_bytes": 131981312,
+          "cpu_seconds": 0.12,
+          "processes": 1
+        },
+        {
+          "phase": "idle",
+          "rss_bytes": 143323136,
+          "pss_bytes": 131981312,
+          "cpu_seconds": 0.12,
+          "processes": 1
+        },
+        {
+          "phase": "idle",
+          "rss_bytes": 143323136,
+          "pss_bytes": 131981312,
+          "cpu_seconds": 0.12,
+          "processes": 1
+        },
+        {
+          "phase": "idle",
+          "rss_bytes": 143323136,
+          "pss_bytes": 131981312,
+          "cpu_seconds": 0.12,
+          "processes": 1
+        },
+        {
+          "phase": "idle",
+          "rss_bytes": 143323136,
+          "pss_bytes": 131981312,
+          "cpu_seconds": 0.12,
+          "processes": 1
+        },
+        {
+          "phase": "idle",
+          "rss_bytes": 143323136,
+          "pss_bytes": 131981312,
+          "cpu_seconds": 0.12,
+          "processes": 1
+        },
+        {
+          "phase": "idle",
+          "rss_bytes": 143323136,
+          "pss_bytes": 131981312,
+          "cpu_seconds": 0.12,
+          "processes": 1
+        },
+        {
+          "phase": "idle",
+          "rss_bytes": 143323136,
+          "pss_bytes": 131981312,
+          "cpu_seconds": 0.12,
+          "processes": 1
+        },
+        {
+          "phase": "idle",
+          "rss_bytes": 143323136,
+          "pss_bytes": 131981312,
+          "cpu_seconds": 0.12,
+          "processes": 1
+        },
+        {
+          "phase": "idle",
+          "rss_bytes": 143323136,
+          "pss_bytes": 131981312,
+          "cpu_seconds": 0.12,
+          "processes": 1
+        },
+        {
+          "phase": "idle",
+          "rss_bytes": 143323136,
+          "pss_bytes": 131981312,
+          "cpu_seconds": 0.12,
+          "processes": 1
+        },
+        {
+          "phase": "idle",
+          "rss_bytes": 143323136,
+          "pss_bytes": 131981312,
+          "cpu_seconds": 0.12,
+          "processes": 1
+        },
+        {
+          "phase": "idle",
+          "rss_bytes": 143323136,
+          "pss_bytes": 131981312,
+          "cpu_seconds": 0.12,
+          "processes": 1
+        },
+        {
+          "phase": "idle",
+          "rss_bytes": 143323136,
+          "pss_bytes": 131981312,
+          "cpu_seconds": 0.12,
+          "processes": 1
+        },
+        {
+          "phase": "idle",
+          "rss_bytes": 143323136,
+          "pss_bytes": 131981312,
+          "cpu_seconds": 0.12,
+          "processes": 1
+        },
+        {
+          "phase": "idle",
+          "rss_bytes": 143323136,
+          "pss_bytes": 131981312,
+          "cpu_seconds": 0.12,
+          "processes": 1
+        },
+        {
+          "phase": "idle",
+          "rss_bytes": 143323136,
+          "pss_bytes": 131979264,
+          "cpu_seconds": 0.12,
+          "processes": 1
+        },
+        {
+          "phase": "idle",
+          "rss_bytes": 143323136,
+          "pss_bytes": 131979264,
+          "cpu_seconds": 0.12,
+          "processes": 1
+        },
+        {
+          "phase": "idle",
+          "rss_bytes": 143323136,
+          "pss_bytes": 131979264,
+          "cpu_seconds": 0.12,
+          "processes": 1
+        },
+        {
+          "phase": "idle",
+          "rss_bytes": 143323136,
+          "pss_bytes": 131979264,
+          "cpu_seconds": 0.12,
+          "processes": 1
+        },
+        {
+          "phase": "idle",
+          "rss_bytes": 143323136,
+          "pss_bytes": 131979264,
+          "cpu_seconds": 0.12,
+          "processes": 1
+        },
+        {
+          "phase": "idle",
+          "rss_bytes": 143323136,
+          "pss_bytes": 131957760,
+          "cpu_seconds": 0.12,
+          "processes": 1
+        },
+        {
+          "phase": "idle",
+          "rss_bytes": 143323136,
+          "pss_bytes": 131979264,
+          "cpu_seconds": 0.12,
+          "processes": 1
+        },
+        {
+          "phase": "idle",
+          "rss_bytes": 143323136,
+          "pss_bytes": 131976192,
+          "cpu_seconds": 0.12,
+          "processes": 1
+        },
+        {
+          "phase": "idle",
+          "rss_bytes": 143323136,
+          "pss_bytes": 131976192,
+          "cpu_seconds": 0.12,
+          "processes": 1
+        },
+        {
+          "phase": "idle",
+          "rss_bytes": 143323136,
+          "pss_bytes": 131979264,
+          "cpu_seconds": 0.12,
+          "processes": 1
+        },
+        {
+          "phase": "idle",
+          "rss_bytes": 143323136,
+          "pss_bytes": 131979264,
+          "cpu_seconds": 0.12,
+          "processes": 1
+        },
+        {
+          "phase": "idle",
+          "rss_bytes": 143323136,
+          "pss_bytes": 131979264,
+          "cpu_seconds": 0.12,
+          "processes": 1
+        },
+        {
+          "phase": "idle",
+          "rss_bytes": 143323136,
+          "pss_bytes": 131979264,
+          "cpu_seconds": 0.12,
+          "processes": 1
+        },
+        {
+          "phase": "idle",
+          "rss_bytes": 143323136,
+          "pss_bytes": 131979264,
+          "cpu_seconds": 0.12,
+          "processes": 1
+        },
+        {
+          "phase": "idle",
+          "rss_bytes": 143323136,
+          "pss_bytes": 131975168,
+          "cpu_seconds": 0.12,
+          "processes": 1
+        },
+        {
+          "phase": "idle",
+          "rss_bytes": 143323136,
+          "pss_bytes": 131972096,
+          "cpu_seconds": 0.12,
+          "processes": 1
+        },
+        {
+          "phase": "idle",
+          "rss_bytes": 143323136,
+          "pss_bytes": 131974144,
+          "cpu_seconds": 0.12,
+          "processes": 1
+        },
+        {
+          "phase": "idle",
+          "rss_bytes": 143323136,
+          "pss_bytes": 131974144,
+          "cpu_seconds": 0.12,
+          "processes": 1
+        },
+        {
+          "phase": "idle",
+          "rss_bytes": 143323136,
+          "pss_bytes": 131952640,
+          "cpu_seconds": 0.12,
+          "processes": 1
+        }
+      ]
+    },
+    {
+      "name": "blood-static",
+      "run": 1,
+      "visible_after_seconds": 0.11147464800160378,
+      "warmup_seconds": 4,
+      "idle_seconds": 20.090050832019188,
+      "idle_cpu_percent_one_core": 0,
+      "idle_rss_median_bytes": 143110144,
+      "idle_pss_median_bytes": 131646464,
+      "sampled_peak_rss_bytes": 143110144,
+      "max_processes": 1,
+      "binary_bytes": 8975432,
+      "binary_sha256": "cb841f5c5666cb5cfe35b657213850a78f6326d2757d821e7fe05a0741110c90",
+      "data_source": "Docker Engine API via Blood HTTP over Unix socket",
+      "docker_host": "unix:///var/run/docker.sock",
+      "load_log": "source=blood-api containers=40 ids_sha256=ebfb4defd773dbbb6789f48c4199559887219ff9151978514c484db55c3b0d37\nelapsed_ms=2\n",
+      "backend": "Blood UI 0.0.19 / wgpu-native 29 / XWayland",
+      "client_size": [
+        1000,
+        680
+      ],
+      "gpui_x11_scale_factor": null,
+      "shared_libraries": [
+        "/etc/ld.so.cache",
+        "/usr/lib/ld-linux-x86-64.so.2",
+        "/usr/lib/libEGL.so.1.1.0",
+        "/usr/lib/libEGL_mesa.so.0.0.0",
+        "/usr/lib/libGLX_nvidia.so.620.85.02",
+        "/usr/lib/libGLdispatch.so.0.0.0",
+        "/usr/lib/libLLVM.so.23.1",
+        "/usr/lib/libSPIRV-Tools.so",
+        "/usr/lib/libVkLayer_MESA_device_select.so",
+        "/usr/lib/libX11-xcb.so.1.0.0",
+        "/usr/lib/libX11.so.6.4.0",
+        "/usr/lib/libXau.so.6.0.0",
+        "/usr/lib/libXdmcp.so.6.0.0",
+        "/usr/lib/libXext.so.6.4.0",
+        "/usr/lib/libbrotlicommon.so.1.2.1",
+        "/usr/lib/libbrotlidec.so.1.2.1",
+        "/usr/lib/libbz2.so.1.0.8",
+        "/usr/lib/libc.so.6",
+        "/usr/lib/libdbus-1.so.3.38.5",
+        "/usr/lib/libdisplay-info.so.0.4.0",
+        "/usr/lib/libdl.so.2",
+        "/usr/lib/libdrm.so.2.134.0",
+        "/usr/lib/libdrm_amdgpu.so.1.134.0",
+        "/usr/lib/libdrm_intel.so.1.134.0",
+        "/usr/lib/libedit.so.0.0.78",
+        "/usr/lib/libelf-0.197.so",
+        "/usr/lib/libexpat.so.1.14.0",
+        "/usr/lib/libffi.so.8.5.3",
+        "/usr/lib/libfontconfig.so.1.17.0",
+        "/usr/lib/libfreetype.so.6.20.7",
+        "/usr/lib/libgallium-26.3.3-arch3.1.so",
+        "/usr/lib/libgbm.so.1.0.0",
+        "/usr/lib/libgcc_s.so.1",
+        "/usr/lib/libglib-2.0.so.0.9000.2",
+        "/usr/lib/libgraphite2.so.3.3.1",
+        "/usr/lib/libharfbuzz.so.0.61520.0",
+        "/usr/lib/libicudata.so.78.3",
+        "/usr/lib/libicuuc.so.78.3",
+        "/usr/lib/libm.so.6",
+        "/usr/lib/libncursesw.so.6.6",
+        "/usr/lib/libnvidia-allocator.so.620.85.02",
+        "/usr/lib/libnvidia-glcore.so.620.85.02",
+        "/usr/lib/libnvidia-glsi.so.620.85.02",
+        "/usr/lib/libnvidia-glvkspirv.so.620.85.02",
+        "/usr/lib/libnvidia-gpucomp.so.620.85.02",
+        "/usr/lib/libnvidia-tls.so.620.85.02",
+        "/usr/lib/libpciaccess.so.0.11.1",
+        "/usr/lib/libpcre2-8.so.0.17.0",
+        "/usr/lib/libpng16.so.16.50.0",
+        "/usr/lib/libpthread.so.0",
+        "/usr/lib/librt.so.1",
+        "/usr/lib/libsensors.so.5.0.0",
+        "/usr/lib/libstdc++.so.6.0.36",
+        "/usr/lib/libsystemd.so.0.45.0",
+        "/usr/lib/libudev.so.1.7.15",
+        "/usr/lib/libvulkan.so.1.4.370",
+        "/usr/lib/libvulkan_intel.so",
+        "/usr/lib/libvulkan_lvp.so",
+        "/usr/lib/libwayland-client.so.0.26.0",
+        "/usr/lib/libxcb-dri3.so.0.1.0",
+        "/usr/lib/libxcb-glx.so.0.0.0",
+        "/usr/lib/libxcb-keysyms.so.1.0.0",
+        "/usr/lib/libxcb-present.so.0.0.0",
+        "/usr/lib/libxcb-randr.so.0.1.0",
+        "/usr/lib/libxcb-shm.so.0.0.0",
+        "/usr/lib/libxcb-sync.so.1.0.0",
+        "/usr/lib/libxcb-xfixes.so.0.0.0",
+        "/usr/lib/libxcb.so.1.1.0",
+        "/usr/lib/libxkbcommon.so.0.13.3",
+        "/usr/lib/libxml2.so.16.1.4",
+        "/usr/lib/libxshmfence.so.1.0.0",
+        "/usr/lib/libz.so.1.3.1.zlib-ng",
+        "/usr/lib/libzstd.so.1.6.0"
+      ],
+      "graphics_libraries": [
+        "/usr/lib/libEGL.so.1.1.0",
+        "/usr/lib/libEGL_mesa.so.0.0.0",
+        "/usr/lib/libGLX_nvidia.so.620.85.02",
+        "/usr/lib/libGLdispatch.so.0.0.0",
+        "/usr/lib/libvulkan.so.1.4.370",
+        "/usr/lib/libvulkan_intel.so",
+        "/usr/lib/libvulkan_lvp.so"
+      ],
+      "samples": [
+        {
+          "phase": "warmup",
+          "rss_bytes": 143110144,
+          "pss_bytes": 131646464,
+          "cpu_seconds": 0.14,
+          "processes": 1
+        },
+        {
+          "phase": "warmup",
+          "rss_bytes": 143110144,
+          "pss_bytes": 131646464,
+          "cpu_seconds": 0.14,
+          "processes": 1
+        },
+        {
+          "phase": "warmup",
+          "rss_bytes": 143110144,
+          "pss_bytes": 131642368,
+          "cpu_seconds": 0.14,
+          "processes": 1
+        },
+        {
+          "phase": "warmup",
+          "rss_bytes": 143110144,
+          "pss_bytes": 131644416,
+          "cpu_seconds": 0.14,
+          "processes": 1
+        },
+        {
+          "phase": "warmup",
+          "rss_bytes": 143110144,
+          "pss_bytes": 131648512,
+          "cpu_seconds": 0.14,
+          "processes": 1
+        },
+        {
+          "phase": "warmup",
+          "rss_bytes": 143110144,
+          "pss_bytes": 131648512,
+          "cpu_seconds": 0.14,
+          "processes": 1
+        },
+        {
+          "phase": "warmup",
+          "rss_bytes": 143110144,
+          "pss_bytes": 131648512,
+          "cpu_seconds": 0.14,
+          "processes": 1
+        },
+        {
+          "phase": "warmup",
+          "rss_bytes": 143110144,
+          "pss_bytes": 131625984,
+          "cpu_seconds": 0.14,
+          "processes": 1
+        },
+        {
+          "phase": "warmup",
+          "rss_bytes": 143110144,
+          "pss_bytes": 131645440,
+          "cpu_seconds": 0.14,
+          "processes": 1
+        },
+        {
+          "phase": "warmup",
+          "rss_bytes": 143110144,
+          "pss_bytes": 131642368,
+          "cpu_seconds": 0.14,
+          "processes": 1
+        },
+        {
+          "phase": "warmup",
+          "rss_bytes": 143110144,
+          "pss_bytes": 131634176,
+          "cpu_seconds": 0.14,
+          "processes": 1
+        },
+        {
+          "phase": "warmup",
+          "rss_bytes": 143110144,
+          "pss_bytes": 131645440,
+          "cpu_seconds": 0.14,
+          "processes": 1
+        },
+        {
+          "phase": "warmup",
+          "rss_bytes": 143110144,
+          "pss_bytes": 131644416,
+          "cpu_seconds": 0.14,
+          "processes": 1
+        },
+        {
+          "phase": "warmup",
+          "rss_bytes": 143110144,
+          "pss_bytes": 131645440,
+          "cpu_seconds": 0.14,
+          "processes": 1
+        },
+        {
+          "phase": "warmup",
+          "rss_bytes": 143110144,
+          "pss_bytes": 131644416,
+          "cpu_seconds": 0.14,
+          "processes": 1
+        },
+        {
+          "phase": "warmup",
+          "rss_bytes": 143110144,
+          "pss_bytes": 131646464,
+          "cpu_seconds": 0.14,
+          "processes": 1
+        },
+        {
+          "phase": "idle",
+          "rss_bytes": 143110144,
+          "pss_bytes": 131646464,
+          "cpu_seconds": 0.14,
+          "processes": 1
+        },
+        {
+          "phase": "idle",
+          "rss_bytes": 143110144,
+          "pss_bytes": 131646464,
+          "cpu_seconds": 0.14,
+          "processes": 1
+        },
+        {
+          "phase": "idle",
+          "rss_bytes": 143110144,
+          "pss_bytes": 131645440,
+          "cpu_seconds": 0.14,
+          "processes": 1
+        },
+        {
+          "phase": "idle",
+          "rss_bytes": 143110144,
+          "pss_bytes": 131646464,
+          "cpu_seconds": 0.14,
+          "processes": 1
+        },
+        {
+          "phase": "idle",
+          "rss_bytes": 143110144,
+          "pss_bytes": 131646464,
+          "cpu_seconds": 0.14,
+          "processes": 1
+        },
+        {
+          "phase": "idle",
+          "rss_bytes": 143110144,
+          "pss_bytes": 131646464,
+          "cpu_seconds": 0.14,
+          "processes": 1
+        },
+        {
+          "phase": "idle",
+          "rss_bytes": 143110144,
+          "pss_bytes": 131646464,
+          "cpu_seconds": 0.14,
+          "processes": 1
+        },
+        {
+          "phase": "idle",
+          "rss_bytes": 143110144,
+          "pss_bytes": 131613696,
+          "cpu_seconds": 0.14,
+          "processes": 1
+        },
+        {
+          "phase": "idle",
+          "rss_bytes": 143110144,
+          "pss_bytes": 131646464,
+          "cpu_seconds": 0.14,
+          "processes": 1
+        },
+        {
+          "phase": "idle",
+          "rss_bytes": 143110144,
+          "pss_bytes": 131646464,
+          "cpu_seconds": 0.14,
+          "processes": 1
+        },
+        {
+          "phase": "idle",
+          "rss_bytes": 143110144,
+          "pss_bytes": 131646464,
+          "cpu_seconds": 0.14,
+          "processes": 1
+        },
+        {
+          "phase": "idle",
+          "rss_bytes": 143110144,
+          "pss_bytes": 131645440,
+          "cpu_seconds": 0.14,
+          "processes": 1
+        },
+        {
+          "phase": "idle",
+          "rss_bytes": 143110144,
+          "pss_bytes": 131646464,
+          "cpu_seconds": 0.14,
+          "processes": 1
+        },
+        {
+          "phase": "idle",
+          "rss_bytes": 143110144,
+          "pss_bytes": 131646464,
+          "cpu_seconds": 0.14,
+          "processes": 1
+        },
+        {
+          "phase": "idle",
+          "rss_bytes": 143110144,
+          "pss_bytes": 131646464,
+          "cpu_seconds": 0.14,
+          "processes": 1
+        },
+        {
+          "phase": "idle",
+          "rss_bytes": 143110144,
+          "pss_bytes": 131646464,
+          "cpu_seconds": 0.14,
+          "processes": 1
+        },
+        {
+          "phase": "idle",
+          "rss_bytes": 143110144,
+          "pss_bytes": 131646464,
+          "cpu_seconds": 0.14,
+          "processes": 1
+        },
+        {
+          "phase": "idle",
+          "rss_bytes": 143110144,
+          "pss_bytes": 131646464,
+          "cpu_seconds": 0.14,
+          "processes": 1
+        },
+        {
+          "phase": "idle",
+          "rss_bytes": 143110144,
+          "pss_bytes": 131646464,
+          "cpu_seconds": 0.14,
+          "processes": 1
+        },
+        {
+          "phase": "idle",
+          "rss_bytes": 143110144,
+          "pss_bytes": 131646464,
+          "cpu_seconds": 0.14,
+          "processes": 1
+        },
+        {
+          "phase": "idle",
+          "rss_bytes": 143110144,
+          "pss_bytes": 131646464,
+          "cpu_seconds": 0.14,
+          "processes": 1
+        },
+        {
+          "phase": "idle",
+          "rss_bytes": 143110144,
+          "pss_bytes": 131648512,
+          "cpu_seconds": 0.14,
+          "processes": 1
+        },
+        {
+          "phase": "idle",
+          "rss_bytes": 143110144,
+          "pss_bytes": 131648512,
+          "cpu_seconds": 0.14,
+          "processes": 1
+        },
+        {
+          "phase": "idle",
+          "rss_bytes": 143110144,
+          "pss_bytes": 131646464,
+          "cpu_seconds": 0.14,
+          "processes": 1
+        },
+        {
+          "phase": "idle",
+          "rss_bytes": 143110144,
+          "pss_bytes": 131648512,
+          "cpu_seconds": 0.14,
+          "processes": 1
+        },
+        {
+          "phase": "idle",
+          "rss_bytes": 143110144,
+          "pss_bytes": 131648512,
+          "cpu_seconds": 0.14,
+          "processes": 1
+        },
+        {
+          "phase": "idle",
+          "rss_bytes": 143110144,
+          "pss_bytes": 131648512,
+          "cpu_seconds": 0.14,
+          "processes": 1
+        },
+        {
+          "phase": "idle",
+          "rss_bytes": 143110144,
+          "pss_bytes": 131648512,
+          "cpu_seconds": 0.14,
+          "processes": 1
+        },
+        {
+          "phase": "idle",
+          "rss_bytes": 143110144,
+          "pss_bytes": 131648512,
+          "cpu_seconds": 0.14,
+          "processes": 1
+        },
+        {
+          "phase": "idle",
+          "rss_bytes": 143110144,
+          "pss_bytes": 131648512,
+          "cpu_seconds": 0.14,
+          "processes": 1
+        },
+        {
+          "phase": "idle",
+          "rss_bytes": 143110144,
+          "pss_bytes": 131648512,
+          "cpu_seconds": 0.14,
+          "processes": 1
+        },
+        {
+          "phase": "idle",
+          "rss_bytes": 143110144,
+          "pss_bytes": 131648512,
+          "cpu_seconds": 0.14,
+          "processes": 1
+        },
+        {
+          "phase": "idle",
+          "rss_bytes": 143110144,
+          "pss_bytes": 131648512,
+          "cpu_seconds": 0.14,
+          "processes": 1
+        },
+        {
+          "phase": "idle",
+          "rss_bytes": 143110144,
+          "pss_bytes": 131648512,
+          "cpu_seconds": 0.14,
+          "processes": 1
+        },
+        {
+          "phase": "idle",
+          "rss_bytes": 143110144,
+          "pss_bytes": 131646464,
+          "cpu_seconds": 0.14,
+          "processes": 1
+        },
+        {
+          "phase": "idle",
+          "rss_bytes": 143110144,
+          "pss_bytes": 131646464,
+          "cpu_seconds": 0.14,
+          "processes": 1
+        },
+        {
+          "phase": "idle",
+          "rss_bytes": 143110144,
+          "pss_bytes": 131644416,
+          "cpu_seconds": 0.14,
+          "processes": 1
+        },
+        {
+          "phase": "idle",
+          "rss_bytes": 143110144,
+          "pss_bytes": 131646464,
+          "cpu_seconds": 0.14,
+          "processes": 1
+        },
+        {
+          "phase": "idle",
+          "rss_bytes": 143110144,
+          "pss_bytes": 131648512,
+          "cpu_seconds": 0.14,
+          "processes": 1
+        },
+        {
+          "phase": "idle",
+          "rss_bytes": 143110144,
+          "pss_bytes": 131648512,
+          "cpu_seconds": 0.14,
+          "processes": 1
+        }
+      ]
+    },
+    {
+      "name": "blood-static",
+      "run": 2,
+      "visible_after_seconds": 0.06248993601184338,
+      "warmup_seconds": 4,
+      "idle_seconds": 20.090133573976345,
+      "idle_cpu_percent_one_core": 0,
+      "idle_rss_median_bytes": 143151104,
+      "idle_pss_median_bytes": 131819520,
+      "sampled_peak_rss_bytes": 143151104,
+      "max_processes": 1,
+      "binary_bytes": 8975432,
+      "binary_sha256": "cb841f5c5666cb5cfe35b657213850a78f6326d2757d821e7fe05a0741110c90",
+      "data_source": "Docker Engine API via Blood HTTP over Unix socket",
+      "docker_host": "unix:///var/run/docker.sock",
+      "load_log": "source=blood-api containers=40 ids_sha256=ebfb4defd773dbbb6789f48c4199559887219ff9151978514c484db55c3b0d37\nelapsed_ms=2\n",
+      "backend": "Blood UI 0.0.19 / wgpu-native 29 / XWayland",
+      "client_size": [
+        1000,
+        680
+      ],
+      "gpui_x11_scale_factor": null,
+      "shared_libraries": [
+        "/etc/ld.so.cache",
+        "/usr/lib/ld-linux-x86-64.so.2",
+        "/usr/lib/libEGL.so.1.1.0",
+        "/usr/lib/libEGL_mesa.so.0.0.0",
+        "/usr/lib/libGLX_nvidia.so.620.85.02",
+        "/usr/lib/libGLdispatch.so.0.0.0",
+        "/usr/lib/libLLVM.so.23.1",
+        "/usr/lib/libSPIRV-Tools.so",
+        "/usr/lib/libVkLayer_MESA_device_select.so",
+        "/usr/lib/libX11-xcb.so.1.0.0",
+        "/usr/lib/libX11.so.6.4.0",
+        "/usr/lib/libXau.so.6.0.0",
+        "/usr/lib/libXdmcp.so.6.0.0",
+        "/usr/lib/libXext.so.6.4.0",
+        "/usr/lib/libbrotlicommon.so.1.2.1",
+        "/usr/lib/libbrotlidec.so.1.2.1",
+        "/usr/lib/libbz2.so.1.0.8",
+        "/usr/lib/libc.so.6",
+        "/usr/lib/libdbus-1.so.3.38.5",
+        "/usr/lib/libdisplay-info.so.0.4.0",
+        "/usr/lib/libdl.so.2",
+        "/usr/lib/libdrm.so.2.134.0",
+        "/usr/lib/libdrm_amdgpu.so.1.134.0",
+        "/usr/lib/libdrm_intel.so.1.134.0",
+        "/usr/lib/libedit.so.0.0.78",
+        "/usr/lib/libelf-0.197.so",
+        "/usr/lib/libexpat.so.1.14.0",
+        "/usr/lib/libffi.so.8.5.3",
+        "/usr/lib/libfontconfig.so.1.17.0",
+        "/usr/lib/libfreetype.so.6.20.7",
+        "/usr/lib/libgallium-26.3.3-arch3.1.so",
+        "/usr/lib/libgbm.so.1.0.0",
+        "/usr/lib/libgcc_s.so.1",
+        "/usr/lib/libglib-2.0.so.0.9000.2",
+        "/usr/lib/libgraphite2.so.3.3.1",
+        "/usr/lib/libharfbuzz.so.0.61520.0",
+        "/usr/lib/libicudata.so.78.3",
+        "/usr/lib/libicuuc.so.78.3",
+        "/usr/lib/libm.so.6",
+        "/usr/lib/libncursesw.so.6.6",
+        "/usr/lib/libnvidia-allocator.so.620.85.02",
+        "/usr/lib/libnvidia-glcore.so.620.85.02",
+        "/usr/lib/libnvidia-glsi.so.620.85.02",
+        "/usr/lib/libnvidia-glvkspirv.so.620.85.02",
+        "/usr/lib/libnvidia-gpucomp.so.620.85.02",
+        "/usr/lib/libnvidia-tls.so.620.85.02",
+        "/usr/lib/libpciaccess.so.0.11.1",
+        "/usr/lib/libpcre2-8.so.0.17.0",
+        "/usr/lib/libpng16.so.16.50.0",
+        "/usr/lib/libpthread.so.0",
+        "/usr/lib/librt.so.1",
+        "/usr/lib/libsensors.so.5.0.0",
+        "/usr/lib/libstdc++.so.6.0.36",
+        "/usr/lib/libsystemd.so.0.45.0",
+        "/usr/lib/libudev.so.1.7.15",
+        "/usr/lib/libvulkan.so.1.4.370",
+        "/usr/lib/libvulkan_intel.so",
+        "/usr/lib/libvulkan_lvp.so",
+        "/usr/lib/libwayland-client.so.0.26.0",
+        "/usr/lib/libxcb-dri3.so.0.1.0",
+        "/usr/lib/libxcb-glx.so.0.0.0",
+        "/usr/lib/libxcb-keysyms.so.1.0.0",
+        "/usr/lib/libxcb-present.so.0.0.0",
+        "/usr/lib/libxcb-randr.so.0.1.0",
+        "/usr/lib/libxcb-shm.so.0.0.0",
+        "/usr/lib/libxcb-sync.so.1.0.0",
+        "/usr/lib/libxcb-xfixes.so.0.0.0",
+        "/usr/lib/libxcb.so.1.1.0",
+        "/usr/lib/libxkbcommon.so.0.13.3",
+        "/usr/lib/libxml2.so.16.1.4",
+        "/usr/lib/libxshmfence.so.1.0.0",
+        "/usr/lib/libz.so.1.3.1.zlib-ng",
+        "/usr/lib/libzstd.so.1.6.0"
+      ],
+      "graphics_libraries": [
+        "/usr/lib/libEGL.so.1.1.0",
+        "/usr/lib/libEGL_mesa.so.0.0.0",
+        "/usr/lib/libGLX_nvidia.so.620.85.02",
+        "/usr/lib/libGLdispatch.so.0.0.0",
+        "/usr/lib/libvulkan.so.1.4.370",
+        "/usr/lib/libvulkan_intel.so",
+        "/usr/lib/libvulkan_lvp.so"
+      ],
+      "samples": [
+        {
+          "phase": "warmup",
+          "rss_bytes": 93925376,
+          "pss_bytes": 88504320,
+          "cpu_seconds": 0.08,
+          "processes": 1
+        },
+        {
+          "phase": "warmup",
+          "rss_bytes": 143151104,
+          "pss_bytes": 131819520,
+          "cpu_seconds": 0.17,
+          "processes": 1
+        },
+        {
+          "phase": "warmup",
+          "rss_bytes": 143151104,
+          "pss_bytes": 131819520,
+          "cpu_seconds": 0.17,
+          "processes": 1
+        },
+        {
+          "phase": "warmup",
+          "rss_bytes": 143151104,
+          "pss_bytes": 131819520,
+          "cpu_seconds": 0.17,
+          "processes": 1
+        },
+        {
+          "phase": "warmup",
+          "rss_bytes": 143151104,
+          "pss_bytes": 131819520,
+          "cpu_seconds": 0.17,
+          "processes": 1
+        },
+        {
+          "phase": "warmup",
+          "rss_bytes": 143151104,
+          "pss_bytes": 131819520,
+          "cpu_seconds": 0.17,
+          "processes": 1
+        },
+        {
+          "phase": "warmup",
+          "rss_bytes": 143151104,
+          "pss_bytes": 131806208,
+          "cpu_seconds": 0.17,
+          "processes": 1
+        },
+        {
+          "phase": "warmup",
+          "rss_bytes": 143151104,
+          "pss_bytes": 131819520,
+          "cpu_seconds": 0.17,
+          "processes": 1
+        },
+        {
+          "phase": "warmup",
+          "rss_bytes": 143151104,
+          "pss_bytes": 131817472,
+          "cpu_seconds": 0.17,
+          "processes": 1
+        },
+        {
+          "phase": "warmup",
+          "rss_bytes": 143151104,
+          "pss_bytes": 131819520,
+          "cpu_seconds": 0.17,
+          "processes": 1
+        },
+        {
+          "phase": "warmup",
+          "rss_bytes": 143151104,
+          "pss_bytes": 131819520,
+          "cpu_seconds": 0.17,
+          "processes": 1
+        },
+        {
+          "phase": "warmup",
+          "rss_bytes": 143151104,
+          "pss_bytes": 131819520,
+          "cpu_seconds": 0.17,
+          "processes": 1
+        },
+        {
+          "phase": "warmup",
+          "rss_bytes": 143151104,
+          "pss_bytes": 131819520,
+          "cpu_seconds": 0.17,
+          "processes": 1
+        },
+        {
+          "phase": "warmup",
+          "rss_bytes": 143151104,
+          "pss_bytes": 131819520,
+          "cpu_seconds": 0.17,
+          "processes": 1
+        },
+        {
+          "phase": "warmup",
+          "rss_bytes": 143151104,
+          "pss_bytes": 131819520,
+          "cpu_seconds": 0.17,
+          "processes": 1
+        },
+        {
+          "phase": "warmup",
+          "rss_bytes": 143151104,
+          "pss_bytes": 131819520,
+          "cpu_seconds": 0.17,
+          "processes": 1
+        },
+        {
+          "phase": "idle",
+          "rss_bytes": 143151104,
+          "pss_bytes": 131819520,
+          "cpu_seconds": 0.17,
+          "processes": 1
+        },
+        {
+          "phase": "idle",
+          "rss_bytes": 143151104,
+          "pss_bytes": 131819520,
+          "cpu_seconds": 0.17,
+          "processes": 1
+        },
+        {
+          "phase": "idle",
+          "rss_bytes": 143151104,
+          "pss_bytes": 131817472,
+          "cpu_seconds": 0.17,
+          "processes": 1
+        },
+        {
+          "phase": "idle",
+          "rss_bytes": 143151104,
+          "pss_bytes": 131819520,
+          "cpu_seconds": 0.17,
+          "processes": 1
+        },
+        {
+          "phase": "idle",
+          "rss_bytes": 143151104,
+          "pss_bytes": 131819520,
+          "cpu_seconds": 0.17,
+          "processes": 1
+        },
+        {
+          "phase": "idle",
+          "rss_bytes": 143151104,
+          "pss_bytes": 131819520,
+          "cpu_seconds": 0.17,
+          "processes": 1
+        },
+        {
+          "phase": "idle",
+          "rss_bytes": 143151104,
+          "pss_bytes": 131819520,
+          "cpu_seconds": 0.17,
+          "processes": 1
+        },
+        {
+          "phase": "idle",
+          "rss_bytes": 143151104,
+          "pss_bytes": 131819520,
+          "cpu_seconds": 0.17,
+          "processes": 1
+        },
+        {
+          "phase": "idle",
+          "rss_bytes": 143151104,
+          "pss_bytes": 131819520,
+          "cpu_seconds": 0.17,
+          "processes": 1
+        },
+        {
+          "phase": "idle",
+          "rss_bytes": 143151104,
+          "pss_bytes": 131819520,
+          "cpu_seconds": 0.17,
+          "processes": 1
+        },
+        {
+          "phase": "idle",
+          "rss_bytes": 143151104,
+          "pss_bytes": 131819520,
+          "cpu_seconds": 0.17,
+          "processes": 1
+        },
+        {
+          "phase": "idle",
+          "rss_bytes": 143151104,
+          "pss_bytes": 131819520,
+          "cpu_seconds": 0.17,
+          "processes": 1
+        },
+        {
+          "phase": "idle",
+          "rss_bytes": 143151104,
+          "pss_bytes": 131819520,
+          "cpu_seconds": 0.17,
+          "processes": 1
+        },
+        {
+          "phase": "idle",
+          "rss_bytes": 143151104,
+          "pss_bytes": 131819520,
+          "cpu_seconds": 0.17,
+          "processes": 1
+        },
+        {
+          "phase": "idle",
+          "rss_bytes": 143151104,
+          "pss_bytes": 131819520,
+          "cpu_seconds": 0.17,
+          "processes": 1
+        },
+        {
+          "phase": "idle",
+          "rss_bytes": 143151104,
+          "pss_bytes": 131816448,
+          "cpu_seconds": 0.17,
+          "processes": 1
+        },
+        {
+          "phase": "idle",
+          "rss_bytes": 143151104,
+          "pss_bytes": 131816448,
+          "cpu_seconds": 0.17,
+          "processes": 1
+        },
+        {
+          "phase": "idle",
+          "rss_bytes": 143151104,
+          "pss_bytes": 131810304,
+          "cpu_seconds": 0.17,
+          "processes": 1
+        },
+        {
+          "phase": "idle",
+          "rss_bytes": 143151104,
+          "pss_bytes": 131819520,
+          "cpu_seconds": 0.17,
+          "processes": 1
+        },
+        {
+          "phase": "idle",
+          "rss_bytes": 143151104,
+          "pss_bytes": 131804160,
+          "cpu_seconds": 0.17,
+          "processes": 1
+        },
+        {
+          "phase": "idle",
+          "rss_bytes": 143151104,
+          "pss_bytes": 131819520,
+          "cpu_seconds": 0.17,
+          "processes": 1
+        },
+        {
+          "phase": "idle",
+          "rss_bytes": 143151104,
+          "pss_bytes": 131819520,
+          "cpu_seconds": 0.17,
+          "processes": 1
+        },
+        {
+          "phase": "idle",
+          "rss_bytes": 143151104,
+          "pss_bytes": 131819520,
+          "cpu_seconds": 0.17,
+          "processes": 1
+        },
+        {
+          "phase": "idle",
+          "rss_bytes": 143151104,
+          "pss_bytes": 131819520,
+          "cpu_seconds": 0.17,
+          "processes": 1
+        },
+        {
+          "phase": "idle",
+          "rss_bytes": 143151104,
+          "pss_bytes": 131819520,
+          "cpu_seconds": 0.17,
+          "processes": 1
+        },
+        {
+          "phase": "idle",
+          "rss_bytes": 143151104,
+          "pss_bytes": 131819520,
+          "cpu_seconds": 0.17,
+          "processes": 1
+        },
+        {
+          "phase": "idle",
+          "rss_bytes": 143151104,
+          "pss_bytes": 131819520,
+          "cpu_seconds": 0.17,
+          "processes": 1
+        },
+        {
+          "phase": "idle",
+          "rss_bytes": 143151104,
+          "pss_bytes": 131816448,
+          "cpu_seconds": 0.17,
+          "processes": 1
+        },
+        {
+          "phase": "idle",
+          "rss_bytes": 143151104,
+          "pss_bytes": 131816448,
+          "cpu_seconds": 0.17,
+          "processes": 1
+        },
+        {
+          "phase": "idle",
+          "rss_bytes": 143151104,
+          "pss_bytes": 131812352,
+          "cpu_seconds": 0.17,
+          "processes": 1
+        },
+        {
+          "phase": "idle",
+          "rss_bytes": 143151104,
+          "pss_bytes": 131819520,
+          "cpu_seconds": 0.17,
+          "processes": 1
+        },
+        {
+          "phase": "idle",
+          "rss_bytes": 143151104,
+          "pss_bytes": 131819520,
+          "cpu_seconds": 0.17,
+          "processes": 1
+        },
+        {
+          "phase": "idle",
+          "rss_bytes": 143151104,
+          "pss_bytes": 131819520,
+          "cpu_seconds": 0.17,
+          "processes": 1
+        },
+        {
+          "phase": "idle",
+          "rss_bytes": 143151104,
+          "pss_bytes": 131819520,
+          "cpu_seconds": 0.17,
+          "processes": 1
+        },
+        {
+          "phase": "idle",
+          "rss_bytes": 143151104,
+          "pss_bytes": 131819520,
+          "cpu_seconds": 0.17,
+          "processes": 1
+        },
+        {
+          "phase": "idle",
+          "rss_bytes": 143151104,
+          "pss_bytes": 131819520,
+          "cpu_seconds": 0.17,
+          "processes": 1
+        },
+        {
+          "phase": "idle",
+          "rss_bytes": 143151104,
+          "pss_bytes": 131819520,
+          "cpu_seconds": 0.17,
+          "processes": 1
+        },
+        {
+          "phase": "idle",
+          "rss_bytes": 143151104,
+          "pss_bytes": 131819520,
+          "cpu_seconds": 0.17,
+          "processes": 1
+        },
+        {
+          "phase": "idle",
+          "rss_bytes": 143151104,
+          "pss_bytes": 131816448,
+          "cpu_seconds": 0.17,
+          "processes": 1
+        },
+        {
+          "phase": "idle",
+          "rss_bytes": 143151104,
+          "pss_bytes": 131818496,
+          "cpu_seconds": 0.17,
+          "processes": 1
+        }
+      ]
+    },
+    {
+      "name": "blood-static",
+      "run": 3,
+      "visible_after_seconds": 0.0610833449754864,
+      "warmup_seconds": 4,
+      "idle_seconds": 20.08954058191739,
+      "idle_cpu_percent_one_core": 0,
+      "idle_rss_median_bytes": 143065088,
+      "idle_pss_median_bytes": 131685376,
+      "sampled_peak_rss_bytes": 143065088,
+      "max_processes": 1,
+      "binary_bytes": 8975432,
+      "binary_sha256": "cb841f5c5666cb5cfe35b657213850a78f6326d2757d821e7fe05a0741110c90",
+      "data_source": "Docker Engine API via Blood HTTP over Unix socket",
+      "docker_host": "unix:///var/run/docker.sock",
+      "load_log": "source=blood-api containers=40 ids_sha256=ebfb4defd773dbbb6789f48c4199559887219ff9151978514c484db55c3b0d37\nelapsed_ms=2\n",
+      "backend": "Blood UI 0.0.19 / wgpu-native 29 / XWayland",
+      "client_size": [
+        1000,
+        680
+      ],
+      "gpui_x11_scale_factor": null,
+      "shared_libraries": [
+        "/etc/ld.so.cache",
+        "/usr/lib/ld-linux-x86-64.so.2",
+        "/usr/lib/libEGL.so.1.1.0",
+        "/usr/lib/libEGL_mesa.so.0.0.0",
+        "/usr/lib/libGLX_nvidia.so.620.85.02",
+        "/usr/lib/libGLdispatch.so.0.0.0",
+        "/usr/lib/libLLVM.so.23.1",
+        "/usr/lib/libSPIRV-Tools.so",
+        "/usr/lib/libVkLayer_MESA_device_select.so",
+        "/usr/lib/libX11-xcb.so.1.0.0",
+        "/usr/lib/libX11.so.6.4.0",
+        "/usr/lib/libXau.so.6.0.0",
+        "/usr/lib/libXdmcp.so.6.0.0",
+        "/usr/lib/libXext.so.6.4.0",
+        "/usr/lib/libbrotlicommon.so.1.2.1",
+        "/usr/lib/libbrotlidec.so.1.2.1",
+        "/usr/lib/libbz2.so.1.0.8",
+        "/usr/lib/libc.so.6",
+        "/usr/lib/libdbus-1.so.3.38.5",
+        "/usr/lib/libdisplay-info.so.0.4.0",
+        "/usr/lib/libdl.so.2",
+        "/usr/lib/libdrm.so.2.134.0",
+        "/usr/lib/libdrm_amdgpu.so.1.134.0",
+        "/usr/lib/libdrm_intel.so.1.134.0",
+        "/usr/lib/libedit.so.0.0.78",
+        "/usr/lib/libelf-0.197.so",
+        "/usr/lib/libexpat.so.1.14.0",
+        "/usr/lib/libffi.so.8.5.3",
+        "/usr/lib/libfontconfig.so.1.17.0",
+        "/usr/lib/libfreetype.so.6.20.7",
+        "/usr/lib/libgallium-26.3.3-arch3.1.so",
+        "/usr/lib/libgbm.so.1.0.0",
+        "/usr/lib/libgcc_s.so.1",
+        "/usr/lib/libglib-2.0.so.0.9000.2",
+        "/usr/lib/libgraphite2.so.3.3.1",
+        "/usr/lib/libharfbuzz.so.0.61520.0",
+        "/usr/lib/libicudata.so.78.3",
+        "/usr/lib/libicuuc.so.78.3",
+        "/usr/lib/libm.so.6",
+        "/usr/lib/libncursesw.so.6.6",
+        "/usr/lib/libnvidia-allocator.so.620.85.02",
+        "/usr/lib/libnvidia-glcore.so.620.85.02",
+        "/usr/lib/libnvidia-glsi.so.620.85.02",
+        "/usr/lib/libnvidia-glvkspirv.so.620.85.02",
+        "/usr/lib/libnvidia-gpucomp.so.620.85.02",
+        "/usr/lib/libnvidia-tls.so.620.85.02",
+        "/usr/lib/libpciaccess.so.0.11.1",
+        "/usr/lib/libpcre2-8.so.0.17.0",
+        "/usr/lib/libpng16.so.16.50.0",
+        "/usr/lib/libpthread.so.0",
+        "/usr/lib/librt.so.1",
+        "/usr/lib/libsensors.so.5.0.0",
+        "/usr/lib/libstdc++.so.6.0.36",
+        "/usr/lib/libsystemd.so.0.45.0",
+        "/usr/lib/libudev.so.1.7.15",
+        "/usr/lib/libvulkan.so.1.4.370",
+        "/usr/lib/libvulkan_intel.so",
+        "/usr/lib/libvulkan_lvp.so",
+        "/usr/lib/libwayland-client.so.0.26.0",
+        "/usr/lib/libxcb-dri3.so.0.1.0",
+        "/usr/lib/libxcb-glx.so.0.0.0",
+        "/usr/lib/libxcb-keysyms.so.1.0.0",
+        "/usr/lib/libxcb-present.so.0.0.0",
+        "/usr/lib/libxcb-randr.so.0.1.0",
+        "/usr/lib/libxcb-shm.so.0.0.0",
+        "/usr/lib/libxcb-sync.so.1.0.0",
+        "/usr/lib/libxcb-xfixes.so.0.0.0",
+        "/usr/lib/libxcb.so.1.1.0",
+        "/usr/lib/libxkbcommon.so.0.13.3",
+        "/usr/lib/libxml2.so.16.1.4",
+        "/usr/lib/libxshmfence.so.1.0.0",
+        "/usr/lib/libz.so.1.3.1.zlib-ng",
+        "/usr/lib/libzstd.so.1.6.0"
+      ],
+      "graphics_libraries": [
+        "/usr/lib/libEGL.so.1.1.0",
+        "/usr/lib/libEGL_mesa.so.0.0.0",
+        "/usr/lib/libGLX_nvidia.so.620.85.02",
+        "/usr/lib/libGLdispatch.so.0.0.0",
+        "/usr/lib/libvulkan.so.1.4.370",
+        "/usr/lib/libvulkan_intel.so",
+        "/usr/lib/libvulkan_lvp.so"
+      ],
+      "samples": [
+        {
+          "phase": "warmup",
+          "rss_bytes": 123219968,
+          "pss_bytes": 117269504,
+          "cpu_seconds": 0.09,
+          "processes": 1
+        },
+        {
+          "phase": "warmup",
+          "rss_bytes": 143065088,
+          "pss_bytes": 131683328,
+          "cpu_seconds": 0.14,
+          "processes": 1
+        },
+        {
+          "phase": "warmup",
+          "rss_bytes": 143065088,
+          "pss_bytes": 131683328,
+          "cpu_seconds": 0.14,
+          "processes": 1
+        },
+        {
+          "phase": "warmup",
+          "rss_bytes": 143065088,
+          "pss_bytes": 131683328,
+          "cpu_seconds": 0.14,
+          "processes": 1
+        },
+        {
+          "phase": "warmup",
+          "rss_bytes": 143065088,
+          "pss_bytes": 131683328,
+          "cpu_seconds": 0.14,
+          "processes": 1
+        },
+        {
+          "phase": "warmup",
+          "rss_bytes": 143065088,
+          "pss_bytes": 131683328,
+          "cpu_seconds": 0.14,
+          "processes": 1
+        },
+        {
+          "phase": "warmup",
+          "rss_bytes": 143065088,
+          "pss_bytes": 131685376,
+          "cpu_seconds": 0.14,
+          "processes": 1
+        },
+        {
+          "phase": "warmup",
+          "rss_bytes": 143065088,
+          "pss_bytes": 131685376,
+          "cpu_seconds": 0.14,
+          "processes": 1
+        },
+        {
+          "phase": "warmup",
+          "rss_bytes": 143065088,
+          "pss_bytes": 131665920,
+          "cpu_seconds": 0.14,
+          "processes": 1
+        },
+        {
+          "phase": "warmup",
+          "rss_bytes": 143065088,
+          "pss_bytes": 131685376,
+          "cpu_seconds": 0.14,
+          "processes": 1
+        },
+        {
+          "phase": "warmup",
+          "rss_bytes": 143065088,
+          "pss_bytes": 131685376,
+          "cpu_seconds": 0.14,
+          "processes": 1
+        },
+        {
+          "phase": "warmup",
+          "rss_bytes": 143065088,
+          "pss_bytes": 131685376,
+          "cpu_seconds": 0.14,
+          "processes": 1
+        },
+        {
+          "phase": "warmup",
+          "rss_bytes": 143065088,
+          "pss_bytes": 131685376,
+          "cpu_seconds": 0.14,
+          "processes": 1
+        },
+        {
+          "phase": "warmup",
+          "rss_bytes": 143065088,
+          "pss_bytes": 131685376,
+          "cpu_seconds": 0.14,
+          "processes": 1
+        },
+        {
+          "phase": "warmup",
+          "rss_bytes": 143065088,
+          "pss_bytes": 131685376,
+          "cpu_seconds": 0.14,
+          "processes": 1
+        },
+        {
+          "phase": "warmup",
+          "rss_bytes": 143065088,
+          "pss_bytes": 131685376,
+          "cpu_seconds": 0.14,
+          "processes": 1
+        },
+        {
+          "phase": "idle",
+          "rss_bytes": 143065088,
+          "pss_bytes": 131685376,
+          "cpu_seconds": 0.14,
+          "processes": 1
+        },
+        {
+          "phase": "idle",
+          "rss_bytes": 143065088,
+          "pss_bytes": 131685376,
+          "cpu_seconds": 0.14,
+          "processes": 1
+        },
+        {
+          "phase": "idle",
+          "rss_bytes": 143065088,
+          "pss_bytes": 131685376,
+          "cpu_seconds": 0.14,
+          "processes": 1
+        },
+        {
+          "phase": "idle",
+          "rss_bytes": 143065088,
+          "pss_bytes": 131685376,
+          "cpu_seconds": 0.14,
+          "processes": 1
+        },
+        {
+          "phase": "idle",
+          "rss_bytes": 143065088,
+          "pss_bytes": 131685376,
+          "cpu_seconds": 0.14,
+          "processes": 1
+        },
+        {
+          "phase": "idle",
+          "rss_bytes": 143065088,
+          "pss_bytes": 131685376,
+          "cpu_seconds": 0.14,
+          "processes": 1
+        },
+        {
+          "phase": "idle",
+          "rss_bytes": 143065088,
+          "pss_bytes": 131685376,
+          "cpu_seconds": 0.14,
+          "processes": 1
+        },
+        {
+          "phase": "idle",
+          "rss_bytes": 143065088,
+          "pss_bytes": 131685376,
+          "cpu_seconds": 0.14,
+          "processes": 1
+        },
+        {
+          "phase": "idle",
+          "rss_bytes": 143065088,
+          "pss_bytes": 131685376,
+          "cpu_seconds": 0.14,
+          "processes": 1
+        },
+        {
+          "phase": "idle",
+          "rss_bytes": 143065088,
+          "pss_bytes": 131685376,
+          "cpu_seconds": 0.14,
+          "processes": 1
+        },
+        {
+          "phase": "idle",
+          "rss_bytes": 143065088,
+          "pss_bytes": 131685376,
+          "cpu_seconds": 0.14,
+          "processes": 1
+        },
+        {
+          "phase": "idle",
+          "rss_bytes": 143065088,
+          "pss_bytes": 131685376,
+          "cpu_seconds": 0.14,
+          "processes": 1
+        },
+        {
+          "phase": "idle",
+          "rss_bytes": 143065088,
+          "pss_bytes": 131685376,
+          "cpu_seconds": 0.14,
+          "processes": 1
+        },
+        {
+          "phase": "idle",
+          "rss_bytes": 143065088,
+          "pss_bytes": 131685376,
+          "cpu_seconds": 0.14,
+          "processes": 1
+        },
+        {
+          "phase": "idle",
+          "rss_bytes": 143065088,
+          "pss_bytes": 131685376,
+          "cpu_seconds": 0.14,
+          "processes": 1
+        },
+        {
+          "phase": "idle",
+          "rss_bytes": 143065088,
+          "pss_bytes": 131685376,
+          "cpu_seconds": 0.14,
+          "processes": 1
+        },
+        {
+          "phase": "idle",
+          "rss_bytes": 143065088,
+          "pss_bytes": 131685376,
+          "cpu_seconds": 0.14,
+          "processes": 1
+        },
+        {
+          "phase": "idle",
+          "rss_bytes": 143065088,
+          "pss_bytes": 131685376,
+          "cpu_seconds": 0.14,
+          "processes": 1
+        },
+        {
+          "phase": "idle",
+          "rss_bytes": 143065088,
+          "pss_bytes": 131685376,
+          "cpu_seconds": 0.14,
+          "processes": 1
+        },
+        {
+          "phase": "idle",
+          "rss_bytes": 143065088,
+          "pss_bytes": 131685376,
+          "cpu_seconds": 0.14,
+          "processes": 1
+        },
+        {
+          "phase": "idle",
+          "rss_bytes": 143065088,
+          "pss_bytes": 131685376,
+          "cpu_seconds": 0.14,
+          "processes": 1
+        },
+        {
+          "phase": "idle",
+          "rss_bytes": 143065088,
+          "pss_bytes": 131685376,
+          "cpu_seconds": 0.14,
+          "processes": 1
+        },
+        {
+          "phase": "idle",
+          "rss_bytes": 143065088,
+          "pss_bytes": 131685376,
+          "cpu_seconds": 0.14,
+          "processes": 1
+        },
+        {
+          "phase": "idle",
+          "rss_bytes": 143065088,
+          "pss_bytes": 131685376,
+          "cpu_seconds": 0.14,
+          "processes": 1
+        },
+        {
+          "phase": "idle",
+          "rss_bytes": 143065088,
+          "pss_bytes": 131685376,
+          "cpu_seconds": 0.14,
+          "processes": 1
+        },
+        {
+          "phase": "idle",
+          "rss_bytes": 143065088,
+          "pss_bytes": 131685376,
+          "cpu_seconds": 0.14,
+          "processes": 1
+        },
+        {
+          "phase": "idle",
+          "rss_bytes": 143065088,
+          "pss_bytes": 131685376,
+          "cpu_seconds": 0.14,
+          "processes": 1
+        },
+        {
+          "phase": "idle",
+          "rss_bytes": 143065088,
+          "pss_bytes": 131685376,
+          "cpu_seconds": 0.14,
+          "processes": 1
+        },
+        {
+          "phase": "idle",
+          "rss_bytes": 143065088,
+          "pss_bytes": 131685376,
+          "cpu_seconds": 0.14,
+          "processes": 1
+        },
+        {
+          "phase": "idle",
+          "rss_bytes": 143065088,
+          "pss_bytes": 131685376,
+          "cpu_seconds": 0.14,
+          "processes": 1
+        },
+        {
+          "phase": "idle",
+          "rss_bytes": 143065088,
+          "pss_bytes": 131685376,
+          "cpu_seconds": 0.14,
+          "processes": 1
+        },
+        {
+          "phase": "idle",
+          "rss_bytes": 143065088,
+          "pss_bytes": 131685376,
+          "cpu_seconds": 0.14,
+          "processes": 1
+        },
+        {
+          "phase": "idle",
+          "rss_bytes": 143065088,
+          "pss_bytes": 131685376,
+          "cpu_seconds": 0.14,
+          "processes": 1
+        },
+        {
+          "phase": "idle",
+          "rss_bytes": 143065088,
+          "pss_bytes": 131685376,
+          "cpu_seconds": 0.14,
+          "processes": 1
+        },
+        {
+          "phase": "idle",
+          "rss_bytes": 143065088,
+          "pss_bytes": 131685376,
+          "cpu_seconds": 0.14,
+          "processes": 1
+        },
+        {
+          "phase": "idle",
+          "rss_bytes": 143065088,
+          "pss_bytes": 131685376,
+          "cpu_seconds": 0.14,
+          "processes": 1
+        },
+        {
+          "phase": "idle",
+          "rss_bytes": 143065088,
+          "pss_bytes": 131685376,
+          "cpu_seconds": 0.14,
+          "processes": 1
+        },
+        {
+          "phase": "idle",
+          "rss_bytes": 143065088,
+          "pss_bytes": 131685376,
+          "cpu_seconds": 0.14,
+          "processes": 1
+        },
+        {
+          "phase": "idle",
+          "rss_bytes": 143065088,
+          "pss_bytes": 131685376,
+          "cpu_seconds": 0.14,
+          "processes": 1
+        },
+        {
+          "phase": "idle",
+          "rss_bytes": 143065088,
+          "pss_bytes": 131682304,
+          "cpu_seconds": 0.14,
+          "processes": 1
+        }
+      ]
+    }
+  ],
+  "measured_scope": "Cold project builds with warm package caches. Sizes count stripped ELF and, for dynamic payload, libwgpu_native.so. gzip -9n per file. Samples taken at 500 ms after 4 s warmup. XWayland. CPU percent relative to a single logical core.",
+  "functional": {
+    "synthetic_rows": 1000,
+    "synthetic_search": {
+      "w": 800,
+      "q": 25
+    },
+    "timeout_observed_ms": 10050,
+    "live_reference_count": 40,
+    "live_reference_digest": "ebfb4defd773dbbb6789f48c4199559887219ff9151978514c484db55c3b0d37"
+  }
+}

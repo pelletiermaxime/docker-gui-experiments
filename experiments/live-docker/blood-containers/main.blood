@@ -1,0 +1,160 @@
+namespace ferrydock
+
+priv enum Msg { Refresh, Search(str), Scroll { dy: f32, limit: f32 } }
+
+priv struct State {
+    query: str = ""
+    data: Listing = Listing {}
+    busy: bool = true
+    matches: Vec<u64> = []
+    offset: f32 = 0.0
+}
+
+priv fn filter(mut s: State) {
+    let q = std.text.lower(s.query.trim())
+    s.offset = 0.0
+    s.matches.clear()
+    for i in 0..s.data.rows.len() {
+        if q.is_empty() || s.data.rows[i].search.contains(q) { s.matches.push(i) }
+    }
+}
+
+priv fn rgb(value: u32) -> ui.Color { ui.Color.from_rgb(value, 1.0) }
+
+priv fn ink(value: u32, size: f32) -> ui.Style {
+    ui.Style { color: .Some(rgb(value)), font: ui.Font.sized(size, 0) }
+}
+
+priv fn cell(mut v: ui.View<Msg>, key: str, text: str, width: f32, style: ui.StyleId) {
+    v.text_box(key, text, .Fixed { pt: width }, .Hug, style)
+}
+
+priv fn columns(mut v: ui.View<Msg>, row: Row, width: f32, header: bool) {
+    let size: f32 = if header { 12.0 } else { 14.0 }
+    let light = v.style(ink(if header { 0x94a5bd } else { 0xe9eff8 }, size))
+    let muted = v.style(ink(if header { 0x94a5bd } else { 0xb3c1d6 }, size))
+    let state = if header { muted } else {
+        v.style(ink(if row.state == "running" { 0x59dfb4 } else { 0xe9b76f }, 13.0))
+    }
+    cell(mut v, "name", row.name, width * 0.29, light)
+    cell(mut v, "image", row.image, width * 0.34, muted)
+    cell(mut v, "state", row.state, width * 0.12, state)
+    cell(mut v, "status", row.status, width * 0.25, muted)
+}
+
+priv fn draw(_id: u64, s: State, mut v: ui.View<Msg>) {
+    let width = std.f32.max(0.0, v.width() - 48.0 - 24.0 - 36.0)
+    // Outer padding, three gaps, title, controls, summary and table header.
+    let height = std.f32.max(0.0, v.height() - (32.0 + 30.0 + 34.0 + 36.0 + 16.0 + 32.0))
+    let count = s.matches.len()
+    let limit = std.f32.max(0.0, count.to_f32() * 32.0 - height)
+    v.key(.F { n: 5 }, ui.Mods {}, .Refresh)
+    v.key(.PageDown, ui.Mods {}, .Scroll { dy: height, limit })
+    v.key(.PageUp, ui.Mods {}, .Scroll { dy: -height, limit })
+    let offset = std.f32.min(s.offset, limit)
+    let first = std.f32.floor(offset / 32.0).to_u64()
+    let end = std.num.min(count, first + (height / 32.0).to_u64() + 2)
+    let at = ui.ListAt { first, end, anchor: first, top: first.to_f32() * 32.0 - offset, count, sticky: .None }
+    let bg = v.style(ui.Style { bg: .Some(rgb(0x10151f)) })
+    let secondary = v.style(ink(0x9bacc3, 13.0))
+    let base = ui.Box { h: .Fixed { pt: 32.0 }, gap: 12.0, pad: ui.Insets.xy(12.0, 0.0), align: .Center }
+    v.col("root", ui.Box { h: .Fill, pad: ui.Insets.xy(24.0, 16.0), gap: 10.0, style: bg }) { mut v =>
+        v.row("title", ui.Box { h: .Fixed { pt: 34.0 }, align: .Center, gap: 12.0 }) { mut v =>
+            v.text("heading", "Containers", v.style(ink(0xf4f7fc, 25.0)))
+            v.space()
+            v.text("source", "Blood  /  Docker Engine", secondary)
+        }
+        v.row("tools", ui.Box { h: .Fixed { pt: 36.0 }, gap: 12.0 }) { mut v =>
+            let input = v.style(ui.Style { bg: .Some(rgb(0x192231)), border: .Some(rgb(0x354258)),
+                border_w: 1.0, radius: 7.0, pad: ui.Insets.xy(12.0, 8.0), ..ink(0xe9eff8, 14.0) })
+            v.field("search", "Search name, image or state…", s.query, ui.FieldSpec { style: input, h: .Fill }) {
+                move q => .Search(move q)
+            }
+            let button = v.style(ui.Style { bg: .Some(rgb(if s.busy { 0x39485f } else { 0x326ad5 })),
+                hover_bg: .Some(rgb(0x417eeb)), radius: 7.0, text_align: .Some(.Center), ..ink(0xffffff, 14.0) })
+            v.button_box("refresh", if s.busy { "Loading…" } else { "Refresh" }, .Fixed { pt: 108.0 }, .Fill, button, .Refresh)
+        }
+        v.row("summary", ui.Box { h: .Fixed { pt: 16.0 }, gap: 16.0, align: .Center }) { mut v =>
+            v.text("count", "$count / ${s.data.rows.len()} containers · all states", secondary)
+            if !s.data.error.is_empty() { v.text("error", s.data.error, v.style(ink(0xff9b90, 13.0))) }
+        }
+        v.col("table", ui.Box { h: .Fill }) { mut v =>
+            let label = v.style(ui.Style { bg: .Some(rgb(0x222d3d)) })
+            v.row("labels", ui.Box { style: label, ..base }) { mut v =>
+                columns(mut v, Row { name: "NAME", image: "IMAGE", state: "STATE", status: "STATUS", search: "" }, width, true)
+            }
+            if count == 0 {
+                let empty = if s.busy { "Loading containers…" } else if !s.data.error.is_empty() { "No data available" }
+                    else if s.data.rows.is_empty() { "No containers" } else { "No matching containers" }
+                v.text("empty", empty, v.style(ui.Style { pad: ui.Insets.all(16.0), ..ink(0xaabbd0, 14.0) }))
+            } else {
+                v.list("rows", ui.Box { h: .Fill, style: v.style(ui.Style { clip_children: true }) }, at) { mut v =>
+                    for i in first..end {
+                        let stripe = v.style(ui.Style { bg: .Some(rgb(if i % 2 == 0 { 0x141c29 } else { 0x182130 })) })
+                        v.row("r$i", ui.Box { style: stripe, ..base }) { mut v =>
+                            columns(mut v, s.data.rows[s.matches[i]], width, false)
+                        }
+                    }
+                }
+                v.on_input() { move e =>
+                    match e.kind {
+                        .Wheel { dy, .. } => .Send(.Scroll { dy, limit })
+                        _ => .Pass
+                    }
+                }
+            }
+        }
+    }
+}
+
+priv fn shell(_s: State, mut sh: ui.app.Shell<u64, Msg>) {
+    sh.window(1, "FerryDock · Blood · live Docker", 1000.0, 680.0)
+}
+
+priv fn update(mut s: State, move msg: Msg, mut _cmds: ui.Cmds<Msg>) {
+    match move msg {
+        .Search(q) => { s.query = move q; filter(mut s) }
+        .Refresh => s.busy = true
+        .Scroll { dy, limit } => s.offset = std.f32.min(limit, std.f32.max(0.0, std.f32.min(limit, s.offset) + dy))
+    }
+}
+
+pub fn main() -> u8 {
+    provide { ui.WindowHost, std.sys.Host, std.os.Libc, std.tasks.PoolTasks } {
+        let r = ui.app.Runner.open<u64, Msg>()
+        defer r.close()
+        let s = State {}
+        let host = std.sys.Env.var("DOCKER_HOST") ?? "unix:///var/run/docker.sock"
+        let results = std.sync.Channel.new<Listing>(1)
+        defer std.sync.Channel.release(move results)
+        while !r.should_exit() {
+            if s.busy {
+                // The result channel doesn't wake the window. Bound the wait
+                // only while a request is in flight, then sleep until input.
+                r.set_idle_wait_ms(16)
+                scope {
+                    let worker = fork {
+                        let _ = results.send(load(host))
+                    }
+                    while !r.should_exit() {
+                        if results.try_recv() is .Ok(data) {
+                            s.busy = false
+                            if data.error.is_empty() {
+                                s.data = move data
+                                filter(mut s)
+                            } else { s.data.error = data.error.clone() }
+                            r.invalidate_all()
+                            break
+                        }
+                        if !r.next(mut s, shell, draw, update) || r.open_error_count() > 0 { break }
+                    }
+                    std.tasks.Task.join_ok(move worker)
+                }
+                r.set_idle_wait_ms(ui.app.DEFAULT_IDLE_WAIT_MS)
+            }
+            if r.open_error_count() > 0 { return 2 }
+            if !r.next(mut s, shell, draw, update) { break }
+        }
+        0
+    }
+}

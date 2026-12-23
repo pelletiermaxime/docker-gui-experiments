@@ -31,7 +31,9 @@ SLINT_BINARY = OUT / "builds/slint-target/release/slint-renderer-containers"
 SLINT_HOVER_BINARY = SLINT_BINARY.with_name("slint-hover-containers")
 SLINT_RENDERERS = {"slint-software": "software", "slint-wgpu": "femtovg-wgpu"}
 NSH_TITLES = {"nsh": "FerryDock · Live NSH", "nsh-tsx": "FerryDock · Live NSH TSX"}
+BLOOD = ("blood", "blood-static")
 BINS = {
+    **{name: (ROOT / "experiments/live-docker/blood-containers/build" / name, "FerryDock · Blood · live Docker") for name in BLOOD},
     "mygo-081": (OUT / "bin/mygo-081", "FerryDock · MyGo · live Docker"),
     "mygo-beta": (ROOT / ".verification/mygo-beta-20261207/bin/mygo-beta", "FerryDock · MyGo 1.0 beta · live Docker"),
     "gpui": (OUT / "builds/gpui-target/release/gpui-live-containers", "FerryDock · Live GPUI"),
@@ -51,7 +53,7 @@ ROWS = [
 FIXTURE = json.dumps(ROWS).encode()
 IDS_HASH = hashlib.sha256("\n".join(sorted(row["Id"] for row in ROWS)).encode()).hexdigest()
 SCROLL_EVENTS, SCROLL_HZ = 120, 60
-MATCHED_WHEEL_UNITS = {"mygo-081": 77, "mygo-beta": 115, "gpui": 91,
+MATCHED_WHEEL_UNITS = {"blood": 160, "blood-static": 160, "mygo-081": 77, "mygo-beta": 115, "gpui": 91,
                        "slint-software": 96, "slint-wgpu": 96, "nsh": 94, "nsh-tsx": 94}
 CHECKPOINT_MS = tuple(range(250, 2000, 250))
 FILTER_REPS = 10
@@ -508,6 +510,8 @@ def scenario(name, run, phase, pilot=False, units=None, hover=None):
                     x, y, width, height = [round(float(value)) for value in (*position.groups(), *size.groups())]
                     if 0 <= x <= 2560 - width and 0 <= y <= 1440 - height:
                         return geometry, x, y, width, height
+                    # KWin can finish placing a new window after the first move.
+                    command("kdotool", "windowmove", window, *map(str, POSITION))
 
                 geometry, x, y, width, height = wait_for(on_measured_output)
                 with WindowStream(window) as stream:
@@ -529,7 +533,7 @@ def scenario(name, run, phase, pilot=False, units=None, hover=None):
                     else:
                         screenshot = (OUT / "builds" if pilot else OUT) / f"{stem}-scrolled.png" if pilot or (run == 1 and hover is None) else None
                         data = measure_scroll(stream, image, window, x, y, mouse, app.pid, screenshot, units,
-                                              fractional=name == "gpui" or name in NSH_TITLES or name in SLINT_RENDERERS, hover=hover)
+                                              fractional=name in BLOOD or name == "gpui" or name in NSH_TITLES or name in SLINT_RENDERERS, hover=hover)
                         if not pilot and run == 1 and hover is None:
                             image.save(OUT / f"{stem}-initial.png")
                     assert server.listings == 1
@@ -538,6 +542,11 @@ def scenario(name, run, phase, pilot=False, units=None, hover=None):
                               "binary_sha256": hashlib.sha256(binary.read_bytes()).hexdigest(),
                               "capture_pixels": list(image.size), "capture_caps": stream.latest_sample().get_caps().to_string(),
                               "window_geometry": geometry, phase: data}
+                    if name in BLOOD:
+                        maps = Path(f"/proc/{app.pid}/maps").read_text().splitlines()
+                        libs = sorted({Path(line.split()[-1]).name for line in maps if "/libwgpu_native" in line or "/libvulkan_" in line})
+                        assert (name == "blood") == any(lib.startswith("libwgpu_native") for lib in libs), libs
+                        record["graphics_libraries"] = libs
                     if name in NSH_TITLES:
                         library_maps = Path(f"/proc/{app.pid}/maps").read_text().splitlines()
                         drivers = sorted({Path(line.split()[-1]).name for line in library_maps if "/libvulkan_" in line})
@@ -581,7 +590,10 @@ if __name__ == "__main__":
     Gst.init(None)
     before = command("kdotool", "getactivewindow")
     try:
-        apps = [name for name in BINS if name not in NSH_TITLES or BINS[name][0].is_file()] if args.app == "all" else list(SLINT_RENDERERS) if args.app == "slint" else [args.app]
+        if args.app == "all":
+            apps = [name for name, (binary, _) in BINS.items() if name not in (*NSH_TITLES, *BLOOD) or binary.is_file()]
+        else:
+            apps = list(SLINT_RENDERERS) if args.app == "slint" else [args.app]
         shift = (args.round - 1) % len(apps)
         order = apps[shift:] + apps[:shift]
         for name in order:

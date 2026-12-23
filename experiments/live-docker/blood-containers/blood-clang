@@ -1,0 +1,12 @@
+#!/usr/bin/env bash
+set -eu
+# Blood 0.0.19 disables inline assembly for dependencies. Its own Linux UI
+# emits ELF .deplibs records this way. Only allow it for the pinned UI sources.
+case "${!#}" in
+  */84fe0229f1c499e7d82c6bcb2eace217255bcaef76dc6e74a8d611dbf3e2dd1f/linux/*.c)
+    exec clang "${@/-fno-gnu-inline-asm/-fgnu-inline-asm}" ;;
+esac
+if [[ $0 == */clang-static && " $* " != *" -c "* ]]; then
+    exec clang -L"${0%/*}/wgpu-static" "$@"
+fi
+exec clang "$@"

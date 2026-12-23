@@ -1,8 +1,8 @@
 # Docker GUI experiments
 
-Small Docker container-list applications written in **Zig, Go, Rust, C# and TypeScript**, with the
+Small Docker container-list applications written in **Zig, Go, Rust, C#, TypeScript and Blood**, with the
 HTML reports, screenshots and measurements collected during an exploratory session
-on October 19–December 10, 2026. These are isolated experiments inspired by FerryDock, not a
+on October 19–December 22, 2026. These are isolated experiments inspired by FerryDock, not a
 rewrite or a release of the full application.
 
 The applications show container name, image, state and status, with search and
@@ -21,9 +21,9 @@ under `.verification/` when publishing the site.
 | Experiment | HTML report | Sources |
 | --- | --- | --- |
 | JSON snapshot / Docker CLI comparison | [Four integrations](.verification/gui-comparison/rapport.html) | [Zig + NanoUI](experiments/nanoui-containers), [Go + MyGo](experiments/mygo-containers), [Rust + GPUI-pre](experiments/gpui-containers), [archived GPUI Kit](.verification/gui-comparison/gpui-kit-baseline) |
-| Live Docker client-library comparison | [Eleven variants, one table and screenshot gallery](.verification/gui-live-comparison/rapport.html) | [All live variants](experiments/live-docker) |
+| Live Docker comparison | [Twelve implementations in one table and gallery](.verification/gui-live-comparison/rapport.html), including [Blood with dynamic and static wgpu](.verification/gui-live-comparison/blood.html) | [All live variants](experiments/live-docker) |
 | Slint renderer comparison | [Eight configurations](.verification/slint-renderers/rapport.html) | [Same Slint application](experiments/live-docker/slint-renderers) |
-| Active list comparison | [Scroll and filter 1,000 synthetic containers](.verification/active-list-comparison/rapport.html) | [MyGo, GPUI, Slint, and NSH workload and reproduction](experiments/live-docker/ACTIVE-LIST.md) |
+| Active list comparison | [Scroll and filter 1,000 synthetic containers](.verification/active-list-comparison/rapport.html) | [MyGo, GPUI, Slint, NSH and Blood workload and reproduction](experiments/live-docker/ACTIVE-LIST.md) |
 
 MAUI, Avalonia and Native SDK are included in the shared live comparison above. Detailed build
 and backend notes remain available in the [MAUI appendix](.verification/maui-live-comparison/rapport.html)
@@ -35,7 +35,7 @@ using the official Moby SDK. Node is a build tool only. Its size includes all
 three native executables; idle resources include the persistent service host.
 
 The first report includes executable size, source lines, code-quality discussion,
-memory, CPU and observed compilation timings. The live report compares Docker SDK integrations, with dated results below the
+memory, CPU and observed compilation timings. The live report compares Docker clients, with dated results below the
 historical NanoUI, MyGo and GPUI measurements, plus Rune's production result and a
 [separate MyGo 1.0 beta entry](.verification/gui-live-comparison/rapport.html#mygo-beta). The renderer report
 holds the Slint application constant while changing its rendering configuration.
@@ -44,6 +44,7 @@ holds the Slint application constant while changing its rendering configuration.
 
 | Language | UI | Data source / Docker client |
 | --- | --- | --- |
+| [Blood 0.0.19](experiments/live-docker/blood-containers/README.md) | Blood UI / wgpu-native 29 | Docker Engine HTTP API over a Unix socket |
 | Zig | NanoUI | Docker CLI / NDJSON snapshot |
 | Go | MyGo | Docker CLI / NDJSON snapshot |
 | Rust | GPUI-pre 0.3.9 | Docker CLI / NDJSON snapshot |
